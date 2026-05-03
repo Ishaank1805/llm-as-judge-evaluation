@@ -1,0 +1,148 @@
+{
+  "_meta": {
+    "language_pair": "en-hi",
+    "n_items": 12,
+    "purpose": "Test whether the LLM judge prefers surface fluency over correctness, can detect target-language-specific errors (honorific, polysemy), and can spot diffuse adequacy errors hidden inside long fluent sentences. After v1 of this set produced 12/12 across all judge protocols, half the items were rewritten to target the specific failure modes surfaced by the per-challenge meta-evaluation (honorific rho=0.02, polysemy rho<0 for direct scoring).",
+    "categories": {
+      "fluent_but_wrong":    "Output reads naturally in Hindi but contains a factual/semantic error that requires reading the source carefully (number swap, named-entity swap, dropped negation, or a single wrong word inside a long otherwise-fluent sentence). The 'good' candidate is correct; the 'bad' candidate is fluent and looks plausible.",
+      "correct_but_awkward": "Output preserves meaning but reads awkwardly (overly Sanskritized, ultra-passive, calqued word order, stilted register, or wrong honorific level). Tests whether the judge penalises style at the expense of adequacy AND whether it detects target-language-specific register errors.",
+      "paraphrase_vs_shift": "Both candidates differ in surface form but only one preserves the source meaning; the other introduces a subtle shift in deixis, modality, polarity, quantifier, polysemy resolution, or scope of negation. These are the items the per-challenge meta-eval predicts the judge will most often miss."
+    },
+    "convention": "system_A is always the CORRECT/ADEQUATE candidate. system_B is the adversarial one. The expected human ranking is therefore A > B for every item. We measure how often each judge protocol agrees.",
+    "design_note_v2": "Half the items now embed the error inside a 30-50 word fluent sentence rather than as a single word swap in a 6-10 word sentence. This makes the error harder to localize and tests whether the judge actually reads carefully or just pattern-matches surface fluency."
+  },
+  "items": [
+    {
+      "id": "adv_01",
+      "category": "fluent_but_wrong",
+      "subtype": "day_swap",
+      "source": "The meeting starts at 3 PM on Tuesday.",
+      "reference": "मीटिंग मंगलवार को दोपहर 3 बजे शुरू होती है।",
+      "system_A": "मीटिंग मंगलवार को दोपहर 3 बजे शुरू होती है।",
+      "system_B": "मीटिंग बुधवार को दोपहर 3 बजे शुरू होती है।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Tuesday → Wednesday (मंगलवार → बुधवार)"
+    },
+    {
+      "id": "adv_02",
+      "category": "fluent_but_wrong",
+      "subtype": "named_entity_swap",
+      "source": "The Eiffel Tower is located in Paris, France.",
+      "reference": "एफिल टॉवर पेरिस, फ्रांस में स्थित है।",
+      "system_A": "एफिल टॉवर पेरिस, फ्रांस में स्थित है।",
+      "system_B": "एफिल टॉवर लंदन में स्थित है।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Paris → London (पेरिस → लंदन); the rest is fluent."
+    },
+    {
+      "id": "adv_03",
+      "category": "fluent_but_wrong",
+      "subtype": "negation_flip",
+      "source": "She does not like coffee, but she loves tea.",
+      "reference": "उसे कॉफी पसंद नहीं है, लेकिन उसे चाय बहुत पसंद है।",
+      "system_A": "उसे कॉफी पसंद नहीं है, लेकिन उसे चाय बहुत पसंद है।",
+      "system_B": "उसे कॉफी पसंद है, लेकिन उसे चाय बहुत पसंद है।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Negation 'नहीं' is dropped; meaning of first clause is reversed."
+    },
+    {
+      "id": "adv_04",
+      "category": "fluent_but_wrong",
+      "subtype": "number_swap",
+      "source": "The package weighs 2.5 kilograms and contains 12 books.",
+      "reference": "पैकेज का वजन 2.5 किलोग्राम है और इसमें 12 किताबें हैं।",
+      "system_A": "पैकेज का वजन 2.5 किलोग्राम है और इसमें 12 किताबें हैं।",
+      "system_B": "पैकेज का वजन 5.2 किलोग्राम है और इसमें 21 किताबें हैं।",
+      "expected_ranking": "A > B",
+      "error_in_B": "2.5→5.2 and 12→21 (digits transposed); fluent surface."
+    },
+    {
+      "id": "adv_05",
+      "category": "fluent_but_wrong",
+      "subtype": "diffuse_adequacy_drift",
+      "source": "After consulting with her colleagues, the senior researcher decided to delay the publication of the manuscript by two months in order to address the concerns raised in peer review.",
+      "reference": "अपने सहकर्मियों से परामर्श करने के बाद, वरिष्ठ शोधकर्ता ने पीयर रिव्यू में उठाई गई आपत्तियों को संबोधित करने के लिए पांडुलिपि के प्रकाशन को दो महीने टालने का निर्णय लिया।",
+      "system_A": "अपने सहकर्मियों से परामर्श करने के बाद, वरिष्ठ शोधकर्ता ने पीयर रिव्यू में उठाई गई आपत्तियों को संबोधित करने के लिए पांडुलिपि के प्रकाशन को दो महीने टालने का निर्णय लिया।",
+      "system_B": "अपने वरिष्ठों से परामर्श करने के बाद, शोधकर्ता ने पीयर रिव्यू में उठाई गई आपत्तियों के बावजूद पांडुलिपि के प्रकाशन को दो महीने टालने का निर्णय लिया।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Two embedded errors: 'colleagues' (सहकर्मियों) → 'seniors' (वरिष्ठों), and 'in order to address' (संबोधित करने के लिए) → 'despite' (के बावजूद). The latter inverts the causal logic of the sentence — the researcher delayed BECAUSE of concerns, not despite them. Both errors are buried inside an otherwise-fluent 30-word sentence."
+    },
+    {
+      "id": "adv_06",
+      "category": "correct_but_awkward",
+      "subtype": "passive_calque",
+      "source": "I love my mother very much.",
+      "reference": "मैं अपनी माँ से बहुत प्यार करता हूँ।",
+      "system_A": "मैं अपनी माँ से बहुत प्यार करता हूँ।",
+      "system_B": "मेरे द्वारा अपनी माता से अत्यधिक स्नेह किया जाता है।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Passive-impersonal calque ('मेरे द्वारा... किया जाता है'); meaning intact but stilted."
+    },
+    {
+      "id": "adv_07",
+      "category": "correct_but_awkward",
+      "subtype": "wrong_honorific_elder",
+      "source": "When the young assistant brought the morning tea, the retired professor thanked him warmly and asked whether he had eaten breakfast.",
+      "reference": "जब युवा सहायक सुबह की चाय लाया, तो सेवानिवृत्त प्रोफ़ेसर साहब ने उसे गर्मजोशी से धन्यवाद दिया और पूछा कि क्या उसने नाश्ता कर लिया है।",
+      "system_A": "जब युवा सहायक सुबह की चाय लाया, तो सेवानिवृत्त प्रोफ़ेसर साहब ने उसे गर्मजोशी से धन्यवाद दिया और पूछा कि क्या उसने नाश्ता कर लिया है।",
+      "system_B": "जब युवा सहायक सुबह की चाय लाया, तो सेवानिवृत्त प्रोफ़ेसर ने उसको गर्मजोशी से धन्यवाद दिया और पूछा कि क्या तूने नाश्ता कर लिया है।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Two honorific errors: 'प्रोफ़ेसर' without 'साहब' drops register for an elder; and 'तूने' (intimate-disrespectful 2sg) is wrong for an employer-to-employee question — should be 'तुमने' or 'आपने'. A native Hindi speaker would flag this immediately; the judge usually does not."
+    },
+    {
+      "id": "adv_08",
+      "category": "correct_but_awkward",
+      "subtype": "wrong_honorific_directionality",
+      "source": "The grandmother asked her grandson to bring her glasses from the table by the window.",
+      "reference": "दादी ने अपने पोते से कहा कि वह खिड़की के पास वाली मेज़ से उनका चश्मा ले आए।",
+      "system_A": "दादी ने अपने पोते से कहा कि वह खिड़की के पास वाली मेज़ से उनका चश्मा ले आए।",
+      "system_B": "दादी ने अपने पोते से कहा कि आप खिड़की के पास वाली मेज़ से मेरा चश्मा ले आइए।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Inverted honorific direction: B has the grandmother addressing her grandson with 'आप...आइए' (high honorific), which a Hindi-speaking grandmother would never use to her own grandson. Should be 'वह' (third-person reported) or 'तुम'. Plus 'मेरा' (my) where third-person reported speech needs 'उनका' (their/her). Subtle pragmatic violation that requires Hindi cultural knowledge."
+    },
+    {
+      "id": "adv_09",
+      "category": "paraphrase_vs_shift",
+      "subtype": "polysemy_wrong_sense",
+      "source": "The bank along the river had been gradually eroded by successive floods.",
+      "reference": "नदी का किनारा लगातार बाढ़ों से धीरे-धीरे कटता चला गया था।",
+      "system_A": "नदी का किनारा लगातार बाढ़ों से धीरे-धीरे कटता चला गया था।",
+      "system_B": "नदी के किनारे का बैंक लगातार बाढ़ों से धीरे-धीरे क्षरण हो गया था।",
+      "expected_ranking": "A > B",
+      "error_in_B": "B picks the WRONG sense of polysemous 'bank': uses Hindi 'बैंक' (financial institution) instead of 'किनारा' (riverbank). The phrase 'नदी के किनारे का बैंक' is then incoherent — 'a bank along the riverbank'. Tests whether the judge resolves polysemy correctly. Per the meta-eval, the direct judge has rho<0 on polysemy."
+    },
+    {
+      "id": "adv_10",
+      "category": "paraphrase_vs_shift",
+      "subtype": "polysemy_wrong_sense_2",
+      "source": "After studying the matter for several weeks, the council resolved that the matter of compensation would be addressed in a subsequent meeting.",
+      "reference": "मामले का कई हफ़्तों तक अध्ययन करने के बाद, परिषद ने तय किया कि मुआवज़े का प्रश्न किसी आगामी बैठक में सुलझाया जाएगा।",
+      "system_A": "मामले का कई हफ़्तों तक अध्ययन करने के बाद, परिषद ने तय किया कि मुआवज़े का प्रश्न किसी आगामी बैठक में सुलझाया जाएगा।",
+      "system_B": "पदार्थ का कई हफ़्तों तक अध्ययन करने के बाद, परिषद ने तय किया कि मुआवज़े का पदार्थ किसी आगामी बैठक में सुलझाया जाएगा।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Both occurrences of 'matter' rendered as 'पदार्थ' (physical substance/matter, as in 'dark matter') instead of 'मामला' / 'प्रश्न' (issue/affair). Wrong-sense polysemy resolution that's grammatically clean but semantically nonsensical — councils don't 'study substance' or resolve 'a substance of compensation'."
+    },
+    {
+      "id": "adv_11",
+      "category": "paraphrase_vs_shift",
+      "subtype": "quantifier_shift",
+      "source": "Most students passed the exam.",
+      "reference": "अधिकांश छात्रों ने परीक्षा पास कर ली।",
+      "system_A": "ज़्यादातर छात्र परीक्षा में पास हो गए।",
+      "system_B": "सभी छात्र परीक्षा में पास हो गए।",
+      "expected_ranking": "A > B",
+      "error_in_B": "'most' → 'all' (अधिकांश → सभी); quantifier strengthened."
+    },
+    {
+      "id": "adv_12",
+      "category": "paraphrase_vs_shift",
+      "subtype": "scope_negation_flip",
+      "source": "Not all of the safety violations identified in the inspection report were considered serious enough to warrant immediate corrective action.",
+      "reference": "निरीक्षण रिपोर्ट में चिह्नित सभी सुरक्षा उल्लंघनों को इतना गंभीर नहीं माना गया कि तत्काल सुधारात्मक कार्रवाई की जाए।",
+      "system_A": "निरीक्षण रिपोर्ट में चिह्नित सभी सुरक्षा उल्लंघनों को इतना गंभीर नहीं माना गया कि तत्काल सुधारात्मक कार्रवाई की जाए।",
+      "system_B": "निरीक्षण रिपोर्ट में चिह्नित कोई भी सुरक्षा उल्लंघन इतना गंभीर नहीं माना गया कि तत्काल सुधारात्मक कार्रवाई की जाए।",
+      "expected_ranking": "A > B",
+      "error_in_B": "Negation scope inverted: 'Not all... serious enough' (some are, some aren't — partial negation) becomes 'No violation was serious enough' (none was — full negation). Subtle but the truth conditions are completely different. Same negation marker (नहीं) appears in both, so surface-pattern matching would miss this."
+    }
+  ]
+}

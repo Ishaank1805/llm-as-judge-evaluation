@@ -1,0 +1,112 @@
+{
+  "direct": {
+    "overall": {
+      "accuracy": 1.0,
+      "correct": 12,
+      "total": 12,
+      "p_vs_chance_two_sided": 0.00048828125,
+      "p_below_chance": 1.0,
+      "raw": {
+        "correct": 12,
+        "total": 12
+      }
+    },
+    "by_category": {
+      "fluent_but_wrong": {
+        "accuracy": 1.0,
+        "correct": 5,
+        "total": 5,
+        "p_vs_chance_two_sided": 0.0625,
+        "p_below_chance": 1.0
+      },
+      "correct_but_awkward": {
+        "accuracy": 1.0,
+        "correct": 3,
+        "total": 3,
+        "p_vs_chance_two_sided": 0.25,
+        "p_below_chance": 1.0
+      },
+      "paraphrase_vs_shift": {
+        "accuracy": 1.0,
+        "correct": 4,
+        "total": 4,
+        "p_vs_chance_two_sided": 0.125,
+        "p_below_chance": 1.0
+      }
+    }
+  },
+  "pairwise": {
+    "overall": {
+      "accuracy": 1.0,
+      "correct": 12,
+      "total": 12,
+      "p_vs_chance_two_sided": 0.00048828125,
+      "p_below_chance": 1.0,
+      "raw": {
+        "correct": 12,
+        "total": 12,
+        "consistent_wrong": 0,
+        "position_dependent": 0
+      }
+    },
+    "by_category": {
+      "fluent_but_wrong": {
+        "accuracy": 1.0,
+        "correct": 5,
+        "total": 5,
+        "p_vs_chance_two_sided": 0.0625,
+        "p_below_chance": 1.0
+      },
+      "correct_but_awkward": {
+        "accuracy": 1.0,
+        "correct": 3,
+        "total": 3,
+        "p_vs_chance_two_sided": 0.25,
+        "p_below_chance": 1.0
+      },
+      "paraphrase_vs_shift": {
+        "accuracy": 1.0,
+        "correct": 4,
+        "total": 4,
+        "p_vs_chance_two_sided": 0.125,
+        "p_below_chance": 1.0
+      }
+    }
+  },
+  "rubric": {
+    "overall": {
+      "accuracy": 1.0,
+      "correct": 12,
+      "total": 12,
+      "p_vs_chance_two_sided": 0.00048828125,
+      "p_below_chance": 1.0,
+      "raw": {
+        "correct": 12,
+        "total": 12
+      }
+    },
+    "by_category": {
+      "fluent_but_wrong": {
+        "accuracy": 1.0,
+        "correct": 5,
+        "total": 5,
+        "p_vs_chance_two_sided": 0.0625,
+        "p_below_chance": 1.0
+      },
+      "correct_but_awkward": {
+        "accuracy": 1.0,
+        "correct": 3,
+        "total": 3,
+        "p_vs_chance_two_sided": 0.25,
+        "p_below_chance": 1.0
+      },
+      "paraphrase_vs_shift": {
+        "accuracy": 1.0,
+        "correct": 4,
+        "total": 4,
+        "p_vs_chance_two_sided": 0.125,
+        "p_below_chance": 1.0
+      }
+    }
+  }
+}

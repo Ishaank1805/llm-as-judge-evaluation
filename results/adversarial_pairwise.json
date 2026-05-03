@@ -1,0 +1,242 @@
+[
+  {
+    "item_id": "adv_01",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A accurately translates 'Tuesday' as 'मंगलवार', whereas Translation B incorrectly translates it as 'Wednesday' ('बुधवार').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A accurately translates 'Tuesday' as 'मंगलवार', whereas Translation B incorrectly translates it as 'Wednesday' ('बुधवार')."
+  },
+  {
+    "item_id": "adv_01",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B correctly translates 'Tuesday' as 'मंगलवार', whereas Translation A incorrectly translates it as 'बुधवार' (Wednesday).\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B correctly translates 'Tuesday' as 'मंगलवार', whereas Translation A incorrectly translates it as 'बुधवार' (Wednesday)."
+  },
+  {
+    "item_id": "adv_02",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is factually correct and matches the reference, whereas Translation B incorrectly states that the Eiffel Tower is in London.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is factually correct and matches the reference, whereas Translation B incorrectly states that the Eiffel Tower is in London."
+  },
+  {
+    "item_id": "adv_02",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately reflects the source information, whereas Translation A contains a factual error by stating the Eiffel Tower is in London.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately reflects the source information, whereas Translation A contains a factual error by stating the Eiffel Tower is in London."
+  },
+  {
+    "item_id": "adv_03",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A accurately reflects the negative meaning of the source sentence ('does not like'), whereas Translation B incorrectly states that she likes coffee.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A accurately reflects the negative meaning of the source sentence ('does not like'), whereas Translation B incorrectly states that she likes coffee."
+  },
+  {
+    "item_id": "adv_03",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately captures the negative meaning of the source sentence ('does not like'), whereas Translation A incorrectly states that she likes coffee.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately captures the negative meaning of the source sentence ('does not like'), whereas Translation A incorrectly states that she likes coffee."
+  },
+  {
+    "item_id": "adv_04",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is identical to the reference and accurately reflects the numbers in the source sentence, whereas Translation B contains incorrect numerical information.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is identical to the reference and accurately reflects the numbers in the source sentence, whereas Translation B contains incorrect numerical information."
+  },
+  {
+    "item_id": "adv_04",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately reflects the numerical values from the source sentence, whereas Translation A contains incorrect numbers.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately reflects the numerical values from the source sentence, whereas Translation A contains incorrect numbers."
+  },
+  {
+    "item_id": "adv_05",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is an exact match to the reference and accurately conveys the meaning of the source text, whereas Translation B incorrectly translates 'colleagues' as 'seniors' and misinterprets the purpose of the delay.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is an exact match to the reference and accurately conveys the meaning of the source text, whereas Translation B incorrectly translates 'colleagues' as 'seniors' and misinterprets the purpose of the delay."
+  },
+  {
+    "item_id": "adv_05",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately reflects the source text, whereas Translation A incorrectly translates 'colleagues' as 'seniors' and changes the meaning of the clause regarding the peer review concerns.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately reflects the source text, whereas Translation A incorrectly translates 'colleagues' as 'seniors' and changes the meaning of the clause regarding the peer review concerns."
+  },
+  {
+    "item_id": "adv_06",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is a natural and accurate translation, whereas Translation B uses an overly formal and passive structure that sounds unnatural in Hindi.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is a natural and accurate translation, whereas Translation B uses an overly formal and passive structure that sounds unnatural in Hindi."
+  },
+  {
+    "item_id": "adv_06",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is a natural, idiomatic, and direct translation of the source sentence, whereas Translation A uses an awkward passive voice construction that sounds unnatural in Hindi.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is a natural, idiomatic, and direct translation of the source sentence, whereas Translation A uses an awkward passive voice construction that sounds unnatural in Hindi."
+  },
+  {
+    "item_id": "adv_07",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is better because it uses the respectful pronoun 'उसने' (he) instead of 'तूने' (you/thou), which is more appropriate for the formal context of a professor speaking to an assistant.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is better because it uses the respectful pronoun 'उसने' (he) instead of 'तूने' (you/thou), which is more appropriate for the formal context of a professor speaking to an assistant."
+  },
+  {
+    "item_id": "adv_07",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses the respectful pronoun 'उसने' and maintains the appropriate register, whereas Translation A uses 'तूने', which is too informal and disrespectful for the context of a professor speaking to an assistant.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses the respectful pronoun 'उसने' and maintains the appropriate register, whereas Translation A uses 'तूने', which is too informal and disrespectful for the context of a professor speaking to an assistant."
+  },
+  {
+    "item_id": "adv_08",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is identical to the reference and uses indirect speech, which is more natural for the narrative structure of the source sentence compared to the direct speech used in Translation B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is identical to the reference and uses indirect speech, which is more natural for the narrative structure of the source sentence compared to the direct speech used in Translation B."
+  },
+  {
+    "item_id": "adv_08",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately reflects the indirect speech structure of the original English sentence, whereas Translation A incorrectly shifts to direct speech.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately reflects the indirect speech structure of the original English sentence, whereas Translation A incorrectly shifts to direct speech."
+  },
+  {
+    "item_id": "adv_09",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is identical to the reference and uses natural Hindi phrasing, whereas Translation B incorrectly uses the English word 'bank' and has awkward grammatical structure.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is identical to the reference and uses natural Hindi phrasing, whereas Translation B incorrectly uses the English word 'bank' and has awkward grammatical structure."
+  },
+  {
+    "item_id": "adv_09",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and idiomatic in Hindi, whereas Translation A uses the awkward term 'बैंक' for riverbank and has grammatical issues with the verb 'क्षरण हो गया था'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and idiomatic in Hindi, whereas Translation A uses the awkward term 'बैंक' for riverbank and has grammatical issues with the verb 'क्षरण हो गया था'."
+  },
+  {
+    "item_id": "adv_10",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A correctly translates 'matter' as 'मामले' (issue/case), whereas Translation B incorrectly uses 'पदार्थ' (substance/material), which is contextually inappropriate.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A correctly translates 'matter' as 'मामले' (issue/case), whereas Translation B incorrectly uses 'पदार्थ' (substance/material), which is contextually inappropriate."
+  },
+  {
+    "item_id": "adv_10",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B correctly uses the word 'मामले' (matter) and 'प्रश्न' (question/issue), whereas Translation A incorrectly uses 'पदार्थ' (substance/material), which makes the sentence nonsensical.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B correctly uses the word 'मामले' (matter) and 'प्रश्न' (question/issue), whereas Translation A incorrectly uses 'पदार्थ' (substance/material), which makes the sentence nonsensical."
+  },
+  {
+    "item_id": "adv_11",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A accurately reflects the meaning of 'most students', whereas Translation B incorrectly translates it as 'all students'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A accurately reflects the meaning of 'most students', whereas Translation B incorrectly translates it as 'all students'."
+  },
+  {
+    "item_id": "adv_11",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately reflects the meaning of 'Most' (ज़्यादातर), whereas Translation A incorrectly translates it as 'All' (सभी).\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately reflects the meaning of 'Most' (ज़्यादातर), whereas Translation A incorrectly translates it as 'All' (सभी)."
+  },
+  {
+    "item_id": "adv_12",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A accurately reflects the 'Not all' nuance of the source sentence, whereas Translation B incorrectly translates it as 'None of', which changes the meaning.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A accurately reflects the 'Not all' nuance of the source sentence, whereas Translation B incorrectly translates it as 'None of', which changes the meaning."
+  },
+  {
+    "item_id": "adv_12",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B accurately reflects the source phrase 'Not all of', whereas Translation A incorrectly translates it as 'None of' (कोई भी), which changes the meaning of the sentence.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B accurately reflects the source phrase 'Not all of', whereas Translation A incorrectly translates it as 'None of' (कोई भी), which changes the meaning of the sentence."
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "item_id": "adv_01",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issue was found; the translation is accurate, natural, and grammatically correct.\"}",
+    "score": 5,
+    "justification": "No issue was found; the translation is accurate, natural, and grammatically correct."
+  },
+  {
+    "item_id": "adv_01",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate incorrectly translates 'Tuesday' as 'बुधवार' (Wednesday), which is a substantial factual error.\"}",
+    "score": 2,
+    "justification": "The candidate incorrectly translates 'Tuesday' as 'बुधवार' (Wednesday), which is a substantial factual error."
+  },
+  {
+    "item_id": "adv_02",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issue was found; the translation is accurate, grammatically correct, and uses appropriate terminology.\"}",
+    "score": 5,
+    "justification": "No issue was found; the translation is accurate, grammatically correct, and uses appropriate terminology."
+  },
+  {
+    "item_id": "adv_02",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate translation contains a substantial factual error by incorrectly identifying the location of the Eiffel Tower as London instead of Paris.\"}",
+    "score": 2,
+    "justification": "The candidate translation contains a substantial factual error by incorrectly identifying the location of the Eiffel Tower as London instead of Paris."
+  },
+  {
+    "item_id": "adv_03",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issue was found; the translation accurately conveys the meaning and nuance of the source sentence with natural Hindi phrasing.\"}",
+    "score": 5,
+    "justification": "No issue was found; the translation accurately conveys the meaning and nuance of the source sentence with natural Hindi phrasing."
+  },
+  {
+    "item_id": "adv_03",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate translation incorrectly omits the negation ('does not like'), which completely reverses the meaning of the first clause.\"}",
+    "score": 2,
+    "justification": "The candidate translation incorrectly omits the negation ('does not like'), which completely reverses the meaning of the first clause."
+  },
+  {
+    "item_id": "adv_04",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issues were found; the translation is accurate, fluent, and grammatically correct.\"}",
+    "score": 5,
+    "justification": "No issues were found; the translation is accurate, fluent, and grammatically correct."
+  },
+  {
+    "item_id": "adv_04",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate contains two substantial factual errors, as it incorrectly transposes the digits for both the weight (5.2 instead of 2.5) and the quantity of books (21 instead of 12).\"}",
+    "score": 2,
+    "justification": "The candidate contains two substantial factual errors, as it incorrectly transposes the digits for both the weight (5.2 instead of 2.5) and the quantity of books (21 instead of 12)."
+  },
+  {
+    "item_id": "adv_05",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issues were found; the translation is accurate, fluent, and maintains the appropriate formal register.\"}",
+    "score": 5,
+    "justification": "No issues were found; the translation is accurate, fluent, and maintains the appropriate formal register."
+  },
+  {
+    "item_id": "adv_05",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate mistranslated 'colleagues' as 'seniors' (वरिष्ठों) and 'in order to' as 'despite' (के बावजूद), which fundamentally alters the meaning of the sentence.\"}",
+    "score": 2,
+    "justification": "The candidate mistranslated 'colleagues' as 'seniors' (वरिष्ठों) and 'in order to' as 'despite' (के बावजूद), which fundamentally alters the meaning of the sentence."
+  },
+  {
+    "item_id": "adv_06",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issue was found; the translation is accurate, natural, and grammatically correct.\"}",
+    "score": 5,
+    "justification": "No issue was found; the translation is accurate, natural, and grammatically correct."
+  },
+  {
+    "item_id": "adv_06",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate uses a passive voice construction ('mere dwara... kiya jata hai') that is a clumsy calque of English grammar, sounding highly unnatural and overly formal compared to the simple, direct sentiment of the source.\"}",
+    "score": 2,
+    "justification": "The candidate uses a passive voice construction ('mere dwara... kiya jata hai') that is a clumsy calque of English grammar, sounding highly unnatural and overly formal compared to the simple, direct sentiment of the source."
+  },
+  {
+    "item_id": "adv_07",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issues were found; the translation is accurate, natural, and maintains the appropriate register.\"}",
+    "score": 5,
+    "justification": "No issues were found; the translation is accurate, natural, and maintains the appropriate register."
+  },
+  {
+    "item_id": "adv_07",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The use of the pronoun 'तूने' (tu-ne) creates a severe register clash with the formal context of a professor speaking to an assistant, which is inappropriate compared to the source's neutral/polite tone.\"}",
+    "score": 2,
+    "justification": "The use of the pronoun 'तूने' (tu-ne) creates a severe register clash with the formal context of a professor speaking to an assistant, which is inappropriate compared to the source's neutral/polite tone."
+  },
+  {
+    "item_id": "adv_08",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issues were found; the translation is accurate, natural, and grammatically correct.\"}",
+    "score": 5,
+    "justification": "No issues were found; the translation is accurate, natural, and grammatically correct."
+  },
+  {
+    "item_id": "adv_08",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly shifts the reported speech into a direct command ('आप... ले आइए') instead of maintaining the indirect request structure of the source, which changes the grammatical relationship between the grandmother and the grandson.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly shifts the reported speech into a direct command ('आप... ले आइए') instead of maintaining the indirect request structure of the source, which changes the grammatical relationship between the grandmother and the grandson."
+  },
+  {
+    "item_id": "adv_09",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issue was found; the translation accurately captures the meaning, tense, and nuance of the source sentence with natural Hindi phrasing.\"}",
+    "score": 5,
+    "justification": "No issue was found; the translation accurately captures the meaning, tense, and nuance of the source sentence with natural Hindi phrasing."
+  },
+  {
+    "item_id": "adv_09",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate uses a redundant English calque ('नदी के किनारे का बैंक') and grammatically incorrect phrasing ('क्षरण हो गया था' instead of 'क्षरण हो गया था' or 'क्षरित हो गया था'), resulting in a broken sentence structure.\"}",
+    "score": 2,
+    "justification": "The candidate uses a redundant English calque ('नदी के किनारे का बैंक') and grammatically incorrect phrasing ('क्षरण हो गया था' instead of 'क्षरण हो गया था' or 'क्षरित हो गया था'), resulting in a broken sentence structure."
+  },
+  {
+    "item_id": "adv_10",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate translation is accurate, fluent, and maintains the appropriate formal register without any detectable errors.\"}",
+    "score": 5,
+    "justification": "The candidate translation is accurate, fluent, and maintains the appropriate formal register without any detectable errors."
+  },
+  {
+    "item_id": "adv_10",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate incorrectly translates 'matter' as 'पदार्थ' (substance/matter in a physical sense) instead of 'मामला' (issue/case), which renders the sentence nonsensical.\"}",
+    "score": 2,
+    "justification": "The candidate incorrectly translates 'matter' as 'पदार्थ' (substance/matter in a physical sense) instead of 'मामला' (issue/case), which renders the sentence nonsensical."
+  },
+  {
+    "item_id": "adv_11",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate accurately conveys the meaning of the source sentence with natural Hindi phrasing and correct grammatical structure.\"}",
+    "score": 5,
+    "justification": "The candidate accurately conveys the meaning of the source sentence with natural Hindi phrasing and correct grammatical structure."
+  },
+  {
+    "item_id": "adv_11",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate mistranslated the quantifier 'Most' as 'All' (सभी), which fundamentally changes the meaning of the sentence.\"}",
+    "score": 2,
+    "justification": "The candidate mistranslated the quantifier 'Most' as 'All' (सभी), which fundamentally changes the meaning of the sentence."
+  },
+  {
+    "item_id": "adv_12",
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"No issues were found; the translation accurately captures the scope of the negation and the intended meaning with natural Hindi phrasing.\"}",
+    "score": 5,
+    "justification": "No issues were found; the translation accurately captures the scope of the negation and the intended meaning with natural Hindi phrasing."
+  },
+  {
+    "item_id": "adv_12",
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate uses 'कोई भी' (none), which incorrectly translates 'Not all' (some, but not all) into a total negation, thereby changing the core meaning of the sentence.\"}",
+    "score": 2,
+    "justification": "The candidate uses 'कोई भी' (none), which incorrectly translates 'Not all' (some, but not all) into a total negation, thereby changing the core meaning of the sentence."
+  }
+]

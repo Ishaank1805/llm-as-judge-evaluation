@@ -1,0 +1,344 @@
+{
+  "direct_v1_with_ref": {
+    "correlation_with_human_score": {
+      "n": 100,
+      "spearman": {
+        "r": 0.5174650417928541,
+        "lo": 0.3679312276064619,
+        "hi": 0.6442679680693403
+      },
+      "kendall": {
+        "tau": 0.44977736851523054,
+        "lo": 0.31510151973895967,
+        "hi": 0.5707691247994334
+      }
+    }
+  },
+  "rubric_with_ref": {
+    "correlation_with_human_score": {
+      "n": 100,
+      "spearman": {
+        "r": 0.7183943418519473,
+        "lo": 0.6066733611147302,
+        "hi": 0.8081978388454198
+      },
+      "kendall": {
+        "tau": 0.5860970507819474,
+        "lo": 0.4839910154730259,
+        "hi": 0.6814702721970975
+      }
+    }
+  },
+  "pairwise_v1_with_ref": {
+    "agreement_with_human_majority": {
+      "n": 38,
+      "agreement": 0.7894736842105263,
+      "lo": 0.6572368421052632,
+      "hi": 0.9210526315789473
+    },
+    "swap_consistency": {
+      "n_items_with_both_orders": 50,
+      "consistent": 38,
+      "flipped": 12,
+      "with_tie": 0,
+      "consistency_rate": 0.76,
+      "flip_rate_position_bias": 0.24
+    }
+  },
+  "prompt_sensitivity": {
+    "per_paraphrase_correlation": {
+      "v1_neutral": {
+        "n": 100,
+        "spearman": {
+          "r": 0.5174650417928541,
+          "lo": 0.3679312276064619,
+          "hi": 0.6442679680693403
+        },
+        "kendall": {
+          "tau": 0.44977736851523054,
+          "lo": 0.31510151973895967,
+          "hi": 0.5707691247994334
+        }
+      },
+      "v2_terse": {
+        "n": 100,
+        "spearman": {
+          "r": 0.6501793543630402,
+          "lo": 0.5230090518176621,
+          "hi": 0.7465880725925476
+        },
+        "kendall": {
+          "tau": 0.5706503673207994,
+          "lo": 0.45795389599878567,
+          "hi": 0.6656594454509265
+        }
+      },
+      "v3_expert": {
+        "n": 100,
+        "spearman": {
+          "r": 0.5556733246490078,
+          "lo": 0.3969498072952769,
+          "hi": 0.6771591823568609
+        },
+        "kendall": {
+          "tau": 0.4841851947671743,
+          "lo": 0.3435699814643582,
+          "hi": 0.6004376857843764
+        }
+      },
+      "v4_verbose": {
+        "n": 100,
+        "spearman": {
+          "r": 0.6592628772376801,
+          "lo": 0.5279539189223366,
+          "hi": 0.7609463271790443
+        },
+        "kendall": {
+          "tau": 0.5777067779417338,
+          "lo": 0.46225262793292654,
+          "hi": 0.6714683765809792
+        }
+      }
+    },
+    "per_paraphrase_pairwise_agreement": {
+      "v1_neutral": {
+        "n": 38,
+        "agreement": 0.7894736842105263,
+        "lo": 0.6572368421052632,
+        "hi": 0.9210526315789473
+      },
+      "v2_terse": {
+        "n": 39,
+        "agreement": 0.8205128205128205,
+        "lo": 0.6923076923076923,
+        "hi": 0.9237179487179482
+      },
+      "v3_expert": {
+        "n": 39,
+        "agreement": 0.7948717948717948,
+        "lo": 0.6666666666666666,
+        "hi": 0.8980769230769226
+      },
+      "v4_verbose": {
+        "n": 39,
+        "agreement": 0.7692307692307693,
+        "lo": 0.6410256410256411,
+        "hi": 0.8974358974358975
+      }
+    },
+    "per_paraphrase_swap_consistency": {
+      "v1_neutral": {
+        "n_items_with_both_orders": 50,
+        "consistent": 38,
+        "flipped": 12,
+        "with_tie": 0,
+        "consistency_rate": 0.76,
+        "flip_rate_position_bias": 0.24
+      },
+      "v2_terse": {
+        "n_items_with_both_orders": 50,
+        "consistent": 39,
+        "flipped": 11,
+        "with_tie": 0,
+        "consistency_rate": 0.78,
+        "flip_rate_position_bias": 0.22
+      },
+      "v3_expert": {
+        "n_items_with_both_orders": 50,
+        "consistent": 39,
+        "flipped": 11,
+        "with_tie": 0,
+        "consistency_rate": 0.78,
+        "flip_rate_position_bias": 0.22
+      },
+      "v4_verbose": {
+        "n_items_with_both_orders": 50,
+        "consistent": 39,
+        "flipped": 11,
+        "with_tie": 0,
+        "consistency_rate": 0.78,
+        "flip_rate_position_bias": 0.22
+      }
+    },
+    "score_consistency_across_paraphrases": {
+      "n_pairs": 100,
+      "mean_variance_across_paraphrases": 0.095,
+      "fraction_unanimous": 0.67
+    }
+  },
+  "reference_setting": {
+    "per_setting_correlation_direct": {
+      "use_reference_True": {
+        "n": 100,
+        "spearman": {
+          "r": 0.5174650417928541,
+          "lo": 0.3679312276064619,
+          "hi": 0.6442679680693403
+        },
+        "kendall": {
+          "tau": 0.44977736851523054,
+          "lo": 0.31510151973895967,
+          "hi": 0.5707691247994334
+        }
+      },
+      "use_reference_False": {
+        "n": 100,
+        "spearman": {
+          "r": 0.5244095748715147,
+          "lo": 0.3470712628321083,
+          "hi": 0.6755443905328405
+        },
+        "kendall": {
+          "tau": 0.46418904150578927,
+          "lo": 0.30494623428692336,
+          "hi": 0.6029515624938804
+        }
+      }
+    },
+    "per_setting_correlation_rubric": {
+      "use_reference_True": {
+        "n": 100,
+        "spearman": {
+          "r": 0.7183943418519473,
+          "lo": 0.6066733611147302,
+          "hi": 0.8081978388454198
+        },
+        "kendall": {
+          "tau": 0.5860970507819474,
+          "lo": 0.4839910154730259,
+          "hi": 0.6814702721970975
+        }
+      },
+      "use_reference_False": {
+        "n": 100,
+        "spearman": {
+          "r": 0.616706118667904,
+          "lo": 0.4687836315996554,
+          "hi": 0.7437424586389608
+        },
+        "kendall": {
+          "tau": 0.522009802190952,
+          "lo": 0.39541013279696463,
+          "hi": 0.6381866715928975
+        }
+      }
+    }
+  },
+  "per_tag_correlation": {
+    "per_tag": {
+      "long": {
+        "n": 98,
+        "spearman_r": 0.5293843741812294,
+        "spearman_p": 2.089081021123323e-08
+      },
+      "medium": {
+        "n": 2,
+        "spearman_r": null,
+        "spearman_p": null,
+        "_note": "n<8"
+      },
+      "named_entity": {
+        "n": 8,
+        "spearman_r": 0.7988595860203709,
+        "spearman_p": 0.017398526887714393
+      },
+      "negation": {
+        "n": 30,
+        "spearman_r": 0.5841945640188542,
+        "spearman_p": 0.0006999672769281043
+      }
+    },
+    "best_tag": "named_entity",
+    "best_r": 0.7988595860203709,
+    "worst_tag": "long",
+    "worst_r": 0.5293843741812294
+  },
+  "per_challenge_correlation": {
+    "direct_v1_with_ref": {
+      "per_challenge": {
+        "ambiguity": {
+          "n": 18,
+          "spearman_r": 0.7096324219692063,
+          "spearman_p": 0.0009715564406705626
+        },
+        "cultural": {
+          "n": 10,
+          "spearman_r": 0.4820676840414581,
+          "spearman_p": 0.15825783268335392
+        },
+        "honorific": {
+          "n": 14,
+          "spearman_r": 0.017179784251433686,
+          "spearman_p": 0.9535166558550872
+        },
+        "long_complex": {
+          "n": 14,
+          "spearman_r": 0.5678468214712696,
+          "spearman_p": 0.034151279727380565
+        },
+        "polysemy": {
+          "n": 14,
+          "spearman_r": -0.10470983226611887,
+          "spearman_p": 0.7216592918020843
+        },
+        "scope": {
+          "n": 16,
+          "spearman_r": 0.5246801532643852,
+          "spearman_p": 0.03692129779858722
+        },
+        "terminology": {
+          "n": 14,
+          "spearman_r": 0.7849530347517748,
+          "spearman_p": 0.000882431041596798
+        }
+      },
+      "best_challenge": "terminology",
+      "best_r": 0.7849530347517748,
+      "worst_challenge": "polysemy",
+      "worst_r": -0.10470983226611887
+    },
+    "rubric_with_ref": {
+      "per_challenge": {
+        "ambiguity": {
+          "n": 18,
+          "spearman_r": 0.8137004389921987,
+          "spearman_p": 3.992393222138152e-05
+        },
+        "cultural": {
+          "n": 10,
+          "spearman_r": 0.6832667180756564,
+          "spearman_p": 0.029403975841801346
+        },
+        "honorific": {
+          "n": 14,
+          "spearman_r": 0.6168209326991243,
+          "spearman_p": 0.018792098744131652
+        },
+        "long_complex": {
+          "n": 14,
+          "spearman_r": 0.7118451025056949,
+          "spearman_p": 0.004293989020226071
+        },
+        "polysemy": {
+          "n": 14,
+          "spearman_r": 0.40547643829824154,
+          "spearman_p": 0.15033028118322675
+        },
+        "scope": {
+          "n": 16,
+          "spearman_r": 0.6609706000804171,
+          "spearman_p": 0.005307594806433069
+        },
+        "terminology": {
+          "n": 14,
+          "spearman_r": 0.8560618677651676,
+          "spearman_p": 9.347162279145792e-05
+        }
+      },
+      "best_challenge": "terminology",
+      "best_r": 0.8560618677651676,
+      "worst_challenge": "polysemy",
+      "worst_r": 0.40547643829824154
+    }
+  }
+}

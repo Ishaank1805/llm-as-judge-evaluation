@@ -1,0 +1,1227 @@
+{
+  "_meta": {
+    "source": "REAL annotators (per-annotator packets, un-shuffled)",
+    "n_items": 50,
+    "n_annotators": 3
+  },
+  "annotations": [
+    {
+      "annotator_id": 1,
+      "annotator_label": "annotator_1",
+      "rows": [
+        {
+          "item_id": 1,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A uses Hinglish 'सीनियर' and awkward phrasing; B more natural Hindi"
+        },
+        {
+          "item_id": 2,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B changes 'gala' to 'रात्रिभोज' (semantic shift); A more faithful"
+        },
+        {
+          "item_id": 3,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses proper Hindi 'संघ' and 'कारखाना'; B uses Hinglish 'यूनियन/फैक्ट्री'"
+        },
+        {
+          "item_id": 4,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A has grammatical inconsistencies 'उनके गणना'; B more consistent"
+        },
+        {
+          "item_id": 5,
+          "score_A": 5,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B more grammatical and natural phrasing"
+        },
+        {
+          "item_id": 6,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A has better word order for negation; B slightly awkward"
+        },
+        {
+          "item_id": 7,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A has grammatical awkwardness but better overall; B has number mismatch and Hinglish"
+        },
+        {
+          "item_id": 8,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A heavy Hinglish 'क्लाइंट/कॉन्फ्रेंस रूम'; B proper Hindi"
+        },
+        {
+          "item_id": 9,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A repetitive 'सूचित...सूचित' and gender errors; B has gender error but less repetition"
+        },
+        {
+          "item_id": 10,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A ambiguous negation 'सभी...नहीं'; B clearer with 'में से सभी'"
+        },
+        {
+          "item_id": 11,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "Both good; B slightly cleaner Hindi without 'एक्सपोजर'"
+        },
+        {
+          "item_id": 12,
+          "score_A": 5,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A natural and clear; B awkward 'इस बात को भी समर्थन'"
+        },
+        {
+          "item_id": 13,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A missing 'सभी' (all); B has Hinglish but includes 'सभी'"
+        },
+        {
+          "item_id": 14,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B more grammatical and concise"
+        },
+        {
+          "item_id": 15,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A adds 'किस तरह का' not in source; B better captures 'hardly' and more faithful"
+        },
+        {
+          "item_id": 16,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A has redundant phrasing; B has gender error 'उनका फ़ाइल'; A slightly better"
+        },
+        {
+          "item_id": 17,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A captures 'insisted' well; B missing emphasis but otherwise okay; A better"
+        },
+        {
+          "item_id": 18,
+          "score_A": 4,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 3,
+          "notes": "A has Hinglish 'कॉल' and spelling error 'करनल'; B cleaner Hindi"
+        },
+        {
+          "item_id": 19,
+          "score_A": 3,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A awkward structure 'उनका व्याख्यान समाप्त करने के बाद'; B has Hinglish but clearer"
+        },
+        {
+          "item_id": 20,
+          "score_A": 5,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A natural and faithful; B has grammatical error 'के दिशा के बारे में'"
+        },
+        {
+          "item_id": 21,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A heavy Hinglish 'विज़िटिंग डायरेक्टर'; B better Hindi 'मेहमान निदेशक'"
+        },
+        {
+          "item_id": 22,
+          "score_A": 2,
+          "score_B": 2,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "Both have gender errors; B adds 'handwritten' not in source; A slightly better"
+        },
+        {
+          "item_id": 23,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both good with minor differences; A maintains formality better"
+        },
+        {
+          "item_id": 24,
+          "score_A": 2,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A proper Hindi throughout; B heavy Hinglish 'ऑफिस असिस्टेंट/फाइल्स/चेयरमैन/स्टाफ'"
+        },
+        {
+          "item_id": 25,
+          "score_A": 1,
+          "score_B": 1,
+          "preference": "A",
+          "confidence": 3,
+          "notes": "BOTH miss riverbank meaning - use 'बैंक' (financial) instead of 'किनारा'; B slightly better structure despite critical error"
+        },
+        {
+          "item_id": 26,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses Hinglish 'फुटहिल्स'; B proper Hindi 'पहाड़ी क्षेत्रों'"
+        },
+        {
+          "item_id": 27,
+          "score_A": 4,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 3,
+          "notes": "A has Hinglish 'जज' and awkward grammar; B proper Hindi 'न्यायाधीश' and natural"
+        },
+        {
+          "item_id": 28,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A confuses bookshop with library 'पुस्तकालय'; B correct 'किताबों की दुकान' despite unnatural ending"
+        },
+        {
+          "item_id": 29,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A changes 'involved' to 'related'; B closer to original despite 'record' vs 'capture'"
+        },
+        {
+          "item_id": 30,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A doesn't capture 'barely' intensity; B better with 'मुश्किल से ही' despite Hinglish terms"
+        },
+        {
+          "item_id": 31,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A maintains ground/ground floor wordplay with proper Hindi; B uses Hinglish 'ग्राउंड फ़्लोर'"
+        },
+        {
+          "item_id": 32,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A leaves technical term in English; B attempts translation but loses precision; A acceptable for technical legal terms"
+        },
+        {
+          "item_id": 33,
+          "score_A": 3,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A heavy Hinglish 'म्यूटेशन/जेनेटिसिस्ट'; B proper Hindi 'उत्परिवर्तन/आनुवंशिकविद्'"
+        },
+        {
+          "item_id": 34,
+          "score_A": 2,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A heavy Hinglish 'क्वांटिटेटिव ईजिंग' and awkward; B better Hindi 'मात्रात्मक सहजता'"
+        },
+        {
+          "item_id": 35,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses Hinglish 'कार्टिलेज' but otherwise good; B uses full English 'आर्टिकुलर कार्टिलेज' and gender error"
+        },
+        {
+          "item_id": 36,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses English 'रिकर्सिव डिसेंट'; B proper Hindi 'पुनरावर्ती अवरोह'"
+        },
+        {
+          "item_id": 37,
+          "score_A": 2,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "BOTH mistranslate force majeure; A wordy but proper Hindi 'विवाद समाधान न्यायाधिकरण'"
+        },
+        {
+          "item_id": 38,
+          "score_A": 2,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "BOTH have timeline confusion (should be 'before' not 'when'); A slightly better Hindi"
+        },
+        {
+          "item_id": 39,
+          "score_A": 5,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A good but structural shift; B maintains appositive structure better"
+        },
+        {
+          "item_id": 40,
+          "score_A": 5,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A natural and grammatical; B has number agreement error 'दी गई आश्वासन'"
+        },
+        {
+          "item_id": 41,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A awkward structure 'जो शुरू हुई थी'; B cleaner despite Hinglish"
+        },
+        {
+          "item_id": 42,
+          "score_A": 2,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A changes 'mobilisation' to 'organizations'; B 'smaller' vs 'younger' and redundancy; B less severe error"
+        },
+        {
+          "item_id": 43,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both good; A maintains relative clause structure"
+        },
+        {
+          "item_id": 44,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A missing 'although'; B has grammatical error but includes 'although'"
+        },
+        {
+          "item_id": 45,
+          "score_A": 2,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A structural confusion 'जो...आधारित थे'; B clearer despite Hinglish"
+        },
+        {
+          "item_id": 46,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A maintains structure with relative clauses; B heavy Hinglish 'वेडिंग प्लानर'"
+        },
+        {
+          "item_id": 47,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A heavy Hinglish but has 'अभिजात्यीकरण'; B loses 'gentrify' meaning with 'आधुनिक बनाने'"
+        },
+        {
+          "item_id": 48,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A very awkward 'बिना...रखे समझौते के साथ निपटाया'; B clearer despite 'जलमार्गों' shift"
+        },
+        {
+          "item_id": 49,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A more accurate tone 'नापसंद'; B uses 'नफरत' (hate - too strong) and archaic spelling"
+        },
+        {
+          "item_id": 50,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A proper Hindi and natural; B uses Hinglish 'ग्रेड' and wordier"
+        }
+      ]
+    },
+    {
+      "annotator_id": 2,
+      "annotator_label": "annotator_2",
+      "rows": [
+        {
+          "item_id": 1,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A: 'सीनियर' code-mix and grammar clash 'उसने...विफल रही'. B: cleaner Hindi but loses 'one of the most' superlative and gender marking."
+        },
+        {
+          "item_id": 2,
+          "score_A": 2,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A mistranslates 'gala' as 'रात्रिभोज' (dinner) - meaning-changing factual error. B keeps 'गाला' and reads cleanly."
+        },
+        {
+          "item_id": 3,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both adequate. A's 'सबके समय की बर्बादी होंगे' mirrors reference rhythm; B uses cleaner Hindi vocab but slightly less natural closing."
+        },
+        {
+          "item_id": 4,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A has gender error 'उनके गणना...की गई थी' (गणना is fem). B has clean plural 'गणनाओं की पुष्टि' and disambiguates referent."
+        },
+        {
+          "item_id": 5,
+          "score_A": 5,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: 'जवाब दिया'+'अनुभवहीनता' elegant and captures 'countered'. B: 'कहा' weakens countered; 'अनुभव की कमी' more literal."
+        },
+        {
+          "item_id": 6,
+          "score_A": 3,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A has scope-of-negation error: 'भाग लेने का फैसला नहीं किया' = did not decide to attend, not decided not to attend. B is correct."
+        },
+        {
+          "item_id": 7,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: 'विधि' too generic for methodology; awkward time phrase. B: number mismatch (singular subject + plural object) but cleaner 'जर्नल कार्यकाल' construction."
+        },
+        {
+          "item_id": 8,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 3,
+          "notes": "A mistranslates 'estranged' as 'अलग-थलग' (isolated). B's 'अलग हुए' correctly captures estranged."
+        },
+        {
+          "item_id": 9,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: gender agreement error 'नया अनुशासनात्मक नीति...रहा था' (नीति is feminine). B has 'नयी...हुई थी' correct but repeats सूचित awkwardly."
+        },
+        {
+          "item_id": 10,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: 'में से सभी...पर्याप्त गंभीर नहीं' preserves partial-negation cleanly. B drops 'पर्याप्त/इतना' so reads more universally; 'योग्य गंभीर' awkward."
+        },
+        {
+          "item_id": 11,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A shifts 'firm' to 'कंपनी' and uses 'एक्सपोजर' code-mix. B: 'फर्म के जोखिम' clean and 'यहाँ तक कि उन्हें भी' elegant."
+        },
+        {
+          "item_id": 12,
+          "score_A": 5,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 3,
+          "notes": "A faithful and clean. B syntactically broken: 'इस बात को भी समर्थन नहीं दिया कि...प्रस्तुत की थी' shifts the object of non-endorsement and trailing relative clause has no antecedent."
+        },
+        {
+          "item_id": 13,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "Both lose 'few' (negative quantifier) by using 'कुछ'. B additionally drops 'सभी बारह' (all twelve) and 'signed up for'."
+        },
+        {
+          "item_id": 14,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both faithful. A's legal register slightly fuller and matches reference's 'अभियोजन पक्ष' exactly."
+        },
+        {
+          "item_id": 15,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: 'शायद ही कोई' is the natural idiom for 'hardly anyone' but drops 'herself'. B: 'लगभग कोई भी...नहीं' awkward double-negative but includes 'स्वयं'."
+        },
+        {
+          "item_id": 16,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A: gender error 'उनका फ़ाइल' (फ़ाइल is feminine). B has correct 'उनकी फ़ाइल'."
+        },
+        {
+          "item_id": 17,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: ergative-imperfective clash 'कार्य समूह ने...नहीं कर लेता' (grammar issue) but preserves 'जोर देकर'. B drops 'insisted' but grammar is clean."
+        },
+        {
+          "item_id": 18,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A keeps respectful register. B: awkward 'वह युवा', misspells 'करनल', and gender error 'अगले दोपहर' (दोपहर is feminine)."
+        },
+        {
+          "item_id": 19,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: doubled possessive 'प्रोफेसर का उनका' and gender errors but keeps honorific register. B drops respectful pronouns for प्रोफेसर - notable register loss."
+        },
+        {
+          "item_id": 20,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: gender error 'विचारधारा के दिशा' and singular 'विचारधारा' flattens 'views'. B has correct plural 'विचारों की दिशा'."
+        },
+        {
+          "item_id": 21,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: 'विधि' too generic for methodology; gender clash 'थे...हो गई'. B uses correct 'कार्यप्रणाली' but heavier code-mix 'विज़िटिंग डायरेक्टर'."
+        },
+        {
+          "item_id": 22,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: awkward compressed relative 'वह लाया हुआ पांडुलिपि'. B: cleaner relative clause but mild tense slip."
+        },
+        {
+          "item_id": 23,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A natural and idiomatic. B: 'बैठने की अच्छाई करेंगे' is jarring - 'अच्छाई करना' is not the idiom; standard is 'कृपा करना'."
+        },
+        {
+          "item_id": 24,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A: heavy code-mix; ambiguous 'चेयरमैन का इंतजार है' inverts who is waiting. B unambiguous 'अध्यक्ष इंतजार कर रहे हैं'."
+        },
+        {
+          "item_id": 25,
+          "score_A": 2,
+          "score_B": 2,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "Both miss the polysemy: 'bank along the river' (eroded by monsoons) means riverbank/किनारा, not financial bank. A's verb construction marginally more idiomatic."
+        },
+        {
+          "item_id": 26,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: 'पहाड़ी क्षेत्रों' loses foothills specificity but otherwise clean. B: jarring 'फुटहिल्स' transliteration in nature-prose register."
+        },
+        {
+          "item_id": 27,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: dangling infinitive 'उचित लगना कि' lacks main verb anchor. B: 'उचित लगेगा' clean main verb but loses 'fair-housing' technical term."
+        },
+        {
+          "item_id": 28,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A mistranslates 'bookshop' as 'पुस्तकालय' (library) - factual error. B correct 'किताबों की दुकान' but gender error 'संकरी कोना'."
+        },
+        {
+          "item_id": 29,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A varies 'मुद्दे/प्रश्न' nicely for polysemy but has gender error 'अगले बैठक' (बैठक is feminine). B flattens polysemy but grammar is clean."
+        },
+        {
+          "item_id": 30,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A: 'भरपूर नहीं था' softens 'barely enough'; gender error 'संपादक के पांडुलिपि'. B: 'मुश्किल से ही पर्याप्त' precise; correct gender."
+        },
+        {
+          "item_id": 31,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A handles both senses of 'ground' (आधार/भूतल) preserving polysemy wordplay. B transliterates 'ग्राउंड फ़्लोर' losing the parallel."
+        },
+        {
+          "item_id": 32,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A uses correct legal term 'वचन-विबंध' for promissory estoppel. B transliterates 'प्रॉमिसरी एस्टोपेल' and has wrong case marker 'सिद्धांत को'."
+        },
+        {
+          "item_id": 33,
+          "score_A": 5,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: faithful, fluent, all technical terms in clean Hindi. B: unnecessary transliteration of 'म्यूटेशन/जेनेटिसिस्ट' where Hindi terms are standard."
+        },
+        {
+          "item_id": 34,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: agreement issue 'घोषणा...ने...बना' but better terminology ('मात्रात्मक सहजता'). B has smoother grammar but transliterates 'क्वांटिटेटिव ईजिंग'; 'क्रेडिट फैलाव' clunky."
+        },
+        {
+          "item_id": 35,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: highly Sanskritized 'स्नेह-कला' matches reference register. B: 'घिसा-पीसा' colloquial off-register for medical text; gender error 'सकता है' for सूजन."
+        },
+        {
+          "item_id": 36,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: clean Hindi technical rendering throughout. B: 'रिकर्सिव डिसेंट' transliterated and 'घातांकी' instead of standard 'घातीय'."
+        },
+        {
+          "item_id": 37,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "Both mishandle 'force majeure'. A's 'बलपूर्वक कारण' (forceful reason) wrong but slightly less wrong than B's 'बल के अधिकार' (right of force)."
+        },
+        {
+          "item_id": 38,
+          "score_A": 3,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 3,
+          "notes": "A preserves 'before' temporal anchor with 'इससे पहले कि...सामने आता'. B inverts to 'जब...सूचना दी गई थी' losing the 'at least 18 months before' meaning."
+        },
+        {
+          "item_id": 39,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: 'बताने से परहेज़ किया' clean. B: 'यह यह सुझाव देने से रुक गई' has visible word repetition stutter."
+        },
+        {
+          "item_id": 40,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A faithful and clean. B: gender error 'बार-बार दी गई आश्वासन' (आश्वासन is masculine) and awkward 'सूचीबद्ध करती थी'."
+        },
+        {
+          "item_id": 41,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: 'अनुपयोगी' mistranslates 'unused' as useless/unusable. B: 'अप्रयुक्त' correct; 'बढ़ते तनाव वाले' captures 'increasingly'."
+        },
+        {
+          "item_id": 42,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: follows reference 'उत्तर-औपनिवेशिक' but says 'राजनीतिक संगठनों' (organizations) instead of mobilisation. B has multiple errors: 'पत्र' (letter not paper), 'छोटी पीढ़ी', and redundant 'गतिविधि के गतिविधियों'."
+        },
+        {
+          "item_id": 43,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: shifts 'subject of' to 'prepared after'; 'विधायक' suboptimal but 'निरस्त्रीकरण' acceptable. B: preserves 'subject of' but 'सैन्य मुक्तिकरण' (military liberation) wrong for demilitarisation."
+        },
+        {
+          "item_id": 44,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A: drops 'although' and case-marker issue 'पदधारी को पक्ष में'. B: preserves 'हालांकि'; minor verb repetition 'मतदान...मतदान'."
+        },
+        {
+          "item_id": 45,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: heavy code-mix but adequacy intact and structure clean. B: confused relative attachment 'न्यूरोसाइंटिस्ट...आंकड़ों पर आधारित थे' misattributes data-drawing to scientist's identity."
+        },
+        {
+          "item_id": 46,
+          "score_A": 3,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A: 'नाजुक समझौता करना' shifts 'navigate negotiation' to planner herself compromising; tangled double-negative 'शामिल नहीं होने को तैयार थे'. B precise and natural throughout."
+        },
+        {
+          "item_id": 47,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "A: 'कथित तौर पर' captures 'ostensibly' but 'आधुनिक बनाने' weakens 'gentrify' losing displacement critique. B: 'मूलतः' loses skepticism but 'जेंट्रीफ़ाई' preserves the gentrification concept."
+        },
+        {
+          "item_id": 48,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: structurally mangled 'बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ' dislocates 'of the agreement' from 'record'. B clean rendering."
+        },
+        {
+          "item_id": 49,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A: awkward 'नापसंद करते थे' construction but accurate. B: number error 'साततीस' instead of 'सैंतीस' (37); 'नफरत' too strong for 'disliked'."
+        },
+        {
+          "item_id": 50,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A preserves 'उस दिशा में' fully; minor 'ग्रेड' code-mix and agreement slip. B uses cleaner 'कक्षा' and correct agreement but drops 'उस दिशा में'."
+        }
+      ]
+    },
+    {
+      "annotator_id": 3,
+      "annotator_label": "annotator_3",
+      "rows": [
+        {
+          "item_id": 1,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A drops \"any reviewer\" and has grammar issue with \"विफल रही\"; B more faithful with \"आशा नहीं\" and \"किसी भी\""
+        },
+        {
+          "item_id": 2,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A mistranslates \"gala\" as \"रात्रिभोज\" (dinner); B preserves \"गाला\" and uses better \"मुलाक़ात\""
+        },
+        {
+          "item_id": 3,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A's \"अच्छी नीयत\" captures \"good faith\" more precisely than B's \"ईमानदारी\""
+        },
+        {
+          "item_id": 4,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A has grammar error \"उनके गणना\" (should be उनकी गणनाएँ); B grammatically correct and uses \"त्रैमासिक\""
+        },
+        {
+          "item_id": 5,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Near-equal; B's \"अनुभवहीनता\" is a tighter single-word rendering of \"lack of experience\""
+        },
+        {
+          "item_id": 6,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B's \"सिद्धांतवादी\" (dogmatic) misses \"principled\"; A more accurate and fluent"
+        },
+        {
+          "item_id": 7,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A has singular error and \"राजनीतिक प्रेरित\" grammar issue; B correctly plural and grammatically sound"
+        },
+        {
+          "item_id": 8,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B handles \"estranged\" and \"mediate every exchange\" more naturally; A's \"अलग-थलग\" is off-register"
+        },
+        {
+          "item_id": 9,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A has gender error \"नया नीति\" (should be नई); B grammatically correct throughout"
+        },
+        {
+          "item_id": 10,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B handles partial negation \"not all of\" more naturally with \"में से सभी\"; A's phrasing is tangled"
+        },
+        {
+          "item_id": 11,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A's \"प्रतिपक्ष\" and \"पुष्टि\" are better financial terms; B's \"प्रतिपक्षी\" has adversary connotation"
+        },
+        {
+          "item_id": 12,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B has dangling/incomplete sentence structure in second clause; A is clean and faithful"
+        },
+        {
+          "item_id": 13,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "B includes \"साइन अप करने वाले\" preserving the relative clause; marginally more complete"
+        },
+        {
+          "item_id": 14,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both share \"प्रशिक्षित\" for coached as minor gap; B's \"किसी भी ऐसे प्रशिक्षण के\" marginally more faithful"
+        },
+        {
+          "item_id": 15,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "B preserves both hedges with \"शायद ही\" (hardly) and \"संभवतः\" (possible exception); A drops the second hedge"
+        },
+        {
+          "item_id": 16,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A has gender error \"उनका फ़ाइल\" (should be उनकी); B grammatically correct"
+        },
+        {
+          "item_id": 17,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "B's \"खंडों\" more precise for clauses; \"हर एक\" tighter rendering of \"every single one\""
+        },
+        {
+          "item_id": 18,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B has non-standard \"करनल\", gender error \"अगले दोपहर\", and drops honorific for colonel; A more natural"
+        },
+        {
+          "item_id": 19,
+          "score_A": 3,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both have errors; A's are less disruptive overall than B's \"ले ली\" and gender errors"
+        },
+        {
+          "item_id": 20,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B over-translates \"views\" as \"विचारधारा\" (ideology); \"विचारधारा के दिशा\" is redundant"
+        },
+        {
+          "item_id": 21,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "B's \"कार्यप्रणाली\" is more precise but uses \"विज़िटिंग डायरेक्टर\" unnecessarily; A cleaner Hindi register"
+        },
+        {
+          "item_id": 22,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A attributes bringing manuscript to the teacher (pronoun confusion); B correctly attributes it to the subject"
+        },
+        {
+          "item_id": 23,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A's \"बैठने की अच्छाई करेंगे\" is unnatural; B's \"कृपा करेंगे\" is the correct idiomatic rendering"
+        },
+        {
+          "item_id": 24,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B uses cleaner Hindi (\"कार्यालय सहायक\", \"अध्यक्ष\") and correct honorific; A relies on English loanwords"
+        },
+        {
+          "item_id": 25,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B's \"क्षरण होता रहा\" more natural grammar for erosion; A's \"क्षरण कर दिया\" is awkward"
+        },
+        {
+          "item_id": 26,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 1,
+          "notes": "B's \"पहाड़ी क्षेत्रों\" better than A's \"फुटहिल्स\"; B's \"तेज़ बाढ़\" better captures flash floods"
+        },
+        {
+          "item_id": 27,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A's sentence structure incomplete around \"यह उचित लगना\"; B grammatically complete and avoids \"फेयर-हाउसिंग\""
+        },
+        {
+          "item_id": 28,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B mistranslates \"bookshop\" as \"पुस्तकालय\" (library) — clear adequacy error; A faithful"
+        },
+        {
+          "item_id": 29,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B has gender error \"अगले बैठक\" (should be अगली); A grammatically cleaner and more faithful"
+        },
+        {
+          "item_id": 30,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B captures \"barely enough\" with \"मुश्किल से ही पर्याप्त\"; A loses nuance and has gender error \"संपादक के पांडुलिपि\""
+        },
+        {
+          "item_id": 31,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A has \"यह आधार पर\" grammar error (should be इस); B structurally cleaner though both use \"ग्राउंड फ़्लोर\""
+        },
+        {
+          "item_id": 32,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "B uses correct legal register (\"मुवक्किल\", \"पूंजी व्यय\") and retains estoppel as standard transliteration; A's \"ग्राहक\" is wrong register"
+        },
+        {
+          "item_id": 33,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses precise Hindi scientific terms throughout (\"उत्परिवर्तन\", \"आनुवंशिकविद्\"); B uses \"जेनेटिसिस्ट\" and \"म्यूटेशन\" unnecessarily"
+        },
+        {
+          "item_id": 34,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A has gender agreement error on main verb (\"का कारण बना\" for feminine \"घोषणा\"); B grammatically sound"
+        },
+        {
+          "item_id": 35,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "B's feminine agreement for \"सूजन\" is more consistent; A's \"घिसा-पीसा\" slightly more colloquial; near-equal"
+        },
+        {
+          "item_id": 36,
+          "score_A": 4,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A's \"पुनरावर्ती-अवरोही\" and \"घातीय\" are excellent technical Hindi renderings; B uses \"रिकर्सिव डिसेंट\" unnecessarily"
+        },
+        {
+          "item_id": 37,
+          "score_A": 3,
+          "score_B": 2,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A has two errors: wrong \"बलपूर्वक कारण\" for force majeure and self-contradicting \"अप्रत्याशित\" for a foreseeable event"
+        },
+        {
+          "item_id": 38,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A's \"संचरण\" more precise than B's \"संक्रमण\" for transmission; A's overall terminology marginally stronger"
+        },
+        {
+          "item_id": 39,
+          "score_A": 3,
+          "score_B": 5,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A has \"यह यह\" repetition error; B is fluent, faithful, uses \"विचार-विमर्श\" excellently — near reference quality"
+        },
+        {
+          "item_id": 40,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A has gender error \"आया… घोषणा\" (should be आई); B correctly uses feminine agreement throughout"
+        },
+        {
+          "item_id": 41,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses \"तेजी से तनावपूर्ण\" (quickly tense) where \"increasingly\" is needed; B's \"बढ़ते तनाव वाले\" is precise"
+        },
+        {
+          "item_id": 42,
+          "score_A": 2,
+          "score_B": 3,
+          "preference": "B",
+          "confidence": 3,
+          "notes": "A has two errors: \"छोटी पीढ़ी\" for younger generation and redundant \"गतिविधि के गतिविधियों\"; B significantly better"
+        },
+        {
+          "item_id": 43,
+          "score_A": 4,
+          "score_B": 4,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "Both strong; A's structure tracks the original more faithfully; B's \"निरस्त्रीकरण\" slightly less precise for demilitarisation"
+        },
+        {
+          "item_id": 44,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A translates \"returns\" as \"रिपोर्ट\" (wrong in electoral context); B's \"रिटर्न\" is English but preserves correct concept"
+        },
+        {
+          "item_id": 45,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B makes the neuroscientist \"based on data\" structurally — subject-verb error; A preserves correct relationships"
+        },
+        {
+          "item_id": 46,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "B uses \"वेडिंग प्लानर\" unnecessarily and \"समझौता\" (compromise) for \"negotiation\" — wrong word; A more faithful"
+        },
+        {
+          "item_id": 47,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 2,
+          "notes": "A's \"मूलतः\" (fundamentally) misses \"ostensibly\" implication of pretence; B's \"कथित तौर पर\" is precise"
+        },
+        {
+          "item_id": 48,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A's rendering of \"without written record\" is structurally confused; B resolves it cleanly"
+        },
+        {
+          "item_id": 49,
+          "score_A": 4,
+          "score_B": 3,
+          "preference": "A",
+          "confidence": 1,
+          "notes": "A has grammar issues (\"नापसंद करते थे\", \"की बजाय\" agreement); B's \"साततीस\" spelling error less disruptive overall"
+        },
+        {
+          "item_id": 50,
+          "score_A": 3,
+          "score_B": 4,
+          "preference": "B",
+          "confidence": 2,
+          "notes": "A uses \"कक्षा\" (natural Hindi) vs B's \"ग्रेड\"; B has gender error \"साक्ष्य… कितनी\""
+        }
+      ]
+    }
+  ]
+}

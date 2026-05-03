@@ -1,0 +1,31 @@
+{
+  "main_set": {
+    "judge_vs_human": {
+      "total": 20,
+      "counts": {
+        "other": 8,
+        "position_dependent": 12
+      },
+      "fractions": {
+        "other": 0.4,
+        "position_dependent": 0.6
+      },
+      "dominant_mode": "position_dependent",
+      "dominant_share": 0.6
+    },
+    "internal_inconsistency": {
+      "n_items_strong_disagreement": 0,
+      "fraction": 0.0,
+      "definition": "Items where direct scoring prefers one system and pairwise prefers the other (strong A\u2194B contradiction; ties excluded)."
+    }
+  },
+  "adversarial_set": {
+    "judge_vs_expected_A": {
+      "total": 0,
+      "counts": {},
+      "fractions": {},
+      "dominant_mode": null,
+      "dominant_share": null
+    }
+  }
+}

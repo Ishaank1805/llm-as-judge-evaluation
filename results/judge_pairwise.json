@@ -1,0 +1,2002 @@
+[
+  {
+    "item_id": 1,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is grammatically more natural and avoids the awkward phrasing found in Translation B, which incorrectly combines 'उस' with 'विफल रही'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is grammatically more natural and avoids the awkward phrasing found in Translation B, which incorrectly combines 'उस' with 'विफल रही'."
+  },
+  {
+    "item_id": 1,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is grammatically correct and flows naturally, whereas Translation A contains a grammatical error ('उसने... विफल रही') and uses awkward phrasing.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is grammatically correct and flows naturally, whereas Translation A contains a grammatical error ('उसने... विफल रही') and uses awkward phrasing."
+  },
+  {
+    "item_id": 2,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is better because it retains the term 'gala' (which is commonly understood in this context) and uses 'पब्लिसिटी टीम' and 'मुलाक़ात', which sound more natural and accurate than the choices in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is better because it retains the term 'gala' (which is commonly understood in this context) and uses 'पब्लिसिटी टीम' and 'मुलाक़ात', which sound more natural and accurate than the choices in A."
+  },
+  {
+    "item_id": 2,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains the term 'gala' and uses more natural phrasing for the publicity team, whereas Translation B uses 'रात्रिभोज' (dinner) which is an unnecessary interpretation of 'gala'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A maintains the term 'gala' and uses more natural phrasing for the publicity team, whereas Translation B uses 'रात्रिभोज' (dinner) which is an unnecessary interpretation of 'gala'."
+  },
+  {
+    "item_id": 3,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi terminology ('संघ' for union and 'ईमानदारी से' for 'in good faith') compared to Translation A, which uses transliterated terms and a slightly less idiomatic phrasing.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi terminology ('संघ' for union and 'ईमानदारी से' for 'in good faith') compared to Translation A, which uses transliterated terms and a slightly less idiomatic phrasing."
+  },
+  {
+    "item_id": 3,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing for 'negotiating in good faith' (ईमानदारी से बातचीत) and 'waste of time' compared to Translation B, which uses a slightly clunky literal translation for 'good faith'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing for 'negotiating in good faith' (ईमानदारी से बातचीत) and 'waste of time' compared to Translation B, which uses a slightly clunky literal translation for 'good faith'."
+  },
+  {
+    "item_id": 4,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains better grammatical flow and accurately captures the structure of the original sentence, whereas Translation B has a slight grammatical error in the phrasing of the accusation ('उसे... आरोप लगाते हुए').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains better grammatical flow and accurately captures the structure of the original sentence, whereas Translation B has a slight grammatical error in the phrasing of the accusation ('उसे... आरोप लगाते हुए')."
+  },
+  {
+    "item_id": 4,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is better because it correctly uses 'जोर देकर कहा' to capture 'insisted' and uses more natural phrasing for the pronouns and the verification clause compared to A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is better because it correctly uses 'जोर देकर कहा' to capture 'insisted' and uses more natural phrasing for the pronouns and the verification clause compared to A."
+  },
+  {
+    "item_id": 5,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A captures the nuance of 'countered' (जवाब दिया) more accurately than Translation B, and 'अनुभवहीनता' is a more concise and natural way to express 'lack of experience' in this context.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A captures the nuance of 'countered' (जवाब दिया) more accurately than Translation B, and 'अनुभवहीनता' is a more concise and natural way to express 'lack of experience' in this context."
+  },
+  {
+    "item_id": 5,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is slightly better as it uses 'अनुभवहीनता' (inexperience) which is more natural and concise than 'अनुभव की कमी' (lack of experience) in this context, and it correctly includes the 'के' after 'स्टार्टअप' for better grammatical flow.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is slightly better as it uses 'अनुभवहीनता' (inexperience) which is more natural and concise than 'अनुभव की कमी' (lack of experience) in this context, and it correctly includes the 'के' after 'स्टार्टअप' for better grammatical flow."
+  },
+  {
+    "item_id": 6,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B flows more naturally in Hindi, particularly with the use of 'सहयोगियों' for colleagues and 'सिद्धांतपरक कदम' for principled stand, whereas Translation A's phrasing is slightly more literal and clunky.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B flows more naturally in Hindi, particularly with the use of 'सहयोगियों' for colleagues and 'सिद्धांतपरक कदम' for principled stand, whereas Translation A's phrasing is slightly more literal and clunky."
+  },
+  {
+    "item_id": 6,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi, particularly in its use of 'सिद्धांतपरक कदम' and the structure of the contrast between the colleagues' and supervisor's opinions.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi, particularly in its use of 'सिद्धांतपरक कदम' and the structure of the contrast between the colleagues' and supervisor's opinions."
+  },
+  {
+    "item_id": 7,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurate; it correctly translates 'methodology' as 'विधि' (or 'पद्धति') and captures the nuance of the editor's description better than Translation B, which uses awkward phrasing like 'राजनीतिक प्रेरित कहा'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurate; it correctly translates 'methodology' as 'विधि' (or 'पद्धति') and captures the nuance of the editor's description better than Translation B, which uses awkward phrasing like 'राजनीतिक प्रेरित कहा'."
+  },
+  {
+    "item_id": 7,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more accurate and fluent; it correctly translates 'methodology' as 'विधि' (or 'पद्धति') and 'dismissed' as 'खारिज कर दिया', whereas Translation A misses the 'dismissed' action and uses a less natural phrasing for 'methodology'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more accurate and fluent; it correctly translates 'methodology' as 'विधि' (or 'पद्धति') and 'dismissed' as 'खारिज कर दिया', whereas Translation A misses the 'dismissed' action and uses a less natural phrasing for 'methodology'."
+  },
+  {
+    "item_id": 8,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more appropriate formal Hindi terminology (e.g., 'व्यावसायिक भागीदार' instead of 'व्यापार साझेदार' and 'सम्मेलन कक्ष' instead of 'कॉन्फ्रेंस रूम') and maintains better grammatical flow compared to Translation B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more appropriate formal Hindi terminology (e.g., 'व्यावसायिक भागीदार' instead of 'व्यापार साझेदार' and 'सम्मेलन कक्ष' instead of 'कॉन्फ्रेंस रूम') and maintains better grammatical flow compared to Translation B."
+  },
+  {
+    "item_id": 8,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural and accurate Hindi terminology such as 'मुवक्किल' for client and 'व्यावसायिक भागीदार' for business partner, whereas Translation A relies on transliterated English terms like 'क्लाइंट' and 'कॉन्फ्रेंस रूम'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural and accurate Hindi terminology such as 'मुवक्किल' for client and 'व्यावसायिक भागीदार' for business partner, whereas Translation A relies on transliterated English terms like 'क्लाइंट' and 'कॉन्फ्रेंस रूम'."
+  },
+  {
+    "item_id": 9,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural Hindi phrasing and correct grammatical gender for 'अनुशासन नीति', whereas Translation B contains a gender error ('नया' instead of 'नई') and uses slightly less formal vocabulary.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural Hindi phrasing and correct grammatical gender for 'अनुशासन नीति', whereas Translation B contains a gender error ('नया' instead of 'नई') and uses slightly less formal vocabulary."
+  },
+  {
+    "item_id": 9,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi phrasing for 'parents' (माता-पिता) and 'disciplinary policy' (अनुशासन नीति), whereas Translation A contains a grammatical gender error ('नया अनुशासनात्मक नीति').\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi phrasing for 'parents' (माता-पिता) and 'disciplinary policy' (अनुशासन नीति), whereas Translation A contains a grammatical gender error ('नया अनुशासनात्मक नीति')."
+  },
+  {
+    "item_id": 10,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurately captures the nuance of 'not all' and 'warrant' compared to Translation B, which sounds slightly less natural in its phrasing of 'योग्य गंभीर'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurately captures the nuance of 'not all' and 'warrant' compared to Translation B, which sounds slightly less natural in its phrasing of 'योग्य गंभीर'."
+  },
+  {
+    "item_id": 10,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B more accurately captures the nuance of 'Not all of the' (सुरक्षा उल्लंघनों में से सभी को) and includes the past tense marker 'था', which better reflects the original sentence structure.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B more accurately captures the nuance of 'Not all of the' (सुरक्षा उल्लंघनों में से सभी को) and includes the past tense marker 'था', which better reflects the original sentence structure."
+  },
+  {
+    "item_id": 11,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically accurate in its phrasing of the authorization and the conditional clause compared to Translation A, which uses slightly awkward literal translations like 'प्रतिनिधित्व करता है' for 'represents' in this context.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically accurate in its phrasing of the authorization and the conditional clause compared to Translation A, which uses slightly awkward literal translations like 'प्रतिनिधित्व करता है' for 'represents' in this context."
+  },
+  {
+    "item_id": 11,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is better because it correctly translates 'counterparty' as 'प्रतिपक्ष' and maintains the technical term 'एक्सपोजर' (or 'जोखिम'), whereas Translation A uses a slightly less natural phrasing for the counterparty clause.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is better because it correctly translates 'counterparty' as 'प्रतिपक्ष' and maintains the technical term 'एक्सपोजर' (or 'जोखिम'), whereas Translation A uses a slightly less natural phrasing for the counterparty clause."
+  },
+  {
+    "item_id": 12,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically complete, whereas Translation B is incomplete and lacks a proper verb at the end of the second clause.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically complete, whereas Translation B is incomplete and lacks a proper verb at the end of the second clause."
+  },
+  {
+    "item_id": 12,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is grammatically complete and flows more naturally, whereas Translation A is an incomplete sentence because the second clause lacks a main verb.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is grammatically complete and flows more naturally, whereas Translation A is an incomplete sentence because the second clause lacks a main verb."
+  },
+  {
+    "item_id": 13,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more accurate as it correctly captures the 'signed up' aspect and the specific detail that all twelve assessments were completed, whereas Translation A misses the 'all' quantifier and the 'signed up' context.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more accurate as it correctly captures the 'signed up' aspect and the specific detail that all twelve assessments were completed, whereas Translation A misses the 'all' quantifier and the 'signed up' context."
+  },
+  {
+    "item_id": 13,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more accurate and natural, as it correctly captures the nuance of 'few of the volunteers' and uses a more appropriate structure for the second clause compared to Translation B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more accurate and natural, as it correctly captures the nuance of 'few of the volunteers' and uses a more appropriate structure for the second clause compared to Translation B."
+  },
+  {
+    "item_id": 14,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is slightly more natural and concise, particularly in its use of 'अभियोजन' and 'प्रमाण' compared to the slightly more verbose phrasing in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is slightly more natural and concise, particularly in its use of 'अभियोजन' and 'प्रमाण' compared to the slightly more verbose phrasing in A."
+  },
+  {
+    "item_id": 14,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing for 'some of the witnesses' (गवाहों में से कुछ) and 'concrete evidence' (ठोस साक्ष्य), making it slightly more fluent and accurate in a legal context than Translation A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing for 'some of the witnesses' (गवाहों में से कुछ) and 'concrete evidence' (ठोस साक्ष्य), making it slightly more fluent and accurate in a legal context than Translation A."
+  },
+  {
+    "item_id": 15,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B captures the nuance of 'legal exposure' (कानूनी जोखिम) more accurately in the context of the sentence structure and flows more naturally in Hindi compared to A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B captures the nuance of 'legal exposure' (कानूनी जोखिम) more accurately in the context of the sentence structure and flows more naturally in Hindi compared to A."
+  },
+  {
+    "item_id": 15,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A captures the nuance of 'legal exposure' and the complexity of the sentence more naturally and accurately than Translation B, which misses the nuance of the extent of the risk.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A captures the nuance of 'legal exposure' and the complexity of the sentence more naturally and accurately than Translation B, which misses the nuance of the extent of the risk."
+  },
+  {
+    "item_id": 16,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more grammatically accurate and formal, whereas Translation B contains a grammatical error in the phrase 'उनका फ़ाइल विचार करने से पहले' which should be 'उनकी फ़ाइल पर विचार करने से पहले'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more grammatically accurate and formal, whereas Translation B contains a grammatical error in the phrase 'उनका फ़ाइल विचार करने से पहले' which should be 'उनकी फ़ाइल पर विचार करने से पहले'."
+  },
+  {
+    "item_id": 16,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more grammatically accurate and flows better in formal Hindi, particularly in its use of 'प्रत्येक आवेदक' and the phrasing of the requirement clause.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more grammatically accurate and flows better in formal Hindi, particularly in its use of 'प्रत्येक आवेदक' and the phrasing of the requirement clause."
+  },
+  {
+    "item_id": 17,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A captures the nuance of 'insisted' and 'disputed clauses' more accurately than B, and its grammatical structure flows more naturally in Hindi.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A captures the nuance of 'insisted' and 'disputed clauses' more accurately than B, and its grammatical structure flows more naturally in Hindi."
+  },
+  {
+    "item_id": 17,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is grammatically more consistent and flows better, whereas Translation B contains a grammatical error in the final verb phrase ('समीक्षा नहीं कर लेता' instead of 'समीक्षा नहीं कर ली').\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is grammatically more consistent and flows better, whereas Translation B contains a grammatical error in the final verb phrase ('समीक्षा नहीं कर लेता' instead of 'समीक्षा नहीं कर ली')."
+  },
+  {
+    "item_id": 18,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing ('उसकी बात' instead of 'उसकी व्याख्या' for 'explanation' in this context, and 'अगली दोपहर' is more idiomatic) and maintains a better tone compared to Translation B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing ('उसकी बात' instead of 'उसकी व्याख्या' for 'explanation' in this context, and 'अगली दोपहर' is more idiomatic) and maintains a better tone compared to Translation B."
+  },
+  {
+    "item_id": 18,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing ('युवक' instead of 'वह युवा', 'फोन करने' instead of 'कॉल करने') and correctly translates 'explanation' as 'व्याख्या' (or 'बात'), whereas Translation A's phrasing is slightly less idiomatic.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing ('युवक' instead of 'वह युवा', 'फोन करने' instead of 'कॉल करने') and correctly translates 'explanation' as 'व्याख्या' (or 'बात'), whereas Translation A's phrasing is slightly less idiomatic."
+  },
+  {
+    "item_id": 19,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains a more natural flow and uses more appropriate vocabulary ('सावधानी से भरे स्वर' vs 'थोड़ी सतर्क स्वर') compared to Translation B, which contains grammatical errors like 'बैग ले ली' instead of 'बैग ले लिया'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains a more natural flow and uses more appropriate vocabulary ('सावधानी से भरे स्वर' vs 'थोड़ी सतर्क स्वर') compared to Translation B, which contains grammatical errors like 'बैग ले ली' instead of 'बैग ले लिया'."
+  },
+  {
+    "item_id": 19,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is better because it uses appropriate honorifics ('उनका', 'वे', 'चाहते हैं') consistent with the context of a professor, whereas Translation B incorrectly uses informal pronouns ('वह', 'उसका') which sounds disrespectful in Hindi.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is better because it uses appropriate honorifics ('उनका', 'वे', 'चाहते हैं') consistent with the context of a professor, whereas Translation B incorrectly uses informal pronouns ('वह', 'उसका') which sounds disrespectful in Hindi."
+  },
+  {
+    "item_id": 20,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically accurate, particularly in its phrasing of 'राजनीतिक विचारों की दिशा' compared to the slightly awkward 'राजनीतिक विचारधारा के दिशा' in B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically accurate, particularly in its phrasing of 'राजनीतिक विचारों की दिशा' compared to the slightly awkward 'राजनीतिक विचारधारा के दिशा' in B."
+  },
+  {
+    "item_id": 20,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically accurate in its phrasing of 'political views' and 'worried about', whereas Translation A uses slightly awkward phrasing for the political views part.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically accurate in its phrasing of 'political views' and 'worried about', whereas Translation A uses slightly awkward phrasing for the political views part."
+  },
+  {
+    "item_id": 21,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त' for follow-up) and maintains a better flow compared to the slightly more literal and stiff phrasing in Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त' for follow-up) and maintains a better flow compared to the slightly more literal and stiff phrasing in Translation A."
+  },
+  {
+    "item_id": 21,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त प्रश्न' for follow-up questions) and maintains better grammatical consistency regarding the director's gender compared to Translation B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त प्रश्न' for follow-up questions) and maintains better grammatical consistency regarding the director's gender compared to Translation B."
+  },
+  {
+    "item_id": 22,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains better grammatical consistency and accurately captures the nuance of the original sentence, whereas Translation B has awkward phrasing regarding the manuscript and the tense of the final clause.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains better grammatical consistency and accurately captures the nuance of the original sentence, whereas Translation B has awkward phrasing regarding the manuscript and the tense of the final clause."
+  },
+  {
+    "item_id": 22,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more accurate in its use of honorifics ('उन्होंने', 'उनसे') and captures the nuance of 'visibly aged' and 'quiet voice' more naturally than A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more accurate in its use of honorifics ('उन्होंने', 'उनसे') and captures the nuance of 'visibly aged' and 'quiet voice' more naturally than A."
+  },
+  {
+    "item_id": 23,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing ('परम्परागत रूप से' and 'कृपा करेंगे') compared to Translation A, which uses awkward literal translations like 'बैठने की अच्छाई करेंगे'.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing ('परम्परागत रूप से' and 'कृपा करेंगे') compared to Translation A, which uses awkward literal translations like 'बैठने की अच्छाई करेंगे'."
+  },
+  {
+    "item_id": 23,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing for 'customary manner' and 'engagement' compared to Translation B, which uses an awkward literal translation for 'kindness'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing for 'customary manner' and 'engagement' compared to Translation B, which uses an awkward literal translation for 'kindness'."
+  },
+  {
+    "item_id": 24,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi terminology ('कार्यालय सहायक' instead of transliterated 'ऑफिस असिस्टेंट') and maintains better grammatical consistency regarding the tense of the chairman's tea consumption.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi terminology ('कार्यालय सहायक' instead of transliterated 'ऑफिस असिस्टेंट') and maintains better grammatical consistency regarding the tense of the chairman's tea consumption."
+  },
+  {
+    "item_id": 24,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more formal and appropriate Hindi vocabulary (e.g., 'जिम्मेदारियों' instead of 'कार्यों', 'बताया' instead of 'सूचित कर दिया' in a natural flow) and maintains better grammatical consistency compared to Translation B, which uses awkward phrasing like 'चेयरमैन का इंतजार है'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more formal and appropriate Hindi vocabulary (e.g., 'जिम्मेदारियों' instead of 'कार्यों', 'बताया' instead of 'सूचित कर दिया' in a natural flow) and maintains better grammatical consistency compared to Translation B, which uses awkward phrasing like 'चेयरमैन का इंतजार है'."
+  },
+  {
+    "item_id": 25,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A correctly interprets 'the bank along the river' as the riverbank, whereas Translation B incorrectly suggests that the bank (financial institution) itself was being eroded by the monsoons.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A correctly interprets 'the bank along the river' as the riverbank, whereas Translation B incorrectly suggests that the bank (financial institution) itself was being eroded by the monsoons."
+  },
+  {
+    "item_id": 25,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more accurate because it correctly identifies that the riverbank was being eroded, whereas Translation A incorrectly suggests that the bank (the financial institution) was being eroded by the monsoons.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more accurate because it correctly identifies that the riverbank was being eroded, whereas Translation A incorrectly suggests that the bank (the financial institution) was being eroded by the monsoons."
+  },
+  {
+    "item_id": 26,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more accurate and natural; it correctly translates 'foothills' as 'फुटहिल्स' (or could have used 'तलहटी') and captures the meaning of 'unpredictable' and 'flash floods' better than Translation B, which uses slightly awkward phrasing.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more accurate and natural; it correctly translates 'foothills' as 'फुटहिल्स' (or could have used 'तलहटी') and captures the meaning of 'unpredictable' and 'flash floods' better than Translation B, which uses slightly awkward phrasing."
+  },
+  {
+    "item_id": 26,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural Hindi terminology ('पहाड़ी क्षेत्रों' for foothills and 'अनिश्चित' for unpredictable) compared to Translation B, which uses the transliterated term 'फुटहिल्स' and the less common 'अप्रत्याशित'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural Hindi terminology ('पहाड़ी क्षेत्रों' for foothills and 'अनिश्चित' for unpredictable) compared to Translation B, which uses the transliterated term 'फुटहिल्स' and the less common 'अप्रत्याशित'."
+  },
+  {
+    "item_id": 27,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically sound, whereas Translation B uses awkward phrasing ('उचित लगना कि वह ऐसा मामला आगे लाए') and unnecessarily transliterates 'fair-housing' instead of translating it.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically sound, whereas Translation B uses awkward phrasing ('उचित लगना कि वह ऐसा मामला आगे लाए') and unnecessarily transliterates 'fair-housing' instead of translating it."
+  },
+  {
+    "item_id": 27,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically sound, whereas Translation A uses an awkward sentence structure ('अदालत के एक अधिकारी को यह उचित लगना कि वह...') that does not flow naturally in Hindi.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically sound, whereas Translation A uses an awkward sentence structure ('अदालत के एक अधिकारी को यह उचित लगना कि वह...') that does not flow naturally in Hindi."
+  },
+  {
+    "item_id": 28,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurate; it correctly translates 'bookshop' as 'पुस्तकालय' (or 'किताबों की दुकान') and uses more natural phrasing for the description of the corner, whereas Translation B contains grammatical errors like 'वह संकरी कोना' (incorrect gender agreement).\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurate; it correctly translates 'bookshop' as 'पुस्तकालय' (or 'किताबों की दुकान') and uses more natural phrasing for the description of the corner, whereas Translation B contains grammatical errors like 'वह संकरी कोना' (incorrect gender agreement)."
+  },
+  {
+    "item_id": 28,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and accurate; it correctly translates 'bookshop' as 'किताबों की दुकान' (or similar context) rather than 'पुस्तकालय' (library), and uses more idiomatic phrasing like 'चलाया करता था' and 'गंद लिए हुए है' compared to the awkward literal translations in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and accurate; it correctly translates 'bookshop' as 'किताबों की दुकान' (or similar context) rather than 'पुस्तकालय' (library), and uses more idiomatic phrasing like 'चलाया करता था' and 'गंद लिए हुए है' compared to the awkward literal translations in A."
+  },
+  {
+    "item_id": 29,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more accurate and grammatically sound, particularly in its translation of 'resolved' as 'संकल्प लिया' and its better handling of the complex clause regarding accounting.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more accurate and grammatically sound, particularly in its translation of 'resolved' as 'संकल्प लिया' and its better handling of the complex clause regarding accounting."
+  },
+  {
+    "item_id": 29,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more accurate in its translation of 'resolved' (संकल्प लिया) and 'addressed' (संबोधित किया जाएगा), and it maintains a more formal tone consistent with the source text compared to Translation A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more accurate in its translation of 'resolved' (संकल्प लिया) and 'addressed' (संबोधित किया जाएगा), and it maintains a more formal tone consistent with the source text compared to Translation A."
+  },
+  {
+    "item_id": 30,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and accurate; Translation A contains grammatical errors such as 'संपादक के पांडुलिपि' (should be 'की') and 'भरपूर नहीं था' which sounds unnatural in this context.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and accurate; Translation A contains grammatical errors such as 'संपादक के पांडुलिपि' (should be 'की') and 'भरपूर नहीं था' which sounds unnatural in this context."
+  },
+  {
+    "item_id": 30,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and accurate; Translation B contains grammatical errors, such as using 'संपादक के पांडुलिपि' instead of 'संपादक की पांडुलिपि'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and accurate; Translation B contains grammatical errors, such as using 'संपादक के पांडुलिपि' instead of 'संपादक की पांडुलिपि'."
+  },
+  {
+    "item_id": 31,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is better because it correctly translates 'ground floor' as 'भूतल' and maintains a more formal tone suitable for legal content, whereas Translation B uses the transliterated 'ग्राउंड फ़्लोर'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is better because it correctly translates 'ground floor' as 'भूतल' and maintains a more formal tone suitable for legal content, whereas Translation B uses the transliterated 'ग्राउंड फ़्लोर'."
+  },
+  {
+    "item_id": 31,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and uses more natural phrasing for legal terminology, whereas Translation B contains a grammatical error ('यह आधार पर' instead of 'इस आधार पर') and slightly awkward phrasing.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and uses more natural phrasing for legal terminology, whereas Translation B contains a grammatical error ('यह आधार पर' instead of 'इस आधार पर') and slightly awkward phrasing."
+  },
+  {
+    "item_id": 32,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses the standard legal transliteration 'प्रॉमिसरी एस्टोपेल' which is more recognizable in Indian legal contexts than the literal translation in B, and it maintains better grammatical flow regarding the causal relationship of the expenditure.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses the standard legal transliteration 'प्रॉमिसरी एस्टोपेल' which is more recognizable in Indian legal contexts than the literal translation in B, and it maintains better grammatical flow regarding the causal relationship of the expenditure."
+  },
+  {
+    "item_id": 32,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses a more appropriate Hindi legal term ('वचनात्मक प्रतिबंध') for 'promissory estoppel' compared to the transliteration used in B, and it flows more naturally as a formal legal sentence.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses a more appropriate Hindi legal term ('वचनात्मक प्रतिबंध') for 'promissory estoppel' compared to the transliteration used in B, and it flows more naturally as a formal legal sentence."
+  },
+  {
+    "item_id": 33,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more appropriate Hindi terminology ('आनुवंशिकविद्' and 'विभाजन') compared to the transliterated 'जेनेटिसिस्ट' and slightly less natural phrasing in Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more appropriate Hindi terminology ('आनुवंशिकविद्' and 'विभाजन') compared to the transliterated 'जेनेटिसिस्ट' and slightly less natural phrasing in Translation A."
+  },
+  {
+    "item_id": 33,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more appropriate Hindi terminology ('आनुवंशिकविद्' and 'मातृवंशीय शाखाओं') compared to the transliterated terms used in Translation B, resulting in a more formal and accurate scientific tone.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more appropriate Hindi terminology ('आनुवंशिकविद्' and 'मातृवंशीय शाखाओं') compared to the transliterated terms used in Translation B, resulting in a more formal and accurate scientific tone."
+  },
+  {
+    "item_id": 34,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically accurate, whereas Translation B contains a grammatical error ('अपनी' instead of 'अपने') and awkward phrasing ('का कारण बना').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically accurate, whereas Translation B contains a grammatical error ('अपनी' instead of 'अपने') and awkward phrasing ('का कारण बना')."
+  },
+  {
+    "item_id": 34,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically natural in Hindi, whereas Translation A has awkward phrasing regarding the cause-and-effect structure ('...का कारण बना').\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically natural in Hindi, whereas Translation A has awkward phrasing regarding the cause-and-effect structure ('...का कारण बना')."
+  },
+  {
+    "item_id": 35,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains a more natural sentence structure and uses terminology that is clearer and more consistent with medical contexts in Hindi compared to the slightly awkward phrasing in B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains a more natural sentence structure and uses terminology that is clearer and more consistent with medical contexts in Hindi compared to the slightly awkward phrasing in B."
+  },
+  {
+    "item_id": 35,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi and uses more appropriate terminology for 'progressively erode' (क्रमशः घिसा-पीसा कर सकता है) compared to Translation B, which has minor grammatical awkwardness regarding the object markers.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi and uses more appropriate terminology for 'progressively erode' (क्रमशः घिसा-पीसा कर सकता है) compared to Translation B, which has minor grammatical awkwardness regarding the object markers."
+  },
+  {
+    "item_id": 36,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically sound in Hindi, particularly in how it structures the conditional clause regarding memoization, whereas Translation A uses a literal and slightly awkward translation of the 'unless' structure.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically sound in Hindi, particularly in how it structures the conditional clause regarding memoization, whereas Translation A uses a literal and slightly awkward translation of the 'unless' structure."
+  },
+  {
+    "item_id": 36,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural Hindi phrasing for the conditional structure and correctly translates 'recursive descent parser' as 'पुनरावर्ती अवरोह पार्सर', whereas B uses a transliteration that is less formal.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural Hindi phrasing for the conditional structure and correctly translates 'recursive descent parser' as 'पुनरावर्ती अवरोह पार्सर', whereas B uses a transliteration that is less formal."
+  },
+  {
+    "item_id": 37,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more accurate legal terminology for 'arbitral tribunal' (transliterated) and 'respondent' (उत्तरदाता), whereas Translation A incorrectly translates 'force majeure' as 'बल का अधिकार' (right of force) instead of the standard legal concept of 'अप्रत्याशित घटना' or 'बलपूर्वक कारण'.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more accurate legal terminology for 'arbitral tribunal' (transliterated) and 'respondent' (उत्तरदाता), whereas Translation A incorrectly translates 'force majeure' as 'बल का अधिकार' (right of force) instead of the standard legal concept of 'अप्रत्याशित घटना' or 'बलपूर्वक कारण'."
+  },
+  {
+    "item_id": 37,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more accurate legal terminology ('अर्बिट्रेशन ट्राइब्यूनल' and 'उत्तरदाता') and correctly translates 'force majeure' as 'बलपूर्वक कारण' (or force majeure), whereas Translation B uses an incorrect and confusing translation for 'force majeure' ('बल के अधिकार').\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more accurate legal terminology ('अर्बिट्रेशन ट्राइब्यूनल' and 'उत्तरदाता') and correctly translates 'force majeure' as 'बलपूर्वक कारण' (or force majeure), whereas Translation B uses an incorrect and confusing translation for 'force majeure' ('बल के अधिकार')."
+  },
+  {
+    "item_id": 38,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more accurate terminology ('स्ट्रेन' for strain, 'दस्तावेज़ीकृत' for documented) and flows more naturally in Hindi compared to Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more accurate terminology ('स्ट्रेन' for strain, 'दस्तावेज़ीकृत' for documented) and flows more naturally in Hindi compared to Translation A."
+  },
+  {
+    "item_id": 38,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more accurate terminology for 'diverged' (विभाजित) and 'community transmission' (सामुदायिक संचरण) compared to Translation A, which uses less precise terms like 'अलग हो गया' and 'सामुदायिक संक्रमण'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more accurate terminology for 'diverged' (विभाजित) and 'community transmission' (सामुदायिक संचरण) compared to Translation A, which uses less precise terms like 'अलग हो गया' and 'सामुदायिक संक्रमण'."
+  },
+  {
+    "item_id": 39,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains the structure of the original sentence more accurately by using a relative clause ('जो...') to describe the committee, whereas Translation B changes the sentence structure significantly by starting with 'जिस समिति ने'. Additionally, Translation A's phrasing 'सुझाव देने से रुक गई' is a more natural translation of 'stopped short of suggesting' than Translation B's 'सुझाव देने से बचा'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains the structure of the original sentence more accurately by using a relative clause ('जो...') to describe the committee, whereas Translation B changes the sentence structure significantly by starting with 'जिस समिति ने'. Additionally, Translation A's phrasing 'सुझाव देने से रुक गई' is a more natural translation of 'stopped short of suggesting' than Translation B's 'सुझाव देने से बचा'."
+  },
+  {
+    "item_id": 39,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi, particularly in its phrasing of the recommendation and the concluding clause, whereas Translation B uses slightly awkward phrasing like 'यह यह सुझाव देने से रुक गई'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi, particularly in its phrasing of the recommendation and the concluding clause, whereas Translation B uses slightly awkward phrasing like 'यह यह सुझाव देने से रुक गई'."
+  },
+  {
+    "item_id": 40,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is grammatically correct and flows naturally, whereas Translation B contains gender agreement errors (e.g., 'दी गई आश्वासन' instead of 'दिए गए आश्वासन' and 'आया वह घोषणा' instead of 'आई वह घोषणा').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is grammatically correct and flows naturally, whereas Translation B contains gender agreement errors (e.g., 'दी गई आश्वासन' instead of 'दिए गए आश्वासन' and 'आया वह घोषणा' instead of 'आई वह घोषणा')."
+  },
+  {
+    "item_id": 40,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, particularly in its use of 'आश्वस्त करने के बावजूद' and the natural placement of the clause describing the staff's preparations, whereas Translation A contains grammatical errors like 'दी गई आश्वासन' and awkward phrasing.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, particularly in its use of 'आश्वस्त करने के बावजूद' and the natural placement of the clause describing the staff's preparations, whereas Translation A contains grammatical errors like 'दी गई आश्वासन' and awkward phrasing."
+  },
+  {
+    "item_id": 41,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B flows much more naturally in Hindi, whereas Translation A uses awkward phrasing and literal translations like 'अनुपयोगी सम्मेलन-कक्ष' which sound unnatural compared to the more standard terminology used in B.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B flows much more naturally in Hindi, whereas Translation A uses awkward phrasing and literal translations like 'अनुपयोगी सम्मेलन-कक्ष' which sound unnatural compared to the more standard terminology used in B."
+  },
+  {
+    "item_id": 41,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi and captures the nuance of the original sentence structure more effectively than Translation B, which feels slightly clunky in its phrasing.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi and captures the nuance of the original sentence structure more effectively than Translation B, which feels slightly clunky in its phrasing."
+  },
+  {
+    "item_id": 42,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural and accurate terminology for academic concepts like 'periodisation' (अवधि निर्धारण) and 'political mobilisation' (राजनीतिक लामबंदी/संगठन), whereas Translation A contains awkward phrasing and mistranslations like 'छोटी पीढ़ी' for 'younger generation'.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural and accurate terminology for academic concepts like 'periodisation' (अवधि निर्धारण) and 'political mobilisation' (राजनीतिक लामबंदी/संगठन), whereas Translation A contains awkward phrasing and mistranslations like 'छोटी पीढ़ी' for 'younger generation'."
+  },
+  {
+    "item_id": 42,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurately captures the meaning of 'periodisation' and 'political mobilisation', whereas Translation B contains awkward phrasing and mistranslates 'late-colonial' as 'late-colonialist'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurately captures the meaning of 'periodisation' and 'political mobilisation', whereas Translation B contains awkward phrasing and mistranslates 'late-colonial' as 'late-colonialist'."
+  },
+  {
+    "item_id": 43,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains the structure of the original sentence more accurately, whereas Translation B alters the sentence structure significantly and uses less appropriate terminology for 'demilitarisation' (निरस्त्रीकरण usually refers to disarmament rather than demilitarisation).\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains the structure of the original sentence more accurately, whereas Translation B alters the sentence structure significantly and uses less appropriate terminology for 'demilitarisation' (निरस्त्रीकरण usually refers to disarmament rather than demilitarisation)."
+  },
+  {
+    "item_id": 43,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and accurate in its phrasing, particularly in how it handles the complex sentence structure and the translation of 'demilitarisation' and 'unenforceable' compared to Translation A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and accurate in its phrasing, particularly in how it handles the complex sentence structure and the translation of 'demilitarisation' and 'unenforceable' compared to Translation A."
+  },
+  {
+    "item_id": 44,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurately captures the nuance of the original sentence, whereas Translation B uses awkward phrasing like 'शुरुआती रिटर्न' and 'पक्ष में दिखाया' which sounds unnatural in Hindi.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurately captures the nuance of the original sentence, whereas Translation B uses awkward phrasing like 'शुरुआती रिटर्न' and 'पक्ष में दिखाया' which sounds unnatural in Hindi."
+  },
+  {
+    "item_id": 44,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and uses more natural Hindi terminology (e.g., 'प्रारंभिक रिपोर्ट' instead of 'शुरुआती रिटर्न' and 'अनुकूल प्रतीत हो रही थी' instead of the awkward phrasing in A) to convey the meaning of the source sentence.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and uses more natural Hindi terminology (e.g., 'प्रारंभिक रिपोर्ट' instead of 'शुरुआती रिटर्न' and 'अनुकूल प्रतीत हो रही थी' instead of the awkward phrasing in A) to convey the meaning of the source sentence."
+  },
+  {
+    "item_id": 45,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, correctly attributing the action of presenting evidence to the neuroscientist, whereas Translation A has a disjointed sentence structure that makes the subject unclear.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, correctly attributing the action of presenting evidence to the neuroscientist, whereas Translation A has a disjointed sentence structure that makes the subject unclear."
+  },
+  {
+    "item_id": 45,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains a more natural sentence structure and accurately reflects the original meaning, whereas Translation B incorrectly suggests the neuroscientist was based on the data rather than using it.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A maintains a more natural sentence structure and accurately reflects the original meaning, whereas Translation B incorrectly suggests the neuroscientist was based on the data rather than using it."
+  },
+  {
+    "item_id": 46,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B maintains the structure of the original sentence more effectively by keeping the descriptions of the two families as appositives, whereas Translation A breaks the flow by turning them into separate clauses.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B maintains the structure of the original sentence more effectively by keeping the descriptions of the two families as appositives, whereas Translation A breaks the flow by turning them into separate clauses."
+  },
+  {
+    "item_id": 46,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains the original sentence structure more effectively and captures the nuance of 'negotiation' better than Translation B, which slightly alters the meaning by using 'samjhauta' (compromise).\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A maintains the original sentence structure more effectively and captures the nuance of 'negotiation' better than Translation B, which slightly alters the meaning by using 'samjhauta' (compromise)."
+  },
+  {
+    "item_id": 47,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A provides a more natural and accurate translation of 'ostensibly' as 'कथित तौर पर' and uses better phrasing for 'gentrify' compared to the transliteration used in B, while maintaining high fluency.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A provides a more natural and accurate translation of 'ostensibly' as 'कथित तौर पर' and uses better phrasing for 'gentrify' compared to the transliteration used in B, while maintaining high fluency."
+  },
+  {
+    "item_id": 47,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more precise vocabulary ('अभिजात्यीकरण' for gentrification, 'मूलतः' for ostensibly) and maintains a more natural flow compared to Translation B, which uses the less accurate 'आधुनिक बनाने' for gentrification.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more precise vocabulary ('अभिजात्यीकरण' for gentrification, 'मूलतः' for ostensibly) and maintains a more natural flow compared to Translation B, which uses the less accurate 'आधुनिक बनाने' for gentrification."
+  },
+  {
+    "item_id": 48,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more accurate in its phrasing of 'irrigation channels' (सिंचाई चैनलों) and maintains the structure of the original sentence better than Translation B, which uses the less precise term 'जलमार्गों' (waterways).\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more accurate in its phrasing of 'irrigation channels' (सिंचाई चैनलों) and maintains the structure of the original sentence better than Translation B, which uses the less precise term 'जलमार्गों' (waterways)."
+  },
+  {
+    "item_id": 48,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and accurate; Translation B uses a clunky phrasing ('बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ') that misinterprets the original meaning of the agreement being reached without a written record.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and accurate; Translation B uses a clunky phrasing ('बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ') that misinterprets the original meaning of the agreement being reached without a written record."
+  },
+  {
+    "item_id": 49,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically accurate, whereas Translation A contains a typo ('साततीस') and awkward phrasing regarding the colleagues' plans.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically accurate, whereas Translation A contains a typo ('साततीस') and awkward phrasing regarding the colleagues' plans."
+  },
+  {
+    "item_id": 49,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and grammatically accurate, whereas Translation B contains a typo ('साततीस') and uses 'नफरत' (hate) which is too strong compared to the source 'disliked'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and grammatically accurate, whereas Translation B contains a typo ('साततीस') and uses 'नफरत' (hate) which is too strong compared to the source 'disliked'."
+  },
+  {
+    "item_id": 50,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and fluent in Hindi, particularly in its phrasing of 'अभिभावक' (parents) and the concise translation of the academic evidence clause, whereas A sounds slightly more literal and stiff.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and fluent in Hindi, particularly in its phrasing of 'अभिभावक' (parents) and the concise translation of the academic evidence clause, whereas A sounds slightly more literal and stiff."
+  },
+  {
+    "item_id": 50,
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and fluent in Hindi, whereas Translation B uses a passive voice construction ('सहयोगियों द्वारा चेतावनी दी गई थी') that sounds less idiomatic in this context.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and fluent in Hindi, whereas Translation B uses a passive voice construction ('सहयोगियों द्वारा चेतावनी दी गई थी') that sounds less idiomatic in this context."
+  },
+  {
+    "item_id": 1,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically correct, whereas Translation B contains a grammatical error ('विफल रही' does not agree with the subject 'उसने') and uses awkward phrasing.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically correct, whereas Translation B contains a grammatical error ('विफल रही' does not agree with the subject 'उसने') and uses awkward phrasing."
+  },
+  {
+    "item_id": 1,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically correct, whereas Translation A contains a gender-agreement error ('विफल रही' does not match the subject 'उसने') and uses an awkward phrasing for 'anticipate'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically correct, whereas Translation A contains a gender-agreement error ('विफल रही' does not match the subject 'उसने') and uses an awkward phrasing for 'anticipate'."
+  },
+  {
+    "item_id": 2,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural terminology like 'गाला' (gala) and 'पब्लिसिटी टीम' (publicity team) compared to the slightly awkward 'रात्रिभोज' and 'प्रचार टीम' in A, and 'मुलाक़ात' is a better fit for 'encounter' in this context.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural terminology like 'गाला' (gala) and 'पब्लिसिटी टीम' (publicity team) compared to the slightly awkward 'रात्रिभोज' and 'प्रचार टीम' in A, and 'मुलाक़ात' is a better fit for 'encounter' in this context."
+  },
+  {
+    "item_id": 2,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural terminology ('पब्लिसिटी टीम' and 'मुलाक़ात') compared to the slightly awkward 'प्रचार टीम' and 'मिलन' in Translation B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural terminology ('पब्लिसिटी टीम' and 'मुलाक़ात') compared to the slightly awkward 'प्रचार टीम' and 'मिलन' in Translation B."
+  },
+  {
+    "item_id": 3,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi terminology ('ईमानदारी से' for 'good faith' and 'समय बर्बाद करेंगे' for 'waste of time') compared to the slightly more literal phrasing in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi terminology ('ईमानदारी से' for 'good faith' and 'समय बर्बाद करेंगे' for 'waste of time') compared to the slightly more literal phrasing in A."
+  },
+  {
+    "item_id": 3,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural Hindi terminology ('ईमानदारी से' for 'good faith') compared to the literal and slightly awkward 'अच्छी नीयत से' in Translation B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural Hindi terminology ('ईमानदारी से' for 'good faith') compared to the literal and slightly awkward 'अच्छी नीयत से' in Translation B."
+  },
+  {
+    "item_id": 4,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, particularly in its use of 'त्रैमासिक' for 'quarterly' and the correct handling of the pronoun 'उसकी' to avoid the ambiguity present in Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, particularly in its use of 'त्रैमासिक' for 'quarterly' and the correct handling of the pronoun 'उसकी' to avoid the ambiguity present in Translation A."
+  },
+  {
+    "item_id": 4,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, particularly in its use of 'उन पर' and 'उनके' to maintain appropriate respect and clarity, whereas Translation A uses awkward phrasing like 'उसे... आरोप लगाते हुए'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, particularly in its use of 'उन पर' and 'उनके' to maintain appropriate respect and clarity, whereas Translation A uses awkward phrasing like 'उसे... आरोप लगाते हुए'."
+  },
+  {
+    "item_id": 5,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses 'अनुभवहीनता' (inexperience), which is a more natural and concise translation for 'lack of experience' in this context compared to the slightly wordier 'अनुभव की कमी' used in B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses 'अनुभवहीनता' (inexperience), which is a more natural and concise translation for 'lack of experience' in this context compared to the slightly wordier 'अनुभव की कमी' used in B."
+  },
+  {
+    "item_id": 5,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing, specifically 'असफल लॉन्च' instead of 'विफल लॉन्च' and 'अनुभवहीनता' for 'lack of experience', which flows better in Hindi.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing, specifically 'असफल लॉन्च' instead of 'विफल लॉन्च' and 'अनुभवहीनता' for 'lack of experience', which flows better in Hindi."
+  },
+  {
+    "item_id": 6,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B flows more naturally in Hindi, particularly with the use of 'सहयोगियों' instead of 'सहकर्मियों' and the more idiomatic phrasing 'सिद्धांतपरक कदम' and 'जबकि' to contrast the two viewpoints.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B flows more naturally in Hindi, particularly with the use of 'सहयोगियों' instead of 'सहकर्मियों' and the more idiomatic phrasing 'सिद्धांतपरक कदम' and 'जबकि' to contrast the two viewpoints."
+  },
+  {
+    "item_id": 6,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi, particularly in its use of 'सिद्धांतपरक कदम' and the structure of the contrast between the colleagues' and supervisor's perspectives.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi, particularly in its use of 'सिद्धांतपरक कदम' and the structure of the contrast between the colleagues' and supervisor's perspectives."
+  },
+  {
+    "item_id": 7,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically accurate, particularly in its handling of the plural 'reviewers' and the natural phrasing of the editor's tenure at the journal.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically accurate, particularly in its handling of the plural 'reviewers' and the natural phrasing of the editor's tenure at the journal."
+  },
+  {
+    "item_id": 7,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more accurate and fluent; it correctly translates 'methodology' as 'विधि' (or 'कार्यप्रणाली' is also fine, but 'विधि' fits well here), correctly uses the plural 'समीक्षकों' for 'reviewers', and uses the more natural phrase 'राजनीतिक रूप से प्रेरित' for 'politically motivated'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more accurate and fluent; it correctly translates 'methodology' as 'विधि' (or 'कार्यप्रणाली' is also fine, but 'विधि' fits well here), correctly uses the plural 'समीक्षकों' for 'reviewers', and uses the more natural phrase 'राजनीतिक रूप से प्रेरित' for 'politically motivated'."
+  },
+  {
+    "item_id": 8,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural Hindi phrasing, such as 'व्यावसायिक भागीदार' instead of the slightly awkward 'व्यापार साझेदार' and 'आदान-प्रदान' for 'exchange', while maintaining better grammatical flow.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural Hindi phrasing, such as 'व्यावसायिक भागीदार' instead of the slightly awkward 'व्यापार साझेदार' and 'आदान-प्रदान' for 'exchange', while maintaining better grammatical flow."
+  },
+  {
+    "item_id": 8,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more appropriate formal vocabulary such as 'मुवक्किल' for client and 'व्यावसायिक भागीदार' for business partner, and its sentence structure flows more naturally in Hindi compared to the slightly awkward phrasing in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more appropriate formal vocabulary such as 'मुवक्किल' for client and 'व्यावसायिक भागीदार' for business partner, and its sentence structure flows more naturally in Hindi compared to the slightly awkward phrasing in A."
+  },
+  {
+    "item_id": 9,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses correct grammatical gender for 'अनुशासन नीति' and more natural phrasing for communicating information to students, whereas Translation B contains a gender agreement error ('नया' instead of 'नई') and slightly awkward phrasing.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses correct grammatical gender for 'अनुशासन नीति' and more natural phrasing for communicating information to students, whereas Translation B contains a gender agreement error ('नया' instead of 'नई') and slightly awkward phrasing."
+  },
+  {
+    "item_id": 9,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi phrasing for 'disciplinary policy' (अनुशासन नीति) and 'staff' (कर्मचारियों), whereas Translation A contains a grammatical gender error ('नया' instead of 'नई' for नीति) and slightly awkward phrasing.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi phrasing for 'disciplinary policy' (अनुशासन नीति) and 'staff' (कर्मचारियों), whereas Translation A contains a grammatical gender error ('नया' instead of 'नई' for नीति) and slightly awkward phrasing."
+  },
+  {
+    "item_id": 10,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A accurately captures the nuance of 'Not all of the' by placing the negation correctly, whereas Translation B incorrectly implies that none of the violations were considered serious.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A accurately captures the nuance of 'Not all of the' by placing the negation correctly, whereas Translation B incorrectly implies that none of the violations were considered serious."
+  },
+  {
+    "item_id": 10,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B more accurately captures the nuance of 'not all of' by explicitly phrasing it as 'all of the safety violations... were not considered', whereas A could be misinterpreted as 'none of the violations were considered serious'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B more accurately captures the nuance of 'not all of' by explicitly phrasing it as 'all of the safety violations... were not considered', whereas A could be misinterpreted as 'none of the violations were considered serious'."
+  },
+  {
+    "item_id": 11,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi terminology for financial concepts, such as 'जोखिम' for 'exposure' and 'प्रतिपक्षी' for 'counterparty', making it more fluent and professional than Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi terminology for financial concepts, such as 'जोखिम' for 'exposure' and 'प्रतिपक्षी' for 'counterparty', making it more fluent and professional than Translation A."
+  },
+  {
+    "item_id": 11,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more precise, using 'अधिकृत' for 'authorized' and 'एक्सपोजर' (a standard financial term in this context) instead of the slightly awkward 'जोखिम' for 'exposure'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more precise, using 'अधिकृत' for 'authorized' and 'एक्सपोजर' (a standard financial term in this context) instead of the slightly awkward 'जोखिम' for 'exposure'."
+  },
+  {
+    "item_id": 12,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is grammatically complete and flows naturally, whereas Translation B is incomplete and lacks a verb in the second clause, making it grammatically incorrect.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is grammatically complete and flows naturally, whereas Translation B is incomplete and lacks a verb in the second clause, making it grammatically incorrect."
+  },
+  {
+    "item_id": 12,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is grammatically complete and flows more naturally in Hindi, whereas Translation A is an incomplete sentence because the second clause lacks a main verb.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is grammatically complete and flows more naturally in Hindi, whereas Translation A is an incomplete sentence because the second clause lacks a main verb."
+  },
+  {
+    "item_id": 13,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and accurate, as it correctly translates 'signed up' and 'all twelve' while maintaining better flow compared to the slightly awkward phrasing in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and accurate, as it correctly translates 'signed up' and 'all twelve' while maintaining better flow compared to the slightly awkward phrasing in A."
+  },
+  {
+    "item_id": 13,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and grammatically accurate, particularly in its phrasing of 'follow-up assessments' and the flow of the second clause compared to the slightly awkward phrasing in B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and grammatically accurate, particularly in its phrasing of 'follow-up assessments' and the flow of the second clause compared to the slightly awkward phrasing in B."
+  },
+  {
+    "item_id": 14,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B flows more naturally in Hindi by using 'कुछ गवाहों' instead of the slightly clunky 'गवाहों में से कुछ' and 'ठोस प्रमाण' instead of 'ठोस साक्ष्य' in this legal context.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B flows more naturally in Hindi by using 'कुछ गवाहों' instead of the slightly clunky 'गवाहों में से कुछ' and 'ठोस प्रमाण' instead of 'ठोस साक्ष्य' in this legal context."
+  },
+  {
+    "item_id": 14,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural legal terminology such as 'अभियोजन पक्ष' (prosecution side) and 'साक्ष्य' (evidence), which fits the context better than the slightly more literal phrasing in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural legal terminology such as 'अभियोजन पक्ष' (prosecution side) and 'साक्ष्य' (evidence), which fits the context better than the slightly more literal phrasing in A."
+  },
+  {
+    "item_id": 15,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B captures the nuance of 'legal exposure' and the structure of the sentence more naturally in Hindi, whereas Translation A misses the interrogative/relative clause aspect implied by 'what... would create'.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B captures the nuance of 'legal exposure' and the structure of the sentence more naturally in Hindi, whereas Translation A misses the interrogative/relative clause aspect implied by 'what... would create'."
+  },
+  {
+    "item_id": 15,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A captures the nuance of 'hardly anyone' and 'possible exception' more naturally and accurately than Translation B, which uses a slightly redundant phrasing for the exception.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A captures the nuance of 'hardly anyone' and 'possible exception' more naturally and accurately than Translation B, which uses a slightly redundant phrasing for the exception."
+  },
+  {
+    "item_id": 16,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more grammatically accurate and formal, whereas Translation B contains a grammatical error in the phrase 'उनका फ़ाइल विचार करने से पहले' (it should be 'उनकी फ़ाइल पर विचार करने से पहले').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more grammatically accurate and formal, whereas Translation B contains a grammatical error in the phrase 'उनका फ़ाइल विचार करने से पहले' (it should be 'उनकी फ़ाइल पर विचार करने से पहले')."
+  },
+  {
+    "item_id": 16,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, particularly in its phrasing of 'उनकी फ़ाइल पर विचार किए जाने से पहले' compared to the awkward construction in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, particularly in its phrasing of 'उनकी फ़ाइल पर विचार किए जाने से पहले' compared to the awkward construction in A."
+  },
+  {
+    "item_id": 17,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, particularly in its use of 'प्रत्येक आपत्ति' (each objection) and the correct verb agreement 'समीक्षा नहीं कर ली', whereas Translation A contains grammatical errors in gender agreement ('हर एक आपत्ति की' should be 'हर एक आपत्ति का') and verb tense consistency.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, particularly in its use of 'प्रत्येक आपत्ति' (each objection) and the correct verb agreement 'समीक्षा नहीं कर ली', whereas Translation A contains grammatical errors in gender agreement ('हर एक आपत्ति की' should be 'हर एक आपत्ति का') and verb tense consistency."
+  },
+  {
+    "item_id": 17,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is better because 'insisted' is more accurately translated as 'जोर देकर कहा' compared to 'कहा' in A, and it correctly uses 'खंडों' for 'clauses' instead of the less precise 'शर्तों'.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is better because 'insisted' is more accurately translated as 'जोर देकर कहा' compared to 'कहा' in A, and it correctly uses 'खंडों' for 'clauses' instead of the less precise 'शर्तों'."
+  },
+  {
+    "item_id": 18,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing ('उनकी व्याख्या सुनी' is slightly formal but 'उसकी बात सुनी' in B is better, however, A's overall sentence structure and vocabulary choice for 'young man' and 'next afternoon' are more polished and grammatically sound in a formal context.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing ('उनकी व्याख्या सुनी' is slightly formal but 'उसकी बात सुनी' in B is better, however, A's overall sentence structure and vocabulary choice for 'young man' and 'next afternoon' are more polished and grammatically sound in a formal context."
+  },
+  {
+    "item_id": 18,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing ('युवक' instead of 'वह युवा', 'फोन करने' instead of 'कॉल करने') and maintains appropriate honorifics ('उनकी', 'उन्हें') when referring to the father's friend, making it more fluent and culturally accurate.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing ('युवक' instead of 'वह युवा', 'फोन करने' instead of 'कॉल करने') and maintains appropriate honorifics ('उनकी', 'उन्हें') when referring to the father's friend, making it more fluent and culturally accurate."
+  },
+  {
+    "item_id": 19,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically accurate, particularly in its handling of the verb agreement and the translation of 'guarded tone', whereas Translation B contains grammatical errors like 'बैग ले ली' instead of 'बैग ले लिया'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically accurate, particularly in its handling of the verb agreement and the translation of 'guarded tone', whereas Translation B contains grammatical errors like 'बैग ले ली' instead of 'बैग ले लिया'."
+  },
+  {
+    "item_id": 19,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains a more formal and appropriate tone for the context, whereas Translation B uses overly casual phrasing like 'लेक्चर से लौटा' and 'उसका' instead of the respectful 'उनका'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A maintains a more formal and appropriate tone for the context, whereas Translation B uses overly casual phrasing like 'लेक्चर से लौटा' and 'उसका' instead of the respectful 'उनका'."
+  },
+  {
+    "item_id": 20,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and grammatically accurate, particularly in its phrasing of 'राजनीतिक विचारों की दिशा' compared to the slightly awkward 'राजनीतिक विचारधारा के दिशा' in B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and grammatically accurate, particularly in its phrasing of 'राजनीतिक विचारों की दिशा' compared to the slightly awkward 'राजनीतिक विचारधारा के दिशा' in B."
+  },
+  {
+    "item_id": 20,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing, particularly with 'गर्व महसूस करती है' and 'राजनीतिक विचारों की दिशा को लेकर', whereas Translation A's phrasing 'राजनीतिक विचारधारा के दिशा' is grammatically awkward.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing, particularly with 'गर्व महसूस करती है' and 'राजनीतिक विचारों की दिशा को लेकर', whereas Translation A's phrasing 'राजनीतिक विचारधारा के दिशा' is grammatically awkward."
+  },
+  {
+    "item_id": 21,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त' for follow-up) and flows more smoothly than Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त' for follow-up) and flows more smoothly than Translation A."
+  },
+  {
+    "item_id": 21,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त प्रश्न' for follow-up questions) and maintains better grammatical consistency compared to Translation B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural terminology ('कार्यप्रणाली' for methodology and 'अतिरिक्त प्रश्न' for follow-up questions) and maintains better grammatical consistency compared to Translation B."
+  },
+  {
+    "item_id": 22,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and fluent, whereas Translation A uses awkward phrasing like 'दिखने में काफी बूढ़े हो गए थे' and 'हस्तलिखित पांडुलिपि' (which is redundant as 'पांडुलिपि' already implies handwritten).\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and fluent, whereas Translation A uses awkward phrasing like 'दिखने में काफी बूढ़े हो गए थे' and 'हस्तलिखित पांडुलिपि' (which is redundant as 'पांडुलिपि' already implies handwritten)."
+  },
+  {
+    "item_id": 22,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing ('रुख किया', 'शांत आवाज में') and maintains better grammatical consistency regarding the past tense of the original English sentence compared to Translation A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing ('रुख किया', 'शांत आवाज में') and maintains better grammatical consistency regarding the past tense of the original English sentence compared to Translation A."
+  },
+  {
+    "item_id": 23,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing, such as 'परम्परागत रूप से' for 'customary manner' and 'कृपा करेंगे' for 'do them the kindness', whereas Translation A sounds like a literal and awkward translation of the English idiom.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing, such as 'परम्परागत रूप से' for 'customary manner' and 'कृपा करेंगे' for 'do them the kindness', whereas Translation A sounds like a literal and awkward translation of the English idiom."
+  },
+  {
+    "item_id": 23,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing, particularly with 'परम्परागत रूप से' and 'कृपा करेंगे', whereas Translation B's use of 'अच्छाई करेंगे' is an awkward literal translation of 'do them the kindness'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing, particularly with 'परम्परागत रूप से' and 'कृपा करेंगे', whereas Translation B's use of 'अच्छाई करेंगे' is an awkward literal translation of 'do them the kindness'."
+  },
+  {
+    "item_id": 24,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more appropriate formal Hindi terminology ('कार्यालय सहायक' and 'अध्यक्ष') compared to the transliterated terms in A, and it maintains better grammatical consistency regarding the tense of the reported action.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more appropriate formal Hindi terminology ('कार्यालय सहायक' and 'अध्यक्ष') compared to the transliterated terms in A, and it maintains better grammatical consistency regarding the tense of the reported action."
+  },
+  {
+    "item_id": 24,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural and formal Hindi vocabulary (e.g., 'कार्यालय सहायक', 'अध्यक्ष', 'जिम्मेदारियों') compared to the transliterated terms used in Translation B, making it sound more professional and fluent.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural and formal Hindi vocabulary (e.g., 'कार्यालय सहायक', 'अध्यक्ष', 'जिम्मेदारियों') compared to the transliterated terms used in Translation B, making it sound more professional and fluent."
+  },
+  {
+    "item_id": 25,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing for the erosion process ('क्षरण होता रहा था') compared to Translation B, which uses a slightly awkward active construction ('मानसूनों ने धीरे-धीरे क्षरण कर दिया था').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing for the erosion process ('क्षरण होता रहा था') compared to Translation B, which uses a slightly awkward active construction ('मानसूनों ने धीरे-धीरे क्षरण कर दिया था')."
+  },
+  {
+    "item_id": 25,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically accurate, as 'नदी के किनारे स्थित बैंक पर... क्षरण होता रहा था' correctly describes the process of erosion on the bank, whereas Translation A incorrectly suggests the bank (as an institution) was eroded.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically accurate, as 'नदी के किनारे स्थित बैंक पर... क्षरण होता रहा था' correctly describes the process of erosion on the bank, whereas Translation A incorrectly suggests the bank (as an institution) was eroded."
+  },
+  {
+    "item_id": 26,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing for 'foothills' and 'flash floods' in a Hindi context, and its flow is more idiomatic compared to the slightly awkward phrasing in B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing for 'foothills' and 'flash floods' in a Hindi context, and its flow is more idiomatic compared to the slightly awkward phrasing in B."
+  },
+  {
+    "item_id": 26,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural vocabulary ('अप्रत्याशित' for unpredictable and 'बहा ले जाती है' for carrying away) and avoids the slightly awkward phrasing of 'ले लेती है' found in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural vocabulary ('अप्रत्याशित' for unpredictable and 'बहा ले जाती है' for carrying away) and avoids the slightly awkward phrasing of 'ले लेती है' found in A."
+  },
+  {
+    "item_id": 27,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more grammatically natural and flows better in Hindi, whereas Translation B uses an awkward sentence structure ('उचित लगना कि वह') that feels like a literal translation of English syntax.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more grammatically natural and flows better in Hindi, whereas Translation B uses an awkward sentence structure ('उचित लगना कि वह') that feels like a literal translation of English syntax."
+  },
+  {
+    "item_id": 27,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural terminology for 'judge' (न्यायाधीश) and 'fair-housing' (न्यायसंगत आवास), and its sentence structure flows more smoothly in Hindi compared to the slightly awkward phrasing in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural terminology for 'judge' (न्यायाधीश) and 'fair-housing' (न्यायसंगत आवास), and its sentence structure flows more smoothly in Hindi compared to the slightly awkward phrasing in A."
+  },
+  {
+    "item_id": 28,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and accurate; it correctly translates 'bookshop' as 'पुस्तकालय' (or 'किताबों की दुकान') and uses better phrasing for the description of the corner, whereas Translation B has grammatical errors like 'वह संकरी कोना' and uses 'खुशबू' (fragrance) instead of 'गंध' (smell) for machine oil.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and accurate; it correctly translates 'bookshop' as 'पुस्तकालय' (or 'किताबों की दुकान') and uses better phrasing for the description of the corner, whereas Translation B has grammatical errors like 'वह संकरी कोना' and uses 'खुशबू' (fragrance) instead of 'गंध' (smell) for machine oil."
+  },
+  {
+    "item_id": 28,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi phrasing, such as 'चलाया करता था' for 'used to run' and 'खराब हो गया था' for 'broke down', whereas Translation A contains grammatical errors like 'वह संकरी कोना' (should be 'वह संकरा कोना').\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi phrasing, such as 'चलाया करता था' for 'used to run' and 'खराब हो गया था' for 'broke down', whereas Translation A contains grammatical errors like 'वह संकरी कोना' (should be 'वह संकरा कोना')."
+  },
+  {
+    "item_id": 29,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more accurate and flows better, particularly in its translation of 'resolved' as 'संकल्प लिया' and 'addressed' as 'संबोधित किया जाएगा', whereas Translation B uses slightly less natural phrasing for these terms.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more accurate and flows better, particularly in its translation of 'resolved' as 'संकल्प लिया' and 'addressed' as 'संबोधित किया जाएगा', whereas Translation B uses slightly less natural phrasing for these terms."
+  },
+  {
+    "item_id": 29,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural phrasing for 'resolved' (निर्णय लिया) and 'addressed' (उठाया जाएगा) compared to the slightly more literal and stiff phrasing in Translation B.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural phrasing for 'resolved' (निर्णय लिया) and 'addressed' (उठाया जाएगा) compared to the slightly more literal and stiff phrasing in Translation B."
+  },
+  {
+    "item_id": 30,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and accurate; 'barely enough' is better translated as 'मुश्किल से ही पर्याप्त' than 'भरपूर नहीं था', and the phrasing of the second clause flows much more smoothly in B.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and accurate; 'barely enough' is better translated as 'मुश्किल से ही पर्याप्त' than 'भरपूर नहीं था', and the phrasing of the second clause flows much more smoothly in B."
+  },
+  {
+    "item_id": 30,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and grammatically accurate, whereas Translation B contains errors such as 'संपादक के पांडुलिपि' (incorrect gender/case) and 'भरपूर नहीं था' (unnatural phrasing for 'barely enough').\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and grammatically accurate, whereas Translation B contains errors such as 'संपादक के पांडुलिपि' (incorrect gender/case) and 'भरपूर नहीं था' (unnatural phrasing for 'barely enough')."
+  },
+  {
+    "item_id": 31,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing ('इस कारण' instead of 'यह आधार पर') and correctly uses 'ग्राउंड फ़्लोर' or 'भूतल' consistently, whereas A has a grammatical error ('यह आधार' instead of 'इस आधार') and awkward phrasing.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing ('इस कारण' instead of 'यह आधार पर') and correctly uses 'ग्राउंड फ़्लोर' or 'भूतल' consistently, whereas A has a grammatical error ('यह आधार' instead of 'इस आधार') and awkward phrasing."
+  },
+  {
+    "item_id": 31,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more formal and appropriate legal terminology ('न्यायालय' instead of 'अदालत', 'पुनरीक्षण' instead of 'पुनरावलोकन', and 'भूतल' instead of 'ग्राउंड फ़्लोर') and maintains better grammatical flow.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more formal and appropriate legal terminology ('न्यायालय' instead of 'अदालत', 'पुनरीक्षण' instead of 'पुनरावलोकन', and 'भूतल' instead of 'ग्राउंड फ़्लोर') and maintains better grammatical flow."
+  },
+  {
+    "item_id": 32,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A correctly retains the legal term 'promissory estoppel' which is standard in Indian legal contexts, whereas Translation B uses a less common literal translation that may be confusing.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A correctly retains the legal term 'promissory estoppel' which is standard in Indian legal contexts, whereas Translation B uses a less common literal translation that may be confusing."
+  },
+  {
+    "item_id": 32,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is better because it retains the legal term 'promissory estoppel' (transliterated), which is standard in Indian legal contexts, whereas 'वचनात्मक प्रतिबंध' in A is an obscure and less accurate translation of the legal doctrine.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is better because it retains the legal term 'promissory estoppel' (transliterated), which is standard in Indian legal contexts, whereas 'वचनात्मक प्रतिबंध' in A is an obscure and less accurate translation of the legal doctrine."
+  },
+  {
+    "item_id": 33,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more precise and natural Hindi terminology, such as 'आनुवंशिकविद्' for geneticists and 'मातृवंशीय शाखाओं के विभाजन' for divergence between maternal lineages, compared to the transliterated terms in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more precise and natural Hindi terminology, such as 'आनुवंशिकविद्' for geneticists and 'मातृवंशीय शाखाओं के विभाजन' for divergence between maternal lineages, compared to the transliterated terms in A."
+  },
+  {
+    "item_id": 33,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more appropriate Hindi terminology ('आनुवंशिकविद्' instead of the transliterated 'जेनेटिसिस्ट' and 'उत्परिवर्तन' instead of 'म्यूटेशन'), resulting in a more formal and accurate translation.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more appropriate Hindi terminology ('आनुवंशिकविद्' instead of the transliterated 'जेनेटिसिस्ट' and 'उत्परिवर्तन' instead of 'म्यूटेशन'), resulting in a more formal and accurate translation."
+  },
+  {
+    "item_id": 34,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and grammatically natural in Hindi, whereas Translation B uses awkward phrasing like 'ने... का कारण बना' which is a literal and incorrect translation of 'caused'.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and grammatically natural in Hindi, whereas Translation B uses awkward phrasing like 'ने... का कारण बना' which is a literal and incorrect translation of 'caused'."
+  },
+  {
+    "item_id": 34,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically natural in Hindi, particularly in its use of 'के कारण' to connect the cause and effect, whereas Translation A's phrasing 'का कारण बना' feels like a literal translation of English syntax.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically natural in Hindi, particularly in its use of 'के कारण' to connect the cause and effect, whereas Translation A's phrasing 'का कारण बना' feels like a literal translation of English syntax."
+  },
+  {
+    "item_id": 35,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B flows more naturally in Hindi by restructuring the sentence to place the conditional clause at the beginning, and it uses more precise terminology for 'articular cartilage' and 'progressively'.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B flows more naturally in Hindi by restructuring the sentence to place the conditional clause at the beginning, and it uses more precise terminology for 'articular cartilage' and 'progressively'."
+  },
+  {
+    "item_id": 35,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and uses more natural phrasing for medical terminology in Hindi, whereas Translation B has minor grammatical awkwardness regarding the gender/number agreement of 'जोड़ों के विकृति'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and uses more natural phrasing for medical terminology in Hindi, whereas Translation B has minor grammatical awkwardness regarding the gender/number agreement of 'जोड़ों के विकृति'."
+  },
+  {
+    "item_id": 36,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi terminology for technical concepts like 'recursive descent' (पुनरावर्ती अवरोह) and provides a more fluent sentence structure compared to the slightly literal phrasing in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi terminology for technical concepts like 'recursive descent' (पुनरावर्ती अवरोह) and provides a more fluent sentence structure compared to the slightly literal phrasing in A."
+  },
+  {
+    "item_id": 36,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi by using a conditional structure ('यदि... तो') that accurately reflects the 'unless' clause, whereas Translation B's structure feels like a literal translation of the English syntax.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi by using a conditional structure ('यदि... तो') that accurately reflects the 'unless' clause, whereas Translation B's structure feels like a literal translation of the English syntax."
+  },
+  {
+    "item_id": 37,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more accurate legal terminology, such as 'अर्बिट्रेशन ट्राइब्यूनल' (arbitral tribunal) and 'अप्रत्याशित घटना' (force majeure), whereas Translation A incorrectly translates 'force majeure' as 'बल के अधिकार'.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more accurate legal terminology, such as 'अर्बिट्रेशन ट्राइब्यूनल' (arbitral tribunal) and 'अप्रत्याशित घटना' (force majeure), whereas Translation A incorrectly translates 'force majeure' as 'बल के अधिकार'."
+  },
+  {
+    "item_id": 37,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more accurate legal terminology ('उत्तरदाता' for respondent and 'अनुबंध के निष्पादन' for conclusion of contract) compared to Translation B, which uses awkward phrasing like 'बल के अधिकार का आह्वान'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses more accurate legal terminology ('उत्तरदाता' for respondent and 'अनुबंध के निष्पादन' for conclusion of contract) compared to Translation B, which uses awkward phrasing like 'बल के अधिकार का आह्वान'."
+  },
+  {
+    "item_id": 38,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more precise terminology ('सम्पूर्ण' instead of 'पूरे', 'अलग' instead of 'विभाजित', and 'दस्तावेज़ीकृत' instead of 'प्रलेखित') which aligns better with scientific context, and its phrasing of the final clause is more natural.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more precise terminology ('सम्पूर्ण' instead of 'पूरे', 'अलग' instead of 'विभाजित', and 'दस्तावेज़ीकृत' instead of 'प्रलेखित') which aligns better with scientific context, and its phrasing of the final clause is more natural."
+  },
+  {
+    "item_id": 38,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more precise technical terminology such as 'प्रलेखित' (documented) and 'संचरण' (transmission), which are more appropriate for a scientific context than the phrasing used in A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more precise technical terminology such as 'प्रलेखित' (documented) and 'संचरण' (transmission), which are more appropriate for a scientific context than the phrasing used in A."
+  },
+  {
+    "item_id": 39,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B flows more naturally in Hindi, particularly in its phrasing of 'विचार-विमर्श किया था' and 'सुझाव देने से बचा', which sound more idiomatic than the corresponding segments in Translation A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B flows more naturally in Hindi, particularly in its phrasing of 'विचार-विमर्श किया था' and 'सुझाव देने से बचा', which sound more idiomatic than the corresponding segments in Translation A."
+  },
+  {
+    "item_id": 39,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi, particularly in its phrasing of the final clause, whereas Translation B uses a slightly awkward literal translation for 'stopped short of suggesting'.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi, particularly in its phrasing of the final clause, whereas Translation B uses a slightly awkward literal translation for 'stopped short of suggesting'."
+  },
+  {
+    "item_id": 40,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses more natural Hindi grammar and phrasing, particularly in the handling of the noun phrase 'घोषणा' and the verb structure, whereas Translation B contains grammatical errors such as 'दी गई आश्वासन' (should be 'दिए गए') and 'आया वह घोषणा' (should be 'आई वह घोषणा').\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A uses more natural Hindi grammar and phrasing, particularly in the handling of the noun phrase 'घोषणा' and the verb structure, whereas Translation B contains grammatical errors such as 'दी गई आश्वासन' (should be 'दिए गए') and 'आया वह घोषणा' (should be 'आई वह घोषणा')."
+  },
+  {
+    "item_id": 40,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing ('आश्वस्त करने के बावजूद' instead of 'आश्वासन के बावजूद') and better sentence structure, making it significantly more fluent and readable than A.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing ('आश्वस्त करने के बावजूद' instead of 'आश्वासन के बावजूद') and better sentence structure, making it significantly more fluent and readable than A."
+  },
+  {
+    "item_id": 41,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and fluent, using better vocabulary like 'अप्रयुक्त' instead of 'अनुपयोगी' and 'शालीन' instead of 'विनम्र' in this context, and it structures the complex sentence more clearly.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and fluent, using better vocabulary like 'अप्रयुक्त' instead of 'अनुपयोगी' and 'शालीन' instead of 'विनम्र' in this context, and it structures the complex sentence more clearly."
+  },
+  {
+    "item_id": 41,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows much more naturally in Hindi, whereas Translation B uses awkward phrasing like 'अनुपयोगी सम्मेलन-कक्ष' and a clunky sentence structure that feels like a literal translation of the English syntax.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows much more naturally in Hindi, whereas Translation B uses awkward phrasing like 'अनुपयोगी सम्मेलन-कक्ष' and a clunky sentence structure that feels like a literal translation of the English syntax."
+  },
+  {
+    "item_id": 42,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural and accurate terminology, such as 'अवधि निर्धारण' for 'periodisation' and 'उजागर करने' for 'illuminated', whereas Translation A uses awkward phrasing like 'अवधारणा' and 'प्रकाशित करने' in an incorrect context.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural and accurate terminology, such as 'अवधि निर्धारण' for 'periodisation' and 'उजागर करने' for 'illuminated', whereas Translation A uses awkward phrasing like 'अवधारणा' and 'प्रकाशित करने' in an incorrect context."
+  },
+  {
+    "item_id": 42,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurate; Translation B uses awkward phrasing like 'छोटी पीढ़ी' (small generation) instead of 'युवा पीढ़ी' (younger generation) and 'प्रकाशित करने' (to publish) instead of 'उजागर करने' (to illuminate/reveal).\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurate; Translation B uses awkward phrasing like 'छोटी पीढ़ी' (small generation) instead of 'युवा पीढ़ी' (younger generation) and 'प्रकाशित करने' (to publish) instead of 'उजागर करने' (to illuminate/reveal)."
+  },
+  {
+    "item_id": 43,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A maintains the structure of the original sentence more accurately, particularly in how it handles the relative clause describing the treaty draft, whereas Translation B slightly alters the meaning by implying the draft was created *after* the negotiations.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A maintains the structure of the original sentence more accurately, particularly in how it handles the relative clause describing the treaty draft, whereas Translation B slightly alters the meaning by implying the draft was created *after* the negotiations."
+  },
+  {
+    "item_id": 43,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically accurate, particularly in how it handles the relative clause structure and the translation of 'demilitarisation' (सैन्य मुक्तिकरण) and 'unenforceable' (लागू करने योग्य).\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically accurate, particularly in how it handles the relative clause structure and the translation of 'demilitarisation' (सैन्य मुक्तिकरण) and 'unenforceable' (लागू करने योग्य)."
+  },
+  {
+    "item_id": 44,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically sound in Hindi, whereas Translation A contains awkward phrasing like 'आरामदायक मार्जिन से अनुकूल प्रतीत हो रही थी' and a grammatical error in the second clause where the subject does not align with the verb.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically sound in Hindi, whereas Translation A contains awkward phrasing like 'आरामदायक मार्जिन से अनुकूल प्रतीत हो रही थी' and a grammatical error in the second clause where the subject does not align with the verb."
+  },
+  {
+    "item_id": 44,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and uses more natural vocabulary (e.g., 'प्रारंभिक रिपोर्ट' instead of 'शुरुआती रिटर्न', 'अनुकूल' instead of 'पक्ष में दिखाया') to convey the meaning of the source sentence accurately.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and uses more natural vocabulary (e.g., 'प्रारंभिक रिपोर्ट' instead of 'शुरुआती रिटर्न', 'अनुकूल' instead of 'पक्ष में दिखाया') to convey the meaning of the source sentence accurately."
+  },
+  {
+    "item_id": 45,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and grammatically sound, whereas Translation A uses a clunky structure ('आधारित थे') that incorrectly attributes the data-drawing to the neuroscientist's state of being rather than their action.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and grammatically sound, whereas Translation A uses a clunky structure ('आधारित थे') that incorrectly attributes the data-drawing to the neuroscientist's state of being rather than their action."
+  },
+  {
+    "item_id": 45,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more fluent and accurately captures the structure of the original sentence, whereas Translation B incorrectly implies that the neuroscientist was based on the data rather than using it.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more fluent and accurately captures the structure of the original sentence, whereas Translation B incorrectly implies that the neuroscientist was based on the data rather than using it."
+  },
+  {
+    "item_id": 46,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi and accurately captures the nuance of 'navigating a delicate negotiation' compared to the slightly awkward phrasing in Translation B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi and accurately captures the nuance of 'navigating a delicate negotiation' compared to the slightly awkward phrasing in Translation B."
+  },
+  {
+    "item_id": 46,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more fluent and natural in Hindi, whereas Translation A uses a clunky sentence structure that makes the long description of the two parties difficult to follow.\"}",
+    "winner_system": "A",
+    "judge_label": "B",
+    "justification": "Translation B is more fluent and natural in Hindi, whereas Translation A uses a clunky sentence structure that makes the long description of the two parties difficult to follow."
+  },
+  {
+    "item_id": 47,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A provides a more natural and accurate translation of 'ostensibly' as 'कथित तौर पर' and avoids the awkward transliteration of 'gentrify' used in Translation B.\"}",
+    "winner_system": "A",
+    "judge_label": "A",
+    "justification": "Translation A provides a more natural and accurate translation of 'ostensibly' as 'कथित तौर पर' and avoids the awkward transliteration of 'gentrify' used in Translation B."
+  },
+  {
+    "item_id": 47,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A uses the term 'जेंट्रीफ़ाई' (gentrify) which accurately captures the specific socio-economic nuance of the original text, whereas Translation B uses 'आधुनिक बनाने' (modernize), which is a less precise translation of the concept of gentrification.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A uses the term 'जेंट्रीफ़ाई' (gentrify) which accurately captures the specific socio-economic nuance of the original text, whereas Translation B uses 'आधुनिक बनाने' (modernize), which is a less precise translation of the concept of gentrification."
+  },
+  {
+    "item_id": 48,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural phrasing for 'irrigation channels' (जलमार्गों) and 'harvest festival' (फसल उत्सव), and its sentence structure flows more smoothly in Hindi compared to the slightly clunky literal translation in A.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural phrasing for 'irrigation channels' (जलमार्गों) and 'harvest festival' (फसल उत्सव), and its sentence structure flows more smoothly in Hindi compared to the slightly clunky literal translation in A."
+  },
+  {
+    "item_id": 48,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and fluent, particularly in how it translates 'irrigation channels' as 'जलमार्गों' and phrases the historical settlement of the dispute, whereas Translation B uses a clunky and overly literal phrasing for the agreement.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and fluent, particularly in how it translates 'irrigation channels' as 'जलमार्गों' and phrases the historical settlement of the dispute, whereas Translation B uses a clunky and overly literal phrasing for the agreement."
+  },
+  {
+    "item_id": 49,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B is more natural and grammatically accurate, particularly in its phrasing of 'सैंतीस साल' (thirty-seven years) and 'भव्य समारोह' (elaborate function), whereas Translation A contains a typo ('साततीस') and awkward phrasing.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B is more natural and grammatically accurate, particularly in its phrasing of 'सैंतीस साल' (thirty-seven years) and 'भव्य समारोह' (elaborate function), whereas Translation A contains a typo ('साततीस') and awkward phrasing."
+  },
+  {
+    "item_id": 49,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A is more natural and grammatically accurate, particularly in its translation of 'disliked' and the phrasing of the retirement clause, whereas Translation B contains a typo ('साततीस') and uses slightly less natural phrasing.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A is more natural and grammatically accurate, particularly in its translation of 'disliked' and the phrasing of the retirement clause, whereas Translation B contains a typo ('साततीस') and uses slightly less natural phrasing."
+  },
+  {
+    "item_id": 50,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": true,
+    "raw": "{\"winner\": \"B\", \"justification\": \"Translation B uses more natural Hindi terminology such as 'अभिभावक' instead of 'माता-पिता' and 'कक्षा' instead of 'ग्रेड', and its sentence structure flows more smoothly.\"}",
+    "winner_system": "B",
+    "judge_label": "B",
+    "justification": "Translation B uses more natural Hindi terminology such as 'अभिभावक' instead of 'माता-पिता' and 'कक्षा' instead of 'ग्रेड', and its sentence structure flows more smoothly."
+  },
+  {
+    "item_id": 50,
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "first_is_A": false,
+    "raw": "{\"winner\": \"A\", \"justification\": \"Translation A flows more naturally in Hindi, particularly in its translation of 'academic evidence pointed in that direction' and the final clause, whereas Translation B sounds slightly more literal and clunky.\"}",
+    "winner_system": "B",
+    "judge_label": "A",
+    "justification": "Translation A flows more naturally in Hindi, particularly in its translation of 'academic evidence pointed in that direction' and the final clause, whereas Translation B sounds slightly more literal and clunky."
+  }
+]

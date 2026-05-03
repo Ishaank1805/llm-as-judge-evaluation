@@ -1,0 +1,1802 @@
+[
+  {
+    "item_id": 1,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'उसने' (he/she) which creates ambiguity regarding the subject of the subordinate clause, whereas the source implies the graduate student ('she') is the one who failed; additionally, the phrasing 'आशा नहीं की थी' (did not hope for) is a poor translation of 'failed to anticipate' (अनुमान लगाने में चूक गई).\"}",
+    "score": 3,
+    "justification": "The candidate uses 'उसने' (he/she) which creates ambiguity regarding the subject of the subordinate clause, whereas the source implies the graduate student ('she') is the one who failed; additionally, the phrasing 'आशा नहीं की थी' (did not hope for) is a poor translation of 'failed to anticipate' (अनुमान लगाने में चूक गई)."
+  },
+  {
+    "item_id": 1,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate contains a major grammatical error ('उसने... विफल रही'), where the subject-verb agreement is broken, and uses an awkward, non-idiomatic calque ('अनुमानित करने में विफल रही') instead of a natural Hindi construction.\"}",
+    "score": 2,
+    "justification": "The candidate contains a major grammatical error ('उसने... विफल रही'), where the subject-verb agreement is broken, and uses an awkward, non-idiomatic calque ('अनुमानित करने में विफल रही') instead of a natural Hindi construction."
+  },
+  {
+    "item_id": 2,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'रात्रिभोज' (dinner) for 'gala', which is a loss of nuance, and the phrase 'हीरे के ब्रोच के साथ' is an awkward calque that fails to clarify whether the politician or the journalist was wearing the brooch, unlike the source's ambiguous but structurally distinct prepositional phrase.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'रात्रिभोज' (dinner) for 'gala', which is a loss of nuance, and the phrase 'हीरे के ब्रोच के साथ' is an awkward calque that fails to clarify whether the politician or the journalist was wearing the brooch, unlike the source's ambiguous but structurally distinct prepositional phrase."
+  },
+  {
+    "item_id": 2,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate translation fails to resolve the ambiguity of the 'diamond brooch' modifier, which in the source likely modifies the politician (or the gala), but in the Hindi translation, it is phrased as an instrumental 'with' (के साथ), which is grammatically awkward and semantically unclear in this context.\"}",
+    "score": 3,
+    "justification": "The candidate translation fails to resolve the ambiguity of the 'diamond brooch' modifier, which in the source likely modifies the politician (or the gala), but in the Hindi translation, it is phrased as an instrumental 'with' (के साथ), which is grammatically awkward and semantically unclear in this context."
+  },
+  {
+    "item_id": 3,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is accurate and fluent, though 'अच्छी नीयत' is a slight calque of 'good faith' compared to the more idiomatic 'ईमानदारी' used in the reference.\"}",
+    "score": 4,
+    "justification": "The translation is accurate and fluent, though 'अच्छी नीयत' is a slight calque of 'good faith' compared to the more idiomatic 'ईमानदारी' used in the reference."
+  },
+  {
+    "item_id": 3,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate is accurate, fluent, and maintains the appropriate register, with 'संघ' and 'सत्र' serving as perfectly acceptable alternatives to the reference's 'यूनियन' and 'बैठकें'.\"}",
+    "score": 5,
+    "justification": "The candidate is accurate, fluent, and maintains the appropriate register, with 'संघ' and 'सत्र' serving as perfectly acceptable alternatives to the reference's 'यूनियन' and 'बैठकें'."
+  },
+  {
+    "item_id": 4,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in the final clause ('उनके गणना' should be 'उनकी गणनाएँ') and uses an inconsistent honorific/plural pronoun structure ('उन पर'/'उन्होंने'/'उनके') that creates ambiguity regarding whether the auditor is being addressed with respect or if the grammar is simply incorrect.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in the final clause ('उनके गणना' should be 'उनकी गणनाएँ') and uses an inconsistent honorific/plural pronoun structure ('उन पर'/'उन्होंने'/'उनके') that creates ambiguity regarding whether the auditor is being addressed with respect or if the grammar is simply incorrect."
+  },
+  {
+    "item_id": 4,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses a grammatically incorrect participle phrase ('आरोप लगाते हुए' instead of 'आरोप लगाया') and fails to translate the emphatic 'insisted' ('ज़ोर देकर कहा'), resulting in a loss of nuance.\"}",
+    "score": 3,
+    "justification": "The candidate uses a grammatically incorrect participle phrase ('आरोप लगाते हुए' instead of 'आरोप लगाया') and fails to translate the emphatic 'insisted' ('ज़ोर देकर कहा'), resulting in a loss of nuance."
+  },
+  {
+    "item_id": 5,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate translation accurately conveys all nuances of the source text with natural Hindi phrasing and correct grammatical agreement.\"}",
+    "score": 5,
+    "justification": "The candidate translation accurately conveys all nuances of the source text with natural Hindi phrasing and correct grammatical agreement."
+  },
+  {
+    "item_id": 5,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate translation accurately conveys all nuances of the source text with natural phrasing and correct grammatical agreement.\"}",
+    "score": 5,
+    "justification": "The candidate translation accurately conveys all nuances of the source text with natural phrasing and correct grammatical agreement."
+  },
+  {
+    "item_id": 6,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The candidate is highly accurate and fluent, but the phrasing 'फैसला नहीं किया' (did not make the decision) is slightly less precise than the source's 'decided not to' (which implies a negative decision was made), and the repetition of 'जिसे' makes the sentence structure slightly clunky compared to the reference.\"}",
+    "score": 4,
+    "justification": "The candidate is highly accurate and fluent, but the phrasing 'फैसला नहीं किया' (did not make the decision) is slightly less precise than the source's 'decided not to' (which implies a negative decision was made), and the repetition of 'जिसे' makes the sentence structure slightly clunky compared to the reference."
+  },
+  {
+    "item_id": 6,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is accurate, fluent, and captures the nuance of the original English sentence perfectly without any errors.\"}",
+    "score": 5,
+    "justification": "The translation is accurate, fluent, and captures the nuance of the original English sentence perfectly without any errors."
+  },
+  {
+    "item_id": 7,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'अपने पंद्रह वर्षों के पत्रिका में' is grammatically incorrect and awkward, as it incorrectly places the noun 'पत्रिका' (journal) within the duration phrase instead of using a postpositional construction like 'पत्रिका में अपने पंद्रह वर्षों के कार्यकाल में'.\"}",
+    "score": 3,
+    "justification": "The phrase 'अपने पंद्रह वर्षों के पत्रिका में' is grammatically incorrect and awkward, as it incorrectly places the noun 'पत्रिका' (journal) within the duration phrase instead of using a postpositional construction like 'पत्रिका में अपने पंद्रह वर्षों के कार्यकाल में'."
+  },
+  {
+    "item_id": 7,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly uses the singular 'समीक्षक' (reviewer) instead of the plural 'समीक्षकों' (reviewers) and uses the awkward calque 'राजनीतिक प्रेरित' instead of the grammatically correct 'राजनीति से प्रेरित'.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly uses the singular 'समीक्षक' (reviewer) instead of the plural 'समीक्षकों' (reviewers) and uses the awkward calque 'राजनीतिक प्रेरित' instead of the grammatically correct 'राजनीति से प्रेरित'."
+  },
+  {
+    "item_id": 8,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'मध्यस्थ करना होगा' is a grammatical error; 'मध्यस्थता करना' (to mediate) is the correct verbal construction, making the candidate's usage a calque of the English verb 'to mediate'.\"}",
+    "score": 3,
+    "justification": "The phrase 'मध्यस्थ करना होगा' is a grammatical error; 'मध्यस्थता करना' (to mediate) is the correct verbal construction, making the candidate's usage a calque of the English verb 'to mediate'."
+  },
+  {
+    "item_id": 8,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the awkward phrasing 'स्वयं मध्यस्थता करनी पड़ेगी' (which implies mediating the mediation itself) instead of 'मध्यस्थता करनी पड़ेगी' or 'बातचीत में मध्यस्थता करनी पड़ेगी', and 'अलग-थलग' is a less precise translation for 'estranged' in a business context than 'अलग हो चुके'.\"}",
+    "score": 3,
+    "justification": "The candidate uses the awkward phrasing 'स्वयं मध्यस्थता करनी पड़ेगी' (which implies mediating the mediation itself) instead of 'मध्यस्थता करनी पड़ेगी' or 'बातचीत में मध्यस्थता करनी पड़ेगी', and 'अलग-थलग' is a less precise translation for 'estranged' in a business context than 'अलग हो चुके'."
+  },
+  {
+    "item_id": 9,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses an awkward passive construction ('को सूचित किया जाएगा') for communicating a policy to students and uses a literal calque ('जमा करना चाहिए') for submitting objections, which sounds unnatural in this context.\"}",
+    "score": 3,
+    "justification": "The candidate uses an awkward passive construction ('को सूचित किया जाएगा') for communicating a policy to students and uses a literal calque ('जमा करना चाहिए') for submitting objections, which sounds unnatural in this context."
+  },
+  {
+    "item_id": 9,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a gender agreement error ('नया अनुशासनात्मक नीति' instead of 'नई') and a tense inconsistency ('रहा था' instead of 'रही है'), and the phrasing 'छात्रों तक पहुँचाया जाएगा' is a slightly awkward calque for 'communicated to the students'.\"}",
+    "score": 3,
+    "justification": "The candidate contains a gender agreement error ('नया अनुशासनात्मक नीति' instead of 'नई') and a tense inconsistency ('रहा था' instead of 'रही है'), and the phrasing 'छात्रों तक पहुँचाया जाएगा' is a slightly awkward calque for 'communicated to the students'."
+  },
+  {
+    "item_id": 10,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The candidate is accurate and fluent, but the phrasing 'सुरक्षा उल्लंघनों में से सभी को' is slightly less natural than the reference's 'सभी सुरक्षा उल्लंघनों को' for expressing 'not all of the'.\"}",
+    "score": 4,
+    "justification": "The candidate is accurate and fluent, but the phrasing 'सुरक्षा उल्लंघनों में से सभी को' is slightly less natural than the reference's 'सभी सुरक्षा उल्लंघनों को' for expressing 'not all of the'."
+  },
+  {
+    "item_id": 10,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The candidate is fluent and accurate, but the phrasing 'तुरंत सुधारात्मक कार्रवाई के योग्य गंभीर' is slightly less natural than the reference's structure, though it remains grammatically correct and preserves the meaning.\"}",
+    "score": 4,
+    "justification": "The candidate is fluent and accurate, but the phrasing 'तुरंत सुधारात्मक कार्रवाई के योग्य गंभीर' is slightly less natural than the reference's structure, though it remains grammatically correct and preserves the meaning."
+  },
+  {
+    "item_id": 11,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the English calque 'दस-मिलियन' instead of the standard Hindi numerical term 'एक करोड़' and uses the transliterated term 'एक्सपोजर' instead of a more appropriate Hindi financial equivalent like 'जोखिम'.\"}",
+    "score": 3,
+    "justification": "The candidate uses the English calque 'दस-मिलियन' instead of the standard Hindi numerical term 'एक करोड़' and uses the transliterated term 'एक्सपोजर' instead of a more appropriate Hindi financial equivalent like 'जोखिम'."
+  },
+  {
+    "item_id": 11,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate translates 'ten-million' as 'दस मिलियन' (ten million) instead of the standard Indian numbering system equivalent used in the reference ('एक करोड़'), and uses 'प्रतिनिधित्व करता है' (represents) which is a literal calque that sounds unnatural in this financial context.\"}",
+    "score": 3,
+    "justification": "The candidate translates 'ten-million' as 'दस मिलियन' (ten million) instead of the standard Indian numbering system equivalent used in the reference ('एक करोड़'), and uses 'प्रतिनिधित्व करता है' (represents) which is a literal calque that sounds unnatural in this financial context."
+  },
+  {
+    "item_id": 12,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate translation is accurate, fluent, and maintains the formal register of the source text without any detectable errors.\"}",
+    "score": 5,
+    "justification": "The candidate translation is accurate, fluent, and maintains the formal register of the source text without any detectable errors."
+  },
+  {
+    "item_id": 12,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate translation is grammatically incomplete in the second clause, as it lacks a verb (e.g., 'समर्थन नहीं किया') to complete the sentence structure, making it syntactically broken.\"}",
+    "score": 3,
+    "justification": "The candidate translation is grammatically incomplete in the second clause, as it lacks a verb (e.g., 'समर्थन नहीं किया') to complete the sentence structure, making it syntactically broken."
+  },
+  {
+    "item_id": 13,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate mistranslates 'Few of the volunteers' as 'some of the volunteers' (कुछ), which significantly shifts the meaning from a negative quantifier to a positive one.\"}",
+    "score": 3,
+    "justification": "The candidate mistranslates 'Few of the volunteers' as 'some of the volunteers' (कुछ), which significantly shifts the meaning from a negative quantifier to a positive one."
+  },
+  {
+    "item_id": 13,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate translates 'Few of the volunteers' as 'कुछ स्वयंसेवकों' (some volunteers), which significantly shifts the meaning from a negative quantifier to a positive one, failing to capture the scarcity implied by 'few'.\"}",
+    "score": 3,
+    "justification": "The candidate translates 'Few of the volunteers' as 'कुछ स्वयंसेवकों' (some volunteers), which significantly shifts the meaning from a negative quantifier to a positive one, failing to capture the scarcity implied by 'few'."
+  },
+  {
+    "item_id": 14,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the use of 'प्रशिक्षित' (trained) for 'coached' in a legal context is slightly less precise than the reference's 'सिखाया-पढ़ाया गया', though it remains acceptable.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the use of 'प्रशिक्षित' (trained) for 'coached' in a legal context is slightly less precise than the reference's 'सिखाया-पढ़ाया गया', though it remains acceptable."
+  },
+  {
+    "item_id": 14,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate translation is accurate, maintains the appropriate legal register, and uses natural Hindi phrasing for the context provided.\"}",
+    "score": 5,
+    "justification": "The candidate translation is accurate, maintains the appropriate legal register, and uses natural Hindi phrasing for the context provided."
+  },
+  {
+    "item_id": 15,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate mistranslates the scope of the legal exposure by turning the noun phrase 'the legal exposure that... would create' into a clause 'that... would create legal exposure', which shifts the focus from the extent of the risk to the mere existence of it.\"}",
+    "score": 3,
+    "justification": "The candidate mistranslates the scope of the legal exposure by turning the noun phrase 'the legal exposure that... would create' into a clause 'that... would create legal exposure', which shifts the focus from the extent of the risk to the mere existence of it."
+  },
+  {
+    "item_id": 15,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The candidate translates 'Hardly anyone' as 'लगभग कोई भी' (almost anyone), which slightly weakens the negative nuance of the original 'Hardly anyone' compared to the reference's 'मुश्किल से ही कोई', though the overall meaning remains intact.\"}",
+    "score": 4,
+    "justification": "The candidate translates 'Hardly anyone' as 'लगभग कोई भी' (almost anyone), which slightly weakens the negative nuance of the original 'Hardly anyone' compared to the reference's 'मुश्किल से ही कोई', though the overall meaning remains intact."
+  },
+  {
+    "item_id": 16,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'औचित्य' (justification/propriety) which is contextually inappropriate for 'written justification' in an application process, where 'स्पष्टीकरण' (explanation) is the standard term, and the phrasing 'आवश्यकता होगी' is a passive calque of 'will be required'.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'औचित्य' (justification/propriety) which is contextually inappropriate for 'written justification' in an application process, where 'स्पष्टीकरण' (explanation) is the standard term, and the phrasing 'आवश्यकता होगी' is a passive calque of 'will be required'."
+  },
+  {
+    "item_id": 16,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'उनका फ़ाइल विचार करने से पहले' which is grammatically incorrect (missing postpositions) and uses 'औचित्य' (justification) in a context where 'स्पष्टीकरण' (explanation) is more natural, alongside a slightly awkward pluralization structure.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'उनका फ़ाइल विचार करने से पहले' which is grammatically incorrect (missing postpositions) and uses 'औचित्य' (justification) in a context where 'स्पष्टीकरण' (explanation) is more natural, alongside a slightly awkward pluralization structure."
+  },
+  {
+    "item_id": 17,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in the final clause ('समीक्षा नहीं कर लेता' should be 'समीक्षा नहीं कर लेता है' or 'समीक्षा न कर ले') and uses 'उठाए गए' (masculine plural) to modify 'आपत्ति' (feminine singular), which is a gender agreement error.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in the final clause ('समीक्षा नहीं कर लेता' should be 'समीक्षा नहीं कर लेता है' or 'समीक्षा न कर ले') and uses 'उठाए गए' (masculine plural) to modify 'आपत्ति' (feminine singular), which is a gender agreement error."
+  },
+  {
+    "item_id": 17,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses incorrect gender agreement for 'प्रत्येक आपत्ति' (should be 'उठाई गई' instead of 'उठाए गए') and uses a slightly awkward tense construction ('समीक्षा नहीं कर ली' instead of 'समीक्षा न कर ले') which shifts the nuance of the conditional clause.\"}",
+    "score": 3,
+    "justification": "The candidate uses incorrect gender agreement for 'प्रत्येक आपत्ति' (should be 'उठाई गई' instead of 'उठाए गए') and uses a slightly awkward tense construction ('समीक्षा नहीं कर ली' instead of 'समीक्षा न कर ले') which shifts the nuance of the conditional clause."
+  },
+  {
+    "item_id": 18,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the formal 'उन्हें' (them/him honorific) for the young man, which creates a register mismatch with the context of a young man calling his father's friend, and 'व्याख्या' (explanation/interpretation) is an unnatural translation for 'explanation' in this context, which usually implies a personal account or story.\"}",
+    "score": 3,
+    "justification": "The candidate uses the formal 'उन्हें' (them/him honorific) for the young man, which creates a register mismatch with the context of a young man calling his father's friend, and 'व्याख्या' (explanation/interpretation) is an unnatural translation for 'explanation' in this context, which usually implies a personal account or story."
+  },
+  {
+    "item_id": 18,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'वह युवा' (that youth) instead of 'युवक' (young man), and 'अगले दोपहर' is grammatically incorrect in Hindi, as it should be 'अगली दोपहर' or 'अगले दिन दोपहर को'.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'वह युवा' (that youth) instead of 'युवक' (young man), and 'अगले दोपहर' is grammatically incorrect in Hindi, as it should be 'अगली दोपहर' or 'अगले दिन दोपहर को'."
+  },
+  {
+    "item_id": 19,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate uses incorrect gender and honorific agreement ('लौटा', 'उसका', 'उससे', 'वह') for the professor, which is culturally and grammatically inappropriate in Hindi when referring to a professor, and uses the English calque 'लेक्चर' instead of the appropriate Hindi term.\"}",
+    "score": 2,
+    "justification": "The candidate uses incorrect gender and honorific agreement ('लौटा', 'उसका', 'उससे', 'वह') for the professor, which is culturally and grammatically inappropriate in Hindi when referring to a professor, and uses the English calque 'लेक्चर' instead of the appropriate Hindi term."
+  },
+  {
+    "item_id": 19,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical gender error ('बैग ले ली' instead of 'ले लिया') and uses an inappropriate pronoun ('वह' instead of the honorific 'वे') for the professor.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical gender error ('बैग ले ली' instead of 'ले लिया') and uses an inappropriate pronoun ('वह' instead of the honorific 'वे') for the professor."
+  },
+  {
+    "item_id": 20,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'वह' (she) to refer to the grandmother, which is grammatically incorrect in this context as it lacks the necessary honorific respect ('वे') required for an elder, and the phrasing 'गर्व महसूस करती है' is a slight calque of 'feels proud' rather than the more natural Hindi idiom 'उसे गर्व है'.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'वह' (she) to refer to the grandmother, which is grammatically incorrect in this context as it lacks the necessary honorific respect ('वे') required for an elder, and the phrasing 'गर्व महसूस करती है' is a slight calque of 'feels proud' rather than the more natural Hindi idiom 'उसे गर्व है'."
+  },
+  {
+    "item_id": 20,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'वह उस पर गर्व करती है' which is an unnatural, literal translation of 'she was proud of him' (should be 'उन्हें उस पर गर्व है'), and the phrase 'राजनीतिक विचारधारा के दिशा के बारे में' is grammatically awkward and lacks proper case marking.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'वह उस पर गर्व करती है' which is an unnatural, literal translation of 'she was proud of him' (should be 'उन्हें उस पर गर्व है'), and the phrase 'राजनीतिक विचारधारा के दिशा के बारे में' is grammatically awkward and lacks proper case marking."
+  },
+  {
+    "item_id": 21,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate contains a gender agreement error where the director is referred to with masculine phrasing ('थे') followed by a feminine verb ('सहमत हो गई'), creating a grammatical contradiction.\"}",
+    "score": 2,
+    "justification": "The candidate contains a gender agreement error where the director is referred to with masculine phrasing ('थे') followed by a feminine verb ('सहमत हो गई'), creating a grammatical contradiction."
+  },
+  {
+    "item_id": 21,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the use of 'विज़िटिंग डायरेक्टर' (transliteration) instead of a Hindi equivalent like 'आगंतुक निदेशक' is a minor stylistic choice that slightly lowers the register compared to the reference.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the use of 'विज़िटिंग डायरेक्टर' (transliteration) instead of a Hindi equivalent like 'आगंतुक निदेशक' is a minor stylistic choice that slightly lowers the register compared to the reference."
+  },
+  {
+    "item_id": 22,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly changes the gender of the teacher to masculine ('शिक्षक', 'बूढ़े हो गए थे') despite the source explicitly using the feminine pronoun 'her'.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly changes the gender of the teacher to masculine ('शिक्षक', 'बूढ़े हो गए थे') despite the source explicitly using the feminine pronoun 'her'."
+  },
+  {
+    "item_id": 22,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly translates the feminine 'teacher' (her) as masculine ('शिक्षक', 'बूढ़े'), and the phrase 'वह लाया हुआ पांडुलिपि' is grammatically incorrect as 'पांडुलिपि' is feminine and requires 'वह लाई हुई पांडुलिपि'.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly translates the feminine 'teacher' (her) as masculine ('शिक्षक', 'बूढ़े'), and the phrase 'वह लाया हुआ पांडुलिपि' is grammatically incorrect as 'पांडुलिपि' is feminine and requires 'वह लाई हुई पांडुलिपि'."
+  },
+  {
+    "item_id": 23,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'बैठने की अच्छाई करेंगे' is a literal calque of 'do the kindness of sitting' and is unnatural in Hindi, and 'घर के पुजारी' is a slight shift from 'family priest' (परिवार के पुरोहित).\"}",
+    "score": 3,
+    "justification": "The phrase 'बैठने की अच्छाई करेंगे' is a literal calque of 'do the kindness of sitting' and is unnatural in Hindi, and 'घर के पुजारी' is a slight shift from 'family priest' (परिवार के पुरोहित)."
+  },
+  {
+    "item_id": 23,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the singular pronoun 'वह' (he) instead of the honorific 'वे' (they) when referring to the priest, which is a significant register error in Hindi when addressing or speaking about a religious figure.\"}",
+    "score": 3,
+    "justification": "The candidate uses the singular pronoun 'वह' (he) instead of the honorific 'वे' (they) when referring to the priest, which is a significant register error in Hindi when addressing or speaking about a religious figure."
+  },
+  {
+    "item_id": 24,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses an awkward English calque ('सख्ती से बोला जाए तो') instead of a natural Hindi equivalent for 'strictly speaking', and the final clause 'चेयरमैन का इंतजार है' is grammatically imprecise compared to the source's 'the chairman was waiting'.\"}",
+    "score": 3,
+    "justification": "The candidate uses an awkward English calque ('सख्ती से बोला जाए तो') instead of a natural Hindi equivalent for 'strictly speaking', and the final clause 'चेयरमैन का इंतजार है' is grammatically imprecise compared to the source's 'the chairman was waiting'."
+  },
+  {
+    "item_id": 24,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'अध्यक्ष' (chairman) without honorifics, which is inconsistent with the context of a formal office setting, and 'सख़्ती से' is a poor calque of 'strictly speaking' in this context.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'अध्यक्ष' (chairman) without honorifics, which is inconsistent with the context of a formal office setting, and 'सख़्ती से' is a poor calque of 'strictly speaking' in this context."
+  },
+  {
+    "item_id": 25,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate mistranslates 'The bank along the river' as 'the bank located on the river bank' (नदी के किनारे स्थित बैंक), creating a redundant and confusing phrasing that implies a financial institution is physically located on the riverbank, rather than referring to the riverbank itself.\"}",
+    "score": 3,
+    "justification": "The candidate mistranslates 'The bank along the river' as 'the bank located on the river bank' (नदी के किनारे स्थित बैंक), creating a redundant and confusing phrasing that implies a financial institution is physically located on the riverbank, rather than referring to the riverbank itself."
+  },
+  {
+    "item_id": 25,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly translates 'The bank along the river' as a financial institution ('बैंक') rather than the geographical feature ('किनारा' or 'तट'), leading to a nonsensical statement about a bank being eroded by monsoons.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly translates 'The bank along the river' as a financial institution ('बैंक') rather than the geographical feature ('किनारा' or 'तट'), leading to a nonsensical statement about a bank being eroded by monsoons."
+  },
+  {
+    "item_id": 26,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the English loanword 'फुटहिल्स' instead of a Hindi equivalent like 'तलहटी', and the phrase 'पूरे साल' inaccurately translates 'for the rest of the year', implying the entire year rather than the remaining duration.\"}",
+    "score": 3,
+    "justification": "The candidate uses the English loanword 'फुटहिल्स' instead of a Hindi equivalent like 'तलहटी', and the phrase 'पूरे साल' inaccurately translates 'for the rest of the year', implying the entire year rather than the remaining duration."
+  },
+  {
+    "item_id": 26,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'पहाड़ी क्षेत्रों' (hilly regions) instead of 'तलहटी' (foothills) and contains a grammatical error in 'तेज़ बाढ़' (should be 'तेज़ बाढ़ें' or 'तेज़ बाढ़' treated as singular, but the verb 'ले लेती है' is awkward for a flood carrying something away; 'बहा ले जाती है' is the standard collocation).\"}",
+    "score": 3,
+    "justification": "The candidate uses 'पहाड़ी क्षेत्रों' (hilly regions) instead of 'तलहटी' (foothills) and contains a grammatical error in 'तेज़ बाढ़' (should be 'तेज़ बाढ़ें' or 'तेज़ बाढ़' treated as singular, but the verb 'ले लेती है' is awkward for a flood carrying something away; 'बहा ले जाती है' is the standard collocation)."
+  },
+  {
+    "item_id": 27,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate mistranslates 'fair-housing dispute' as 'न्यायसंगत आवास विवाद' (fair housing dispute) instead of the legal term 'आवास-न्याय विवाद' or 'निष्पक्ष आवास विवाद', and the phrasing 'निपटाए जा चुके थे' is slightly less precise than the reference's 'तय हो चुके थे' for settled facts.\"}",
+    "score": 3,
+    "justification": "The candidate mistranslates 'fair-housing dispute' as 'न्यायसंगत आवास विवाद' (fair housing dispute) instead of the legal term 'आवास-न्याय विवाद' or 'निष्पक्ष आवास विवाद', and the phrasing 'निपटाए जा चुके थे' is slightly less precise than the reference's 'तय हो चुके थे' for settled facts."
+  },
+  {
+    "item_id": 27,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate translation is grammatically incomplete (lacks a main verb for the 'judge expressed surprise that...' clause) and uses an awkward calque for 'fair-housing' instead of a natural Hindi equivalent.\"}",
+    "score": 3,
+    "justification": "The candidate translation is grammatically incomplete (lacks a main verb for the 'judge expressed surprise that...' clause) and uses an awkward calque for 'fair-housing' instead of a natural Hindi equivalent."
+  },
+  {
+    "item_id": 28,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'पुस्तकालय' (library) instead of 'किताबों की दुकान' (bookshop) and employs an awkward English calque ('गंध लिए हुए है') instead of a natural Hindi construction for describing the lingering smell.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'पुस्तकालय' (library) instead of 'किताबों की दुकान' (bookshop) and employs an awkward English calque ('गंध लिए हुए है') instead of a natural Hindi construction for describing the lingering smell."
+  },
+  {
+    "item_id": 28,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate contains a major grammatical error ('वह संकरी कोना' instead of 'वह संकरा कोना') and uses an awkward English calque ('खुशबू रखता है') that is unnatural in Hindi.\"}",
+    "score": 2,
+    "justification": "The candidate contains a major grammatical error ('वह संकरी कोना' instead of 'वह संकरा कोना') and uses an awkward English calque ('खुशबू रखता है') that is unnatural in Hindi."
+  },
+  {
+    "item_id": 29,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses a calque 'संबोधित किया जाएगा' (addressed) which is unnatural in this context, and the tense shift in the final clause ('could not' translated as past tense 'सकता था' instead of the present-tense implication of the source) creates a slight meaning shift.\"}",
+    "score": 3,
+    "justification": "The candidate uses a calque 'संबोधित किया जाएगा' (addressed) which is unnatural in this context, and the tense shift in the final clause ('could not' translated as past tense 'सकता था' instead of the present-tense implication of the source) creates a slight meaning shift."
+  },
+  {
+    "item_id": 29,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error ('अगले बैठक' instead of 'अगली बैठक') and fails to accurately translate 'matter-of-fact' (using 'तथ्यात्मक' instead of a term conveying the dry/impersonal nature of the original).\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error ('अगले बैठक' instead of 'अगली बैठक') and fails to accurately translate 'matter-of-fact' (using 'तथ्यात्मक' instead of a term conveying the dry/impersonal nature of the original)."
+  },
+  {
+    "item_id": 30,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error ('संपादक के पांडुलिपि' instead of 'संपादक की पांडुलिपि') and uses a slightly unnatural phrasing ('भरपूर नहीं था') compared to the source's 'barely enough'.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error ('संपादक के पांडुलिपि' instead of 'संपादक की पांडुलिपि') and uses a slightly unnatural phrasing ('भरपूर नहीं था') compared to the source's 'barely enough'."
+  },
+  {
+    "item_id": 30,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'संपादक' (masculine) instead of 'संपादिका' (feminine) to refer to the subject 'she', creating a gender agreement error, and uses the English loanword 'बाइंडिंग' instead of the more appropriate Hindi term 'जिल्द'.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'संपादक' (masculine) instead of 'संपादिका' (feminine) to refer to the subject 'she', creating a gender agreement error, and uses the English loanword 'बाइंडिंग' instead of the more appropriate Hindi term 'जिल्द'."
+  },
+  {
+    "item_id": 31,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error ('अपीलकर्ता ने... विफल रहा' should be 'अपीलकर्ता... विफल रहा') and uses a slightly awkward calque ('समर्थन दस्तावेज' instead of the more natural 'सहायक दस्तावेज़').\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error ('अपीलकर्ता ने... विफल रहा' should be 'अपीलकर्ता... विफल रहा') and uses a slightly awkward calque ('समर्थन दस्तावेज' instead of the more natural 'सहायक दस्तावेज़')."
+  },
+  {
+    "item_id": 31,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error ('अपीलकर्ता ने... विफल रहा' instead of 'अपीलकर्ता... विफल रहा') and uses an unnecessary English calque ('ग्राउंड फ़्लोर') instead of the appropriate Hindi term 'भूतल'.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error ('अपीलकर्ता ने... विफल रहा' instead of 'अपीलकर्ता... विफल रहा') and uses an unnecessary English calque ('ग्राउंड फ़्लोर') instead of the appropriate Hindi term 'भूतल'."
+  },
+  {
+    "item_id": 32,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses an English calque ('प्रॉमिसरी एस्टोपेल') instead of the standard legal Hindi term ('वचन-विबंध') and the phrasing 'सिद्धांत को... रोकना चाहिए' is a literal translation of the English structure that sounds unnatural in Hindi legal context.\"}",
+    "score": 3,
+    "justification": "The candidate uses an English calque ('प्रॉमिसरी एस्टोपेल') instead of the standard legal Hindi term ('वचन-विबंध') and the phrasing 'सिद्धांत को... रोकना चाहिए' is a literal translation of the English structure that sounds unnatural in Hindi legal context."
+  },
+  {
+    "item_id": 32,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the incorrect legal term 'वचनात्मक प्रतिबंध' instead of the standard 'वचन-विबंध' (promissory estoppel) and uses 'ग्राहक' (customer) instead of the appropriate legal term 'मुवक्किल' (client).\"}",
+    "score": 3,
+    "justification": "The candidate uses the incorrect legal term 'वचनात्मक प्रतिबंध' instead of the standard 'वचन-विबंध' (promissory estoppel) and uses 'ग्राहक' (customer) instead of the appropriate legal term 'मुवक्किल' (client)."
+  },
+  {
+    "item_id": 33,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is accurate and fluent, but it uses English loanwords ('म्यूटेशन', 'जेनेटिसिस्ट') instead of the standard Hindi scientific terminology used in the reference, which slightly lowers the register.\"}",
+    "score": 4,
+    "justification": "The translation is accurate and fluent, but it uses English loanwords ('म्यूटेशन', 'जेनेटिसिस्ट') instead of the standard Hindi scientific terminology used in the reference, which slightly lowers the register."
+  },
+  {
+    "item_id": 33,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 5, \"justification\": \"The candidate is accurate, fluent, and uses appropriate scientific terminology, effectively capturing the nuance of the source text without any detectable errors.\"}",
+    "score": 5,
+    "justification": "The candidate is accurate, fluent, and uses appropriate scientific terminology, effectively capturing the nuance of the source text without any detectable errors."
+  },
+  {
+    "item_id": 34,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the incorrect gender for 'तिमाहियों' (should be 'अगली' instead of 'अगले') and uses a literal, non-standard translation for 'sovereign credit spreads' ('संप्रभु क्रेडिट फैलाव') which is not idiomatic in financial Hindi.\"}",
+    "score": 3,
+    "justification": "The candidate uses the incorrect gender for 'तिमाहियों' (should be 'अगली' instead of 'अगले') and uses a literal, non-standard translation for 'sovereign credit spreads' ('संप्रभु क्रेडिट फैलाव') which is not idiomatic in financial Hindi."
+  },
+  {
+    "item_id": 34,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in gender agreement ('अपनी' instead of 'अपने' for 'कार्यक्रम') and a syntax error at the end where the verb phrase 'का कारण बना' does not correctly agree with the subject 'घोषणा'.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in gender agreement ('अपनी' instead of 'अपने' for 'कार्यक्रम') and a syntax error at the end where the verb phrase 'का कारण बना' does not correctly agree with the subject 'घोषणा'."
+  },
+  {
+    "item_id": 35,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in the phrase 'जोड़ों के विकृति' (should be 'जोड़ों की विकृति' to match the feminine noun) and uses transliterated medical terms instead of the standard Hindi terminology used in the reference.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in the phrase 'जोड़ों के विकृति' (should be 'जोड़ों की विकृति' to match the feminine noun) and uses transliterated medical terms instead of the standard Hindi terminology used in the reference."
+  },
+  {
+    "item_id": 35,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The candidate uses 'घिसा-पीसा कर सकता है' which is an informal/colloquial phrasing for 'erode' in a medical context, whereas the source and reference maintain a formal register.\"}",
+    "score": 4,
+    "justification": "The candidate uses 'घिसा-पीसा कर सकता है' which is an informal/colloquial phrasing for 'erode' in a medical context, whereas the source and reference maintain a formal register."
+  },
+  {
+    "item_id": 36,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses a calque 'घातांकी' (exponential) instead of the standard mathematical term 'घातीय', and the phrasing 'शामिल नहीं होती हैं' fails to correctly capture the conditional 'unless' logic compared to the reference's subjunctive structure.\"}",
+    "score": 3,
+    "justification": "The candidate uses a calque 'घातांकी' (exponential) instead of the standard mathematical term 'घातीय', and the phrasing 'शामिल नहीं होती हैं' fails to correctly capture the conditional 'unless' logic compared to the reference's subjunctive structure."
+  },
+  {
+    "item_id": 36,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is accurate and fluent, but 'उत्पादन' (production) is a literal translation of the technical term 'productions' in a linguistic/CS context, where 'नियम' (rules) would be the more natural and standard choice.\"}",
+    "score": 4,
+    "justification": "The translation is accurate and fluent, but 'उत्पादन' (production) is a literal translation of the technical term 'productions' in a linguistic/CS context, where 'नियम' (rules) would be the more natural and standard choice."
+  },
+  {
+    "item_id": 37,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate mistranslates the legal term 'force majeure' as 'बल के अधिकार' (right of force) instead of the standard legal equivalent 'अप्रत्याशित परिस्थिति' or 'विपत्ति', and 'conclusion of the contract' is awkwardly translated as 'अनुबंध के निष्कर्ष निकाले जाने के समय'.\"}",
+    "score": 2,
+    "justification": "The candidate mistranslates the legal term 'force majeure' as 'बल के अधिकार' (right of force) instead of the standard legal equivalent 'अप्रत्याशित परिस्थिति' or 'विपत्ति', and 'conclusion of the contract' is awkwardly translated as 'अनुबंध के निष्कर्ष निकाले जाने के समय'."
+  },
+  {
+    "item_id": 37,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the calque 'बलपूर्वक कारण' for 'force majeure' (a legal term of art) instead of the standard legal Hindi equivalent 'अप्रत्याशित परिस्थिति' or 'विपत्ति', and 'अनुबंध के निष्पादन' (execution) is a slight shift in meaning from 'conclusion' (formation/signing).\"}",
+    "score": 3,
+    "justification": "The candidate uses the calque 'बलपूर्वक कारण' for 'force majeure' (a legal term of art) instead of the standard legal Hindi equivalent 'अप्रत्याशित परिस्थिति' or 'विपत्ति', and 'अनुबंध के निष्पादन' (execution) is a slight shift in meaning from 'conclusion' (formation/signing)."
+  },
+  {
+    "item_id": 38,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate mistranslates the temporal relationship by using 'jab' (when), which implies the divergence happened at the time of the report, whereas the source states it happened at least eighteen months *before* the report.\"}",
+    "score": 2,
+    "justification": "The candidate mistranslates the temporal relationship by using 'jab' (when), which implies the divergence happened at the time of the report, whereas the source states it happened at least eighteen months *before* the report."
+  },
+  {
+    "item_id": 38,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly translates 'community transmission' as 'सामुदायिक संक्रमण' (community infection) instead of 'सामुदायिक संचरण', and the final clause 'जब... रिपोर्ट हुई' fails to capture the temporal relationship ('before') expressed in the source.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly translates 'community transmission' as 'सामुदायिक संक्रमण' (community infection) instead of 'सामुदायिक संचरण', and the final clause 'जब... रिपोर्ट हुई' fails to capture the temporal relationship ('before') expressed in the source."
+  },
+  {
+    "item_id": 39,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The candidate is highly accurate, but the phrase 'यह यह सुझाव देने से रुक गई' is slightly awkward and repetitive compared to the more natural 'यह बताने से परहेज़ किया' used in the reference.\"}",
+    "score": 4,
+    "justification": "The candidate is highly accurate, but the phrase 'यह यह सुझाव देने से रुक गई' is slightly awkward and repetitive compared to the more natural 'यह बताने से परहेज़ किया' used in the reference."
+  },
+  {
+    "item_id": 39,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in the phrase 'मूल निर्णय को... पुनः विचार किया जाए', where 'पुनः विचार' (reconsideration) requires the postposition 'पर' instead of the direct object marker 'को'.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in the phrase 'मूल निर्णय को... पुनः विचार किया जाए', where 'पुनः विचार' (reconsideration) requires the postposition 'पर' instead of the direct object marker 'को'."
+  },
+  {
+    "item_id": 40,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The placement of the clause 'when most staff were preparing to leave' is slightly awkward in the Hindi syntax compared to the source, creating a minor flow issue, though the meaning remains accurate.\"}",
+    "score": 4,
+    "justification": "The placement of the clause 'when most staff were preparing to leave' is slightly awkward in the Hindi syntax compared to the source, creating a minor flow issue, though the meaning remains accurate."
+  },
+  {
+    "item_id": 40,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical gender error ('की बार-बार दी गई आश्वासन' should be 'के बार-बार दिए गए आश्वासन') and uses an awkward, calqued sentence structure ('वह घोषणा... सूचीबद्ध करती थी') that does not sound natural in Hindi.\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical gender error ('की बार-बार दी गई आश्वासन' should be 'के बार-बार दिए गए आश्वासन') and uses an awkward, calqued sentence structure ('वह घोषणा... सूचीबद्ध करती थी') that does not sound natural in Hindi."
+  },
+  {
+    "item_id": 41,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses an awkward calque 'अनुपयोगी सम्मेलन-कक्ष घंटों' for 'unused conference-room hours' and the phrasing 'तेजी से तनावपूर्ण' is a literal translation of 'increasingly tense' that sounds unnatural in Hindi.\"}",
+    "score": 3,
+    "justification": "The candidate uses an awkward calque 'अनुपयोगी सम्मेलन-कक्ष घंटों' for 'unused conference-room hours' and the phrasing 'तेजी से तनावपूर्ण' is a literal translation of 'increasingly tense' that sounds unnatural in Hindi."
+  },
+  {
+    "item_id": 41,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The final clause 'जिसे अंततः डीन के कार्यालय द्वारा मध्यस्थता की आवश्यकता पड़ी' is grammatically awkward and incorrectly implies the dispute itself needed mediation, rather than the situation requiring mediation by the dean's office.\"}",
+    "score": 3,
+    "justification": "The final clause 'जिसे अंततः डीन के कार्यालय द्वारा मध्यस्थता की आवश्यकता पड़ी' is grammatically awkward and incorrectly implies the dispute itself needed mediation, rather than the situation requiring mediation by the dean's office."
+  },
+  {
+    "item_id": 42,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 2, \"justification\": \"The candidate contains multiple errors: 'late-colonial' is mistranslated as 'late-colonialist' (देर से उपनिवेशवादी), 'periodisation' is incorrectly translated as 'concept' (अवधारणा), and the phrase 'political mobilisation' is rendered with redundant and awkward phrasing (राजनीतिक गतिविधि के वास्तविक गतिविधियों).\"}",
+    "score": 2,
+    "justification": "The candidate contains multiple errors: 'late-colonial' is mistranslated as 'late-colonialist' (देर से उपनिवेशवादी), 'periodisation' is incorrectly translated as 'concept' (अवधारणा), and the phrase 'political mobilisation' is rendered with redundant and awkward phrasing (राजनीतिक गतिविधि के वास्तविक गतिविधियों)."
+  },
+  {
+    "item_id": 42,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate mistranslates 'late-colonial' as 'post-colonial' (उत्तर-औपनिवेशिक) and 'political mobilisation' as 'political organizations' (राजनीतिक संगठनों), both of which are significant meaning shifts.\"}",
+    "score": 3,
+    "justification": "The candidate mistranslates 'late-colonial' as 'post-colonial' (उत्तर-औपनिवेशिक) and 'political mobilisation' as 'political organizations' (राजनीतिक संगठनों), both of which are significant meaning shifts."
+  },
+  {
+    "item_id": 43,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses 'विधायक' (legislators/MLAs) instead of 'सांसद' (members of parliament/MPs), which is a significant inaccuracy in the context of international treaties, and 'सैन्य मुक्तिकरण' is a less standard term for 'demilitarisation' than 'निःसैन्यीकरण'.\"}",
+    "score": 3,
+    "justification": "The candidate uses 'विधायक' (legislators/MLAs) instead of 'सांसद' (members of parliament/MPs), which is a significant inaccuracy in the context of international treaties, and 'सैन्य मुक्तिकरण' is a less standard term for 'demilitarisation' than 'निःसैन्यीकरण'."
+  },
+  {
+    "item_id": 43,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly translates 'demilitarisation' as 'निरस्त्रीकरण' (disarmament) instead of 'निःसैन्यीकरण', and uses 'विधायकों' (MLAs) instead of 'सांसदों' (lawmakers/MPs), which is a significant terminology error in a diplomatic context.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly translates 'demilitarisation' as 'निरस्त्रीकरण' (disarmament) instead of 'निःसैन्यीकरण', and uses 'विधायकों' (MLAs) instead of 'सांसदों' (lawmakers/MPs), which is a significant terminology error in a diplomatic context."
+  },
+  {
+    "item_id": 44,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in the second clause ('परिणाम... पूरी तस्वीर को पूरी तरह से उलट दिया' lacks the necessary postposition 'ने') and uses an awkward calque ('आरामदायक मार्जिन' instead of a more natural Hindi equivalent).\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in the second clause ('परिणाम... पूरी तस्वीर को पूरी तरह से उलट दिया' lacks the necessary postposition 'ने') and uses an awkward calque ('आरामदायक मार्जिन' instead of a more natural Hindi equivalent)."
+  },
+  {
+    "item_id": 44,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the English calque 'रिटर्न' (returns) instead of a natural Hindi equivalent like 'परिणाम' (results) and the phrasing 'वर्तमान पदधारी को पक्ष में दिखाया' is grammatically awkward and unnatural compared to the source's 'favour the incumbent'.\"}",
+    "score": 3,
+    "justification": "The candidate uses the English calque 'रिटर्न' (returns) instead of a natural Hindi equivalent like 'परिणाम' (results) and the phrasing 'वर्तमान पदधारी को पक्ष में दिखाया' is grammatically awkward and unnatural compared to the source's 'favour the incumbent'."
+  },
+  {
+    "item_id": 45,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses a clumsy relative clause structure ('जो... आधारित थे') that incorrectly attributes the 'based on data' modifier to the neuroscientist rather than the act of presenting evidence, and it relies on English calques like 'डोमेन' and 'भविष्यवाणी कर सकते हैं' instead of more natural Hindi academic terminology.\"}",
+    "score": 3,
+    "justification": "The candidate uses a clumsy relative clause structure ('जो... आधारित थे') that incorrectly attributes the 'based on data' modifier to the neuroscientist rather than the act of presenting evidence, and it relies on English calques like 'डोमेन' and 'भविष्यवाणी कर सकते हैं' instead of more natural Hindi academic terminology."
+  },
+  {
+    "item_id": 45,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the English calque 'लम्बी अवधि के अध्ययन' for 'longitudinal studies' instead of the standard academic term 'अनुदैर्ध्य अध्ययन', and the phrasing 'मध्य-तीस के दशक' is an awkward literal translation of 'mid-thirties'.\"}",
+    "score": 3,
+    "justification": "The candidate uses the English calque 'लम्बी अवधि के अध्ययन' for 'longitudinal studies' instead of the standard academic term 'अनुदैर्ध्य अध्ययन', and the phrasing 'मध्य-तीस के दशक' is an awkward literal translation of 'mid-thirties'."
+  },
+  {
+    "item_id": 46,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses a calque 'सात-कोर्स' instead of a natural Hindi equivalent and incorrectly shifts the tense of the groom's condition from a hypothetical/future-in-the-past ('would not attend') to a present-tense general statement ('परोसी जाती है').\"}",
+    "score": 3,
+    "justification": "The candidate uses a calque 'सात-कोर्स' instead of a natural Hindi equivalent and incorrectly shifts the tense of the groom's condition from a hypothetical/future-in-the-past ('would not attend') to a present-tense general statement ('परोसी जाती है')."
+  },
+  {
+    "item_id": 46,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the awkward calque 'सात-कोर्स' instead of a natural Hindi equivalent and incorrectly translates the past-tense 'would not attend' as a future-tense 'नहीं आएँगे', which shifts the meaning from a conditional stance to a simple future prediction.\"}",
+    "score": 3,
+    "justification": "The candidate uses the awkward calque 'सात-कोर्स' instead of a natural Hindi equivalent and incorrectly translates the past-tense 'would not attend' as a future-tense 'नहीं आएँगे', which shifts the meaning from a conditional stance to a simple future prediction."
+  },
+  {
+    "item_id": 47,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses 'आधुनिक बनाने' (modernizing) for 'gentrify', which is a significant shift in meaning, and 'सड़क के भोजन विक्रेताओं' is a slightly awkward calque compared to the more natural 'सड़क-खाद्य विक्रेताओं'.\"}",
+    "score": 3,
+    "justification": "The translation uses 'आधुनिक बनाने' (modernizing) for 'gentrify', which is a significant shift in meaning, and 'सड़क के भोजन विक्रेताओं' is a slightly awkward calque compared to the more natural 'सड़क-खाद्य विक्रेताओं'."
+  },
+  {
+    "item_id": 47,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses the English loanword 'जेंट्रीफ़ाई' (gentrify) instead of a Hindi equivalent, and the final verb tense 'संचालित होते आए हैं' (present perfect) incorrectly shifts the aspect from the source's past perfect 'had operated'.\"}",
+    "score": 3,
+    "justification": "The candidate uses the English loanword 'जेंट्रीफ़ाई' (gentrify) instead of a Hindi equivalent, and the final verb tense 'संचालित होते आए हैं' (present perfect) incorrectly shifts the aspect from the source's past perfect 'had operated'."
+  },
+  {
+    "item_id": 48,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ' is a clumsy calque that obscures the original meaning that the agreement was reached without a written record.\"}",
+    "score": 3,
+    "justification": "The phrase 'बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ' is a clumsy calque that obscures the original meaning that the agreement was reached without a written record."
+  },
+  {
+    "item_id": 48,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate mistranslates 'irrigation channels' as 'जलमार्गों' (waterways/water routes) instead of the more accurate 'सिंचाई नालियों' (irrigation channels/canals), and the phrasing 'जलमार्गों के पहले विवाद को' is syntactically awkward as it implies the dispute belonged to the waterways rather than being about them.\"}",
+    "score": 3,
+    "justification": "The candidate mistranslates 'irrigation channels' as 'जलमार्गों' (waterways/water routes) instead of the more accurate 'सिंचाई नालियों' (irrigation channels/canals), and the phrasing 'जलमार्गों के पहले विवाद को' is syntactically awkward as it implies the dispute belonged to the waterways rather than being about them."
+  },
+  {
+    "item_id": 49,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a typo ('साततीस' instead of 'सैंतीस') and uses a slightly unnatural phrasing ('सेवा के साततीस वर्षों के बाद') compared to the more idiomatic 'सैंतीस साल की सेवा के बाद'.\"}",
+    "score": 3,
+    "justification": "The candidate contains a typo ('साततीस' instead of 'सैंतीस') and uses a slightly unnatural phrasing ('सेवा के साततीस वर्षों के बाद') compared to the more idiomatic 'सैंतीस साल की सेवा के बाद'."
+  },
+  {
+    "item_id": 49,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'ध्यान के केंद्र में रहने से नापसंद करते थे' is grammatically incorrect and awkward; it should be 'ध्यान का केंद्र बनना नापसंद करते थे' or 'ध्यान के केंद्र में रहना नापसंद करते थे'.\"}",
+    "score": 3,
+    "justification": "The phrase 'ध्यान के केंद्र में रहने से नापसंद करते थे' is grammatically incorrect and awkward; it should be 'ध्यान का केंद्र बनना नापसंद करते थे' or 'ध्यान के केंद्र में रहना नापसंद करते थे'."
+  },
+  {
+    "item_id": 50,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a passive construction ('सहयोगियों द्वारा चेतावनी दी गई थी') which is a calque of the English passive voice, and the phrase 'एक ग्रेड दोहराए' is a literal translation that sounds unnatural compared to the more idiomatic 'कक्षा दोबारा पढ़े'.\"}",
+    "score": 3,
+    "justification": "The translation uses a passive construction ('सहयोगियों द्वारा चेतावनी दी गई थी') which is a calque of the English passive voice, and the phrase 'एक ग्रेड दोहराए' is a literal translation that sounds unnatural compared to the more idiomatic 'कक्षा दोबारा पढ़े'."
+  },
+  {
+    "item_id": 50,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": true,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'एक कक्षा दोहराए' is slightly less natural than the reference's 'कक्षा दोबारा पढ़े' in the context of repeating a grade.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'एक कक्षा दोहराए' is slightly less natural than the reference's 'कक्षा दोबारा पढ़े' in the context of repeating a grade."
+  },
+  {
+    "item_id": 1,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The pronoun 'उसने' (she/he) is ambiguous in Hindi and fails to clearly convey that the researcher is referring to the student's failure, and the phrase 'आशा नहीं की थी' (did not hope for) is a poor translation of 'failed to anticipate' (which implies a failure to foresee or predict).\"}",
+    "score": 3,
+    "justification": "The pronoun 'उसने' (she/he) is ambiguous in Hindi and fails to clearly convey that the researcher is referring to the student's failure, and the phrase 'आशा नहीं की थी' (did not hope for) is a poor translation of 'failed to anticipate' (which implies a failure to foresee or predict)."
+  },
+  {
+    "item_id": 1,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 2, \"justification\": \"The translation contains a major grammatical error ('उसने... विफल रही'), where the pronoun 'उसने' (ergative) is incorrectly paired with the feminine verb 'रही', and the phrasing 'अनुमानित करने में विफल रही' is an awkward calque of 'failed to anticipate'.\"}",
+    "score": 2,
+    "justification": "The translation contains a major grammatical error ('उसने... विफल रही'), where the pronoun 'उसने' (ergative) is incorrectly paired with the feminine verb 'रही', and the phrasing 'अनुमानित करने में विफल रही' is an awkward calque of 'failed to anticipate'."
+  },
+  {
+    "item_id": 2,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation fails to resolve the ambiguity of the prepositional phrase 'with the diamond brooch,' incorrectly attaching it to the politician instead of the journalist, and uses the unnatural term 'मिलन' for 'encounter' in this context.\"}",
+    "score": 3,
+    "justification": "The translation fails to resolve the ambiguity of the prepositional phrase 'with the diamond brooch,' incorrectly attaching it to the politician instead of the journalist, and uses the unnatural term 'मिलन' for 'encounter' in this context."
+  },
+  {
+    "item_id": 2,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation fails to resolve the ambiguity of the prepositional phrase 'with the diamond brooch,' which in Hindi incorrectly modifies the politician rather than the journalist or the event, and the pronoun 'उसने' (she) is ambiguous in Hindi, potentially referring to the journalist or the politician, whereas the English source implies the journalist.\"}",
+    "score": 3,
+    "justification": "The translation fails to resolve the ambiguity of the prepositional phrase 'with the diamond brooch,' which in Hindi incorrectly modifies the politician rather than the journalist or the event, and the pronoun 'उसने' (she) is ambiguous in Hindi, potentially referring to the journalist or the politician, whereas the English source implies the journalist."
+  },
+  {
+    "item_id": 3,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'अच्छी नीयत' is a slight calque of 'good faith' (the standard legal/formal term in Hindi is 'सद्भावना').\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'अच्छी नीयत' is a slight calque of 'good faith' (the standard legal/formal term in Hindi is 'सद्भावना')."
+  },
+  {
+    "item_id": 3,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'आगे के सत्र' (further sessions) is slightly less natural than 'आगे की बैठकें' in the context of labor negotiations.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'आगे के सत्र' (further sessions) is slightly less natural than 'आगे की बैठकें' in the context of labor negotiations."
+  },
+  {
+    "item_id": 4,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'उनके गणना' is grammatically incorrect as it should be 'उनकी गणना' to agree with the feminine noun 'गणना', and the sentence structure is slightly awkward regarding the pronoun references.\"}",
+    "score": 3,
+    "justification": "The phrase 'उनके गणना' is grammatically incorrect as it should be 'उनकी गणना' to agree with the feminine noun 'गणना', and the sentence structure is slightly awkward regarding the pronoun references."
+  },
+  {
+    "item_id": 4,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a participle phrase ('आरोप लगाते हुए') that creates a dangling modifier in Hindi, and the pronoun 'उसने' (implied) is missing before 'कहा', making the second clause grammatically awkward.\"}",
+    "score": 3,
+    "justification": "The translation uses a participle phrase ('आरोप लगाते हुए') that creates a dangling modifier in Hindi, and the pronoun 'उसने' (implied) is missing before 'कहा', making the second clause grammatically awkward."
+  },
+  {
+    "item_id": 5,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is accurate, maintains the intended register, and correctly captures the complex causal and reported speech relationships of the original sentence.\"}",
+    "score": 5,
+    "justification": "The translation is accurate, maintains the intended register, and correctly captures the complex causal and reported speech relationships of the original sentence."
+  },
+  {
+    "item_id": 5,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate, but the term 'भागीदारों' (partners) is slightly ambiguous in this context, as 'पार्टनर्स' is more commonly used in the Indian business context to refer to VC firm partners.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate, but the term 'भागीदारों' (partners) is slightly ambiguous in this context, as 'पार्टनर्स' is more commonly used in the Indian business context to refer to VC firm partners."
+  },
+  {
+    "item_id": 6,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the use of 'जिसे' (which) to refer to the entire preceding clause is a slight calque of English syntax that sounds marginally less natural in Hindi than a structure using 'इस निर्णय को' or similar.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the use of 'जिसे' (which) to refer to the entire preceding clause is a slight calque of English syntax that sounds marginally less natural in Hindi than a structure using 'इस निर्णय को' or similar."
+  },
+  {
+    "item_id": 6,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is accurate, maintains the intended register, and correctly captures the complex sentence structure and nuances of the original English text.\"}",
+    "score": 5,
+    "justification": "The translation is accurate, maintains the intended register, and correctly captures the complex sentence structure and nuances of the original English text."
+  },
+  {
+    "item_id": 7,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'पत्रिका में मिली' is an awkward calque that fails to correctly convey 'at the journal' in this context, and the phrasing 'विधि के बारे में' is slightly imprecise for 'methodology' in an academic context.\"}",
+    "score": 3,
+    "justification": "The phrase 'पत्रिका में मिली' is an awkward calque that fails to correctly convey 'at the journal' in this context, and the phrasing 'विधि के बारे में' is slightly imprecise for 'methodology' in an academic context."
+  },
+  {
+    "item_id": 7,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly uses the singular 'समीक्षक' (reviewer) instead of the plural 'reviewers', and the phrase 'राजनीतिक प्रेरित कहा' is grammatically awkward, requiring 'राजनीति से प्रेरित' to be idiomatic.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly uses the singular 'समीक्षक' (reviewer) instead of the plural 'reviewers', and the phrase 'राजनीतिक प्रेरित कहा' is grammatically awkward, requiring 'राजनीति से प्रेरित' to be idiomatic."
+  },
+  {
+    "item_id": 8,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'मध्यस्थ करना होगा' is a grammatical calque of 'mediate', as 'मध्यस्थ' is a noun (mediator) and cannot be used as a verb in this construction; it should have been 'मध्यस्थता करनी होगी'.\"}",
+    "score": 3,
+    "justification": "The phrase 'मध्यस्थ करना होगा' is a grammatical calque of 'mediate', as 'मध्यस्थ' is a noun (mediator) and cannot be used as a verb in this construction; it should have been 'मध्यस्थता करनी होगी'."
+  },
+  {
+    "item_id": 8,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'हर बातचीत को स्वयं मध्यस्थता करनी पड़ेगी' is grammatically incorrect as 'मध्यस्थता' (mediation) is a noun that requires a verb like 'करनी पड़ेगी' to act on the exchange, but the construction here incorrectly treats the exchange as the direct object of the mediation itself.\"}",
+    "score": 3,
+    "justification": "The phrase 'हर बातचीत को स्वयं मध्यस्थता करनी पड़ेगी' is grammatically incorrect as 'मध्यस्थता' (mediation) is a noun that requires a verb like 'करनी पड़ेगी' to act on the exchange, but the construction here incorrectly treats the exchange as the direct object of the mediation itself."
+  },
+  {
+    "item_id": 9,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses 'सूचित किया जाएगा' (will be informed) for the policy, whereas the source says the policy will be 'communicated' (conveyed/announced), and the phrasing 'यदि उनके पास कोई आपत्ति है' is slightly ambiguous regarding whether it refers to the parents or the students.\"}",
+    "score": 3,
+    "justification": "The translation uses 'सूचित किया जाएगा' (will be informed) for the policy, whereas the source says the policy will be 'communicated' (conveyed/announced), and the phrasing 'यदि उनके पास कोई आपत्ति है' is slightly ambiguous regarding whether it refers to the parents or the students."
+  },
+  {
+    "item_id": 9,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation contains a grammatical gender error ('नया' instead of 'नई' for 'नीति') and uses an awkward calque ('छात्रों तक पहुँचाया जाएगा' instead of 'छात्रों को सूचित किया जाएगा').\"}",
+    "score": 3,
+    "justification": "The translation contains a grammatical gender error ('नया' instead of 'नई' for 'नीति') and uses an awkward calque ('छात्रों तक पहुँचाया जाएगा' instead of 'छात्रों को सूचित किया जाएगा')."
+  },
+  {
+    "item_id": 10,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is accurate and fluent, but the phrasing 'सभी को... पर्याप्त गंभीर नहीं माना गया था' is slightly clunky compared to the more natural Hindi construction 'सभी को... पर्याप्त गंभीर नहीं माना गया'.\"}",
+    "score": 4,
+    "justification": "The translation is accurate and fluent, but the phrasing 'सभी को... पर्याप्त गंभीर नहीं माना गया था' is slightly clunky compared to the more natural Hindi construction 'सभी को... पर्याप्त गंभीर नहीं माना गया'."
+  },
+  {
+    "item_id": 10,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrasing 'सुधारात्मक कार्रवाई के योग्य' is slightly awkward compared to a more natural Hindi construction like 'सुधारात्मक कार्रवाई की आवश्यकता' or 'सुधारात्मक कार्रवाई के लिए पर्याप्त'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrasing 'सुधारात्मक कार्रवाई के योग्य' is slightly awkward compared to a more natural Hindi construction like 'सुधारात्मक कार्रवाई की आवश्यकता' or 'सुधारात्मक कार्रवाई के लिए पर्याप्त'."
+  },
+  {
+    "item_id": 11,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and professional, though the use of the transliterated term 'एक्सपोजर' (exposure) is a minor register choice that could have been translated into a more formal Hindi financial term.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and professional, though the use of the transliterated term 'एक्सपोजर' (exposure) is a minor register choice that could have been translated into a more formal Hindi financial term."
+  },
+  {
+    "item_id": 11,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a literal calque 'जोखिम के पंद्रह प्रतिशत' (15% of the risk) instead of correctly conveying 'exposure' in a financial context, and the phrasing 'दस मिलियन से अधिक लेनदेन' is ambiguous as it could imply 'more than ten million transactions' rather than 'transactions exceeding ten million'.\"}",
+    "score": 3,
+    "justification": "The translation uses a literal calque 'जोखिम के पंद्रह प्रतिशत' (15% of the risk) instead of correctly conveying 'exposure' in a financial context, and the phrasing 'दस मिलियन से अधिक लेनदेन' is ambiguous as it could imply 'more than ten million transactions' rather than 'transactions exceeding ten million'."
+  },
+  {
+    "item_id": 12,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is accurate, maintains the formal register, and correctly captures the scope of the negations and the nuances of the original English sentence.\"}",
+    "score": 5,
+    "justification": "The translation is accurate, maintains the formal register, and correctly captures the scope of the negations and the nuances of the original English sentence."
+  },
+  {
+    "item_id": 12,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The second clause is grammatically incomplete in Hindi because it lacks a verb or a postpositional structure to connect the object (the timeline) to the verb 'endorse' (समर्थन नहीं दिया), making the sentence syntactically broken.\"}",
+    "score": 3,
+    "justification": "The second clause is grammatically incomplete in Hindi because it lacks a verb or a postpositional structure to connect the object (the timeline) to the verb 'endorse' (समर्थन नहीं दिया), making the sentence syntactically broken."
+  },
+  {
+    "item_id": 13,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'Few of the volunteers' is mistranslated as 'some of the volunteers' (कुछ), which significantly shifts the meaning from a negative quantifier to a positive one.\"}",
+    "score": 3,
+    "justification": "The phrase 'Few of the volunteers' is mistranslated as 'some of the volunteers' (कुछ), which significantly shifts the meaning from a negative quantifier to a positive one."
+  },
+  {
+    "item_id": 13,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate, but the phrase 'नहीं कर सका' (could not do) slightly shifts the meaning from the source's 'did not do' (did so), implying an inability rather than a simple failure to meet the deadline.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate, but the phrase 'नहीं कर सका' (could not do) slightly shifts the meaning from the source's 'did not do' (did so), implying an inability rather than a simple failure to meet the deadline."
+  },
+  {
+    "item_id": 14,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The word 'प्रशिक्षित' (trained) is a poor translation for 'coached' in a legal context, where 'सिखाया-पढ़ाया' or 'प्रभावित' would be more accurate, and the phrasing 'किसी भी ऐसे प्रशिक्षण के' is a clunky calque of English syntax.\"}",
+    "score": 3,
+    "justification": "The word 'प्रशिक्षित' (trained) is a poor translation for 'coached' in a legal context, where 'सिखाया-पढ़ाया' or 'प्रभावित' would be more accurate, and the phrasing 'किसी भी ऐसे प्रशिक्षण के' is a clunky calque of English syntax."
+  },
+  {
+    "item_id": 14,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The word 'प्रशिक्षित' (trained) is a poor translation for 'coached' in a legal context, where 'सिखाया-पढ़ाया गया' or 'निर्देशित' would be more accurate, as 'coached' implies improper influence rather than formal training.\"}",
+    "score": 3,
+    "justification": "The word 'प्रशिक्षित' (trained) is a poor translation for 'coached' in a legal context, where 'सिखाया-पढ़ाया गया' or 'निर्देशित' would be more accurate, as 'coached' implies improper influence rather than formal training."
+  },
+  {
+    "item_id": 15,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation fails to capture the nuance of 'legal exposure' (which implies vulnerability or liability) by simply using 'legal risk' (कानूनी जोखिम), and the phrasing 'समझता था कि... पैदा करेगी' incorrectly implies they understood that it *would* create risk, rather than understanding the *extent* of the risk it would create.\"}",
+    "score": 3,
+    "justification": "The translation fails to capture the nuance of 'legal exposure' (which implies vulnerability or liability) by simply using 'legal risk' (कानूनी जोखिम), and the phrasing 'समझता था कि... पैदा करेगी' incorrectly implies they understood that it *would* create risk, rather than understanding the *extent* of the risk it would create."
+  },
+  {
+    "item_id": 15,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'संस्थापक स्वयं को छोड़कर' is slightly less natural than 'संस्थापक को छोड़कर' or 'संस्थापिका को छोड़कर' (given the feminine 'herself'), and the use of 'संस्थापक' (masculine) for 'herself' creates a minor gender-agreement mismatch.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'संस्थापक स्वयं को छोड़कर' is slightly less natural than 'संस्थापक को छोड़कर' or 'संस्थापिका को छोड़कर' (given the feminine 'herself'), and the use of 'संस्थापक' (masculine) for 'herself' creates a minor gender-agreement mismatch."
+  },
+  {
+    "item_id": 16,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate, but the phrasing 'मूल समय सीमा के भीतर' (within the original deadline) slightly shifts the meaning from the source's 'by the original deadline' (before or at the deadline).\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate, but the phrasing 'मूल समय सीमा के भीतर' (within the original deadline) slightly shifts the meaning from the source's 'by the original deadline' (before or at the deadline)."
+  },
+  {
+    "item_id": 16,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'उनका फ़ाइल विचार करने से पहले' is grammatically incorrect; it should be 'उनकी फ़ाइल पर विचार करने से पहले' to correctly handle the postposition and object marker.\"}",
+    "score": 3,
+    "justification": "The phrase 'उनका फ़ाइल विचार करने से पहले' is grammatically incorrect; it should be 'उनकी फ़ाइल पर विचार करने से पहले' to correctly handle the postposition and object marker."
+  },
+  {
+    "item_id": 17,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical gender error ('हर एक आपत्ति की' should be 'हर एक आपत्ति का' because 'आपत्ति' is feminine but the verb 'समीक्षा' governs the object, and the phrasing 'समीक्षा नहीं कर लेता' is grammatically incorrect as it should be 'समीक्षा नहीं कर लेती' or 'समीक्षा नहीं कर ली जाती').\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical gender error ('हर एक आपत्ति की' should be 'हर एक आपत्ति का' because 'आपत्ति' is feminine but the verb 'समीक्षा' governs the object, and the phrasing 'समीक्षा नहीं कर लेता' is grammatically incorrect as it should be 'समीक्षा नहीं कर लेती' or 'समीक्षा नहीं कर ली जाती')."
+  },
+  {
+    "item_id": 17,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation contains a grammatical gender error ('प्रत्येक आपत्ति की समीक्षा' should be 'प्रत्येक आपत्ति की समीक्षा'—wait, 'आपत्ति' is feminine, so 'की' is correct, but the verb 'कर ली' should be 'कर नहीं लेती' to match the future-in-past/conditional sense of the source's 'had reviewed').\"}",
+    "score": 3,
+    "justification": "The translation contains a grammatical gender error ('प्रत्येक आपत्ति की समीक्षा' should be 'प्रत्येक आपत्ति की समीक्षा'—wait, 'आपत्ति' is feminine, so 'की' is correct, but the verb 'कर ली' should be 'कर नहीं लेती' to match the future-in-past/conditional sense of the source's 'had reviewed')."
+  },
+  {
+    "item_id": 18,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the word 'व्याख्या' (explanation) is slightly formal/academic for the context of a personal conversation, where 'स्पष्टीकरण' or 'बात' would be more natural.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the word 'व्याख्या' (explanation) is slightly formal/academic for the context of a personal conversation, where 'स्पष्टीकरण' or 'बात' would be more natural."
+  },
+  {
+    "item_id": 18,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate, but 'अगले दोपहर' is slightly awkward phrasing in Hindi; 'अगली दोपहर' would be the grammatically correct feminine form for 'दोपहर'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate, but 'अगले दोपहर' is slightly awkward phrasing in Hindi; 'अगली दोपहर' would be the grammatically correct feminine form for 'दोपहर'."
+  },
+  {
+    "item_id": 19,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses masculine gender agreement ('लौटा', 'उसका') for the professor, which is grammatically correct, but the use of 'नौकरानी' (maid) with the masculine pronoun 'वह' creates a confusing antecedent, and the phrase 'सावधानी से भरे स्वर' is a slight calque that sounds unnatural compared to 'सतर्क स्वर'.\"}",
+    "score": 3,
+    "justification": "The translation uses masculine gender agreement ('लौटा', 'उसका') for the professor, which is grammatically correct, but the use of 'नौकरानी' (maid) with the masculine pronoun 'वह' creates a confusing antecedent, and the phrase 'सावधानी से भरे स्वर' is a slight calque that sounds unnatural compared to 'सतर्क स्वर'."
+  },
+  {
+    "item_id": 19,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error in 'बैग ले ली' (should be 'ले लिया' to agree with the masculine 'बैग') and uses a slightly unnatural phrasing for 'returned from his lecture' ('व्याख्यान समाप्त करने के बाद' instead of 'व्याख्यान से लौटने पर').\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error in 'बैग ले ली' (should be 'ले लिया' to agree with the masculine 'बैग') and uses a slightly unnatural phrasing for 'returned from his lecture' ('व्याख्यान समाप्त करने के बाद' instead of 'व्याख्यान से लौटने पर')."
+  },
+  {
+    "item_id": 20,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate, but the phrasing 'विश्वविद्यालय में अपने पहले सेमेस्टर से लौटा था' is slightly awkward; a more natural Hindi phrasing would be 'विश्वविद्यालय में अपना पहला सेमेस्टर पूरा करके लौटा था'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate, but the phrasing 'विश्वविद्यालय में अपने पहले सेमेस्टर से लौटा था' is slightly awkward; a more natural Hindi phrasing would be 'विश्वविद्यालय में अपना पहला सेमेस्टर पूरा करके लौटा था'."
+  },
+  {
+    "item_id": 20,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'राजनीतिक विचारधारा के दिशा' is grammatically incorrect; it should be 'राजनीतिक विचारधारा की दिशा' to ensure proper gender agreement with 'दिशा'.\"}",
+    "score": 3,
+    "justification": "The phrase 'राजनीतिक विचारधारा के दिशा' is grammatically incorrect; it should be 'राजनीतिक विचारधारा की दिशा' to ensure proper gender agreement with 'दिशा'."
+  },
+  {
+    "item_id": 21,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate incorrectly assigns feminine gender to the director ('सहमत हो गई') despite the context implying a neutral or masculine subject, and 'अनुवर्ती प्रश्न' is a clunky calque for 'follow-up questions'.\"}",
+    "score": 3,
+    "justification": "The candidate incorrectly assigns feminine gender to the director ('सहमत हो गई') despite the context implying a neutral or masculine subject, and 'अनुवर्ती प्रश्न' is a clunky calque for 'follow-up questions'."
+  },
+  {
+    "item_id": 21,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses the feminine verb 'सहमत हो गईं' for the director, which is an unjustified assumption of gender since the source text does not specify the director's gender.\"}",
+    "score": 3,
+    "justification": "The translation uses the feminine verb 'सहमत हो गईं' for the director, which is an unjustified assumption of gender since the source text does not specify the director's gender."
+  },
+  {
+    "item_id": 22,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses masculine gender ('शिक्षक', 'बूढ़े') for the teacher, despite the source explicitly using the feminine pronoun 'her', and the phrase 'हस्तलिखित पांडुलिपि' is redundant as 'पांडुलिपि' already implies a manuscript.\"}",
+    "score": 3,
+    "justification": "The translation uses masculine gender ('शिक्षक', 'बूढ़े') for the teacher, despite the source explicitly using the feminine pronoun 'her', and the phrase 'हस्तलिखित पांडुलिपि' is redundant as 'पांडुलिपि' already implies a manuscript."
+  },
+  {
+    "item_id": 22,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses masculine gender ('बूढ़े दिख रहे थे') for the teacher, despite the source explicitly using the feminine pronoun 'her', and contains a grammatical error regarding the gender of 'पांडुलिपि' (which is feminine, requiring 'वह लाई हुई पांडुलिपि').\"}",
+    "score": 3,
+    "justification": "The candidate uses masculine gender ('बूढ़े दिख रहे थे') for the teacher, despite the source explicitly using the feminine pronoun 'her', and contains a grammatical error regarding the gender of 'पांडुलिपि' (which is feminine, requiring 'वह लाई हुई पांडुलिपि')."
+  },
+  {
+    "item_id": 23,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'उनके अगले कार्यक्रम' (his next engagement) is ambiguous in Hindi, as it could refer to the mother's engagement rather than the priest's, and 'बैठने की अच्छाई करेंगे' is a literal calque of 'do the kindness of sitting' which sounds unnatural in Hindi.\"}",
+    "score": 3,
+    "justification": "The phrase 'उनके अगले कार्यक्रम' (his next engagement) is ambiguous in Hindi, as it could refer to the mother's engagement rather than the priest's, and 'बैठने की अच्छाई करेंगे' is a literal calque of 'do the kindness of sitting' which sounds unnatural in Hindi."
+  },
+  {
+    "item_id": 23,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the use of 'वह' (singular informal/neutral) instead of 'वे' (honorific plural) for the priest is a minor register inconsistency given that the verb 'करेंगे' is correctly honorific.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the use of 'वह' (singular informal/neutral) instead of 'वे' (honorific plural) for the priest is a minor register inconsistency given that the verb 'करेंगे' is correctly honorific."
+  },
+  {
+    "item_id": 24,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'strictly speaking' is translated as a literal calque ('सख्ती से बोला जाए तो'), which is unnatural in Hindi, and 'chairman was waiting' is mistranslated as 'chairman ka intezar hai' (there is a wait for the chairman) instead of 'chairman is waiting' (chairman intezar kar rahe hain).\"}",
+    "score": 3,
+    "justification": "The phrase 'strictly speaking' is translated as a literal calque ('सख्ती से बोला जाए तो'), which is unnatural in Hindi, and 'chairman was waiting' is mistranslated as 'chairman ka intezar hai' (there is a wait for the chairman) instead of 'chairman is waiting' (chairman intezar kar rahe hain)."
+  },
+  {
+    "item_id": 24,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'strictly speaking' is mistranslated as 'सख़्ती से' (harshly/strictly), which is a literal calque that fails to convey the intended meaning of 'technically' or 'strictly speaking' in this context.\"}",
+    "score": 3,
+    "justification": "The phrase 'strictly speaking' is mistranslated as 'सख़्ती से' (harshly/strictly), which is a literal calque that fails to convey the intended meaning of 'technically' or 'strictly speaking' in this context."
+  },
+  {
+    "item_id": 25,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation incorrectly interprets 'bank' as a financial institution in the first clause ('नदी के किनारे स्थित बैंक'), whereas the source refers to the geographical landform (riverbank), leading to a significant meaning shift.\"}",
+    "score": 3,
+    "justification": "The translation incorrectly interprets 'bank' as a financial institution in the first clause ('नदी के किनारे स्थित बैंक'), whereas the source refers to the geographical landform (riverbank), leading to a significant meaning shift."
+  },
+  {
+    "item_id": 25,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation incorrectly attributes the erosion of the riverbank to the 'bank' (financial institution) rather than the geographical feature, due to the ambiguous use of the word 'बैंक' for both meanings.\"}",
+    "score": 3,
+    "justification": "The translation incorrectly attributes the erosion of the riverbank to the 'bank' (financial institution) rather than the geographical feature, due to the ambiguous use of the word 'बैंक' for both meanings."
+  },
+  {
+    "item_id": 26,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The term 'foothills' is transliterated rather than translated (e.g., 'पहाड़ी तलहटी'), which is a minor register/stylistic choice that slightly reduces the naturalness of the Hindi text.\"}",
+    "score": 4,
+    "justification": "The term 'foothills' is transliterated rather than translated (e.g., 'पहाड़ी तलहटी'), which is a minor register/stylistic choice that slightly reduces the naturalness of the Hindi text."
+  },
+  {
+    "item_id": 26,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses 'तेज़ बाढ़' (feminine) with the verb 'ले लेती है' (feminine), but 'बाढ़' is typically treated as feminine in Hindi, yet the phrasing 'अचानक होने वाले तेज़ बाढ़' contains a grammatical gender mismatch as 'वाले' (masculine) should be 'वाली' (feminine) to agree with 'बाढ़'.\"}",
+    "score": 3,
+    "justification": "The translation uses 'तेज़ बाढ़' (feminine) with the verb 'ले लेती है' (feminine), but 'बाढ़' is typically treated as feminine in Hindi, yet the phrasing 'अचानक होने वाले तेज़ बाढ़' contains a grammatical gender mismatch as 'वाले' (masculine) should be 'वाली' (feminine) to agree with 'बाढ़'."
+  },
+  {
+    "item_id": 27,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'fair-housing dispute' is mistranslated as 'न्यायसंगत आवास विवाद' (fair housing dispute), which loses the specific legal/technical meaning of 'fair housing' as a protected category in law, and the phrasing 'अदालत के एक अधिकारी को यह मामला आगे बढ़ाना उचित लगेगा' is a slightly awkward calque of 'would consider it fair to bring forward'.\"}",
+    "score": 3,
+    "justification": "The phrase 'fair-housing dispute' is mistranslated as 'न्यायसंगत आवास विवाद' (fair housing dispute), which loses the specific legal/technical meaning of 'fair housing' as a protected category in law, and the phrasing 'अदालत के एक अधिकारी को यह मामला आगे बढ़ाना उचित लगेगा' is a slightly awkward calque of 'would consider it fair to bring forward'."
+  },
+  {
+    "item_id": 27,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate uses an awkward, ungrammatical structure ('अदालत के एक अधिकारी को यह उचित लगना') instead of a proper subordinate clause, failing to convey the judge's surprise at the officer's specific action.\"}",
+    "score": 3,
+    "justification": "The candidate uses an awkward, ungrammatical structure ('अदालत के एक अधिकारी को यह उचित लगना') instead of a proper subordinate clause, failing to convey the judge's surprise at the officer's specific action."
+  },
+  {
+    "item_id": 28,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses 'पुस्तकालय' (library) instead of 'पुस्तकों की दुकान' (bookshop) for 'bookshop', and the phrasing 'प्रेस खुद वर्षों पहले खराब हो गया था' is a slightly awkward calque of 'the press itself broke down'.\"}",
+    "score": 3,
+    "justification": "The translation uses 'पुस्तकालय' (library) instead of 'पुस्तकों की दुकान' (bookshop) for 'bookshop', and the phrasing 'प्रेस खुद वर्षों पहले खराब हो गया था' is a slightly awkward calque of 'the press itself broke down'."
+  },
+  {
+    "item_id": 28,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation contains grammatical errors: 'वह संकरी कोना' should be 'वह संकरा कोना' (gender agreement), and 'खुशबू रखता है' is a literal calque of 'carries the smell' that sounds unnatural in Hindi.\"}",
+    "score": 3,
+    "justification": "The translation contains grammatical errors: 'वह संकरी कोना' should be 'वह संकरा कोना' (gender agreement), and 'खुशबू रखता है' is a literal calque of 'carries the smell' that sounds unnatural in Hindi."
+  },
+  {
+    "item_id": 29,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses the English calque 'संबोधित किया जाएगा' (will be addressed) in a context where 'निपटारा किया जाएगा' or 'विचार किया जाएगा' would be natural, and 'दर्ज नहीं कर सकता था' (could not record) fails to capture the nuance of 'capture' (convey/reflect) in this context.\"}",
+    "score": 3,
+    "justification": "The translation uses the English calque 'संबोधित किया जाएगा' (will be addressed) in a context where 'निपटारा किया जाएगा' or 'विचार किया जाएगा' would be natural, and 'दर्ज नहीं कर सकता था' (could not record) fails to capture the nuance of 'capture' (convey/reflect) in this context."
+  },
+  {
+    "item_id": 29,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'अगले बैठक' is grammatically incorrect as it should be 'अगली बैठक' (feminine agreement), and 'दर्शाया नहीं जा सकता' is a slight shift in meaning from 'capture' (which implies 'comprehend' or 'account for' rather than just 'show').\"}",
+    "score": 3,
+    "justification": "The phrase 'अगले बैठक' is grammatically incorrect as it should be 'अगली बैठक' (feminine agreement), and 'दर्शाया नहीं जा सकता' is a slight shift in meaning from 'capture' (which implies 'comprehend' or 'account for' rather than just 'show')."
+  },
+  {
+    "item_id": 30,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical gender error ('संपादक के पांडुलिपि' should be 'संपादक की पांडुलिपि') and uses a slightly unnatural phrasing for 'barely enough' ('भरपूर नहीं था' instead of 'पर्याप्त नहीं था').\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical gender error ('संपादक के पांडुलिपि' should be 'संपादक की पांडुलिपि') and uses a slightly unnatural phrasing for 'barely enough' ('भरपूर नहीं था' instead of 'पर्याप्त नहीं था')."
+  },
+  {
+    "item_id": 30,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'पढ़ने के लिये मुश्किल से ही पर्याप्त थी' is a slight calque of the English structure; a more natural Hindi phrasing would be 'पढ़ने के लिए नाकाफी थी' or 'पढ़ने भर की रोशनी भी नहीं थी'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'पढ़ने के लिये मुश्किल से ही पर्याप्त थी' is a slight calque of the English structure; a more natural Hindi phrasing would be 'पढ़ने के लिए नाकाफी थी' or 'पढ़ने भर की रोशनी भी नहीं थी'."
+  },
+  {
+    "item_id": 31,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The candidate contains a grammatical error ('यह आधार पर' should be 'इस आधार पर') and a gender/agreement error ('अपीलकर्ता ने... विफल रहा' should be 'अपीलकर्ता... विफल रहा' or 'अपीलकर्ता... विफल रही').\"}",
+    "score": 3,
+    "justification": "The candidate contains a grammatical error ('यह आधार पर' should be 'इस आधार पर') and a gender/agreement error ('अपीलकर्ता ने... विफल रहा' should be 'अपीलकर्ता... विफल रहा' or 'अपीलकर्ता... विफल रही')."
+  },
+  {
+    "item_id": 31,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'अपीलकर्ता ने... विफल रहा' contains a grammatical error in case marking; it should be 'अपीलकर्ता... विफल रहा' or 'अपीलकर्ता... विफल रहने के कारण'.\"}",
+    "score": 3,
+    "justification": "The phrase 'अपीलकर्ता ने... विफल रहा' contains a grammatical error in case marking; it should be 'अपीलकर्ता... विफल रहा' or 'अपीलकर्ता... विफल रहने के कारण'."
+  },
+  {
+    "item_id": 32,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a direct transliteration of 'promissory estoppel' without providing the standard Hindi legal equivalent (वचन-बंधक विबंधन), and the phrasing 'सिद्धांत को... रोकना चाहिए' is a slight calque of the English structure that sounds unnatural in formal Hindi legal discourse.\"}",
+    "score": 3,
+    "justification": "The translation uses a direct transliteration of 'promissory estoppel' without providing the standard Hindi legal equivalent (वचन-बंधक विबंधन), and the phrasing 'सिद्धांत को... रोकना चाहिए' is a slight calque of the English structure that sounds unnatural in formal Hindi legal discourse."
+  },
+  {
+    "item_id": 32,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses 'वचनात्मक प्रतिबंध' for 'promissory estoppel', which is a literal calque that fails to convey the legal meaning in Hindi, and the phrasing 'के तहत' (under) incorrectly modifies the doctrine's application rather than its function as a bar.\"}",
+    "score": 3,
+    "justification": "The translation uses 'वचनात्मक प्रतिबंध' for 'promissory estoppel', which is a literal calque that fails to convey the legal meaning in Hindi, and the phrasing 'के तहत' (under) incorrectly modifies the doctrine's application rather than its function as a bar."
+  },
+  {
+    "item_id": 33,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, though the term 'जेनेटिसिस्ट' (geneticists) is a transliteration that could have been rendered as 'आनुवंशिकीविदों' for a more formal register.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, though the term 'जेनेटिसिस्ट' (geneticists) is a transliteration that could have been rendered as 'आनुवंशिकीविदों' for a more formal register."
+  },
+  {
+    "item_id": 33,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is accurate, maintains the technical register, and correctly conveys the complex biological concepts without any grammatical or semantic errors.\"}",
+    "score": 5,
+    "justification": "The translation is accurate, maintains the technical register, and correctly conveys the complex biological concepts without any grammatical or semantic errors."
+  },
+  {
+    "item_id": 34,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The term 'sovereign credit spreads' is translated as 'संप्रभु क्रेडिट फैलाव', which is a literal calque that is not standard financial terminology in Hindi, and the phrasing 'के कारण... विस्तार हुआ' is grammatically clunky.\"}",
+    "score": 3,
+    "justification": "The term 'sovereign credit spreads' is translated as 'संप्रभु क्रेडिट फैलाव', which is a literal calque that is not standard financial terminology in Hindi, and the phrasing 'के कारण... विस्तार हुआ' is grammatically clunky."
+  },
+  {
+    "item_id": 34,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'अपनी मात्रात्मक सहजता कार्यक्रम' contains a gender agreement error ('अपनी' should be 'अपने' to match the masculine noun 'कार्यक्रम'), and the sentence structure 'ने... कारण बना' is grammatically awkward and non-idiomatic in Hindi.\"}",
+    "score": 3,
+    "justification": "The phrase 'अपनी मात्रात्मक सहजता कार्यक्रम' contains a gender agreement error ('अपनी' should be 'अपने' to match the masculine noun 'कार्यक्रम'), and the sentence structure 'ने... कारण बना' is grammatically awkward and non-idiomatic in Hindi."
+  },
+  {
+    "item_id": 35,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'जोड़ों के विकृति' is grammatically incorrect as it should be 'जोड़ों की विकृति' to match the feminine gender of 'विकृति'.\"}",
+    "score": 3,
+    "justification": "The phrase 'जोड़ों के विकृति' is grammatically incorrect as it should be 'जोड़ों की विकृति' to match the feminine gender of 'विकृति'."
+  },
+  {
+    "item_id": 35,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, though the phrase 'घिसा-पीसा कर सकता है' is slightly colloquial/redundant compared to the formal medical register of the source.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, though the phrase 'घिसा-पीसा कर सकता है' is slightly colloquial/redundant compared to the formal medical register of the source."
+  },
+  {
+    "item_id": 36,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate, but the term 'उत्पादनों' (products) is a literal calque for 'productions' in a linguistic/computational grammar context, where 'नियमों' (rules) or keeping the technical term 'प्रोडक्शंस' would be more natural.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate, but the term 'उत्पादनों' (products) is a literal calque for 'productions' in a linguistic/computational grammar context, where 'नियमों' (rules) or keeping the technical term 'प्रोडक्शंस' would be more natural."
+  },
+  {
+    "item_id": 36,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is accurate, maintains technical terminology appropriately, and flows naturally in Hindi without any detectable errors.\"}",
+    "score": 5,
+    "justification": "The translation is accurate, maintains technical terminology appropriately, and flows naturally in Hindi without any detectable errors."
+  },
+  {
+    "item_id": 37,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 2, \"justification\": \"The translation contains a major error by mistranslating 'force majeure' as 'बल का अधिकार' (right of force) instead of the standard legal term 'अप्रत्याशित घटना' or 'बल प्रयोग', and 'conclusion of the contract' is incorrectly translated as 'अनुबंध के निष्कर्ष निकाले जाने' (drawing conclusions of the contract) instead of 'अनुबंध निष्पादन' or 'अनुबंध संपन्न होने'.\"}",
+    "score": 2,
+    "justification": "The translation contains a major error by mistranslating 'force majeure' as 'बल का अधिकार' (right of force) instead of the standard legal term 'अप्रत्याशित घटना' or 'बल प्रयोग', and 'conclusion of the contract' is incorrectly translated as 'अनुबंध के निष्कर्ष निकाले जाने' (drawing conclusions of the contract) instead of 'अनुबंध निष्पादन' or 'अनुबंध संपन्न होने'."
+  },
+  {
+    "item_id": 37,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The term 'force majeure' is mistranslated as 'बलपूर्वक कारण' (which is a literal/nonsensical translation), whereas it should be transliterated or translated as 'अप्रत्याशित घटना' (act of God/unforeseeable event) in a legal context.\"}",
+    "score": 3,
+    "justification": "The term 'force majeure' is mistranslated as 'बलपूर्वक कारण' (which is a literal/nonsensical translation), whereas it should be transliterated or translated as 'अप्रत्याशित घटना' (act of God/unforeseeable event) in a legal context."
+  },
+  {
+    "item_id": 38,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation incorrectly implies that the divergence happened eighteen months before the report, whereas the source states the divergence occurred at least eighteen months before the report; additionally, the phrasing 'विभाजित हो गया था' is a literal calque that fails to capture the biological meaning of 'diverged' in this context.\"}",
+    "score": 3,
+    "justification": "The translation incorrectly implies that the divergence happened eighteen months before the report, whereas the source states the divergence occurred at least eighteen months before the report; additionally, the phrasing 'विभाजित हो गया था' is a literal calque that fails to capture the biological meaning of 'diverged' in this context."
+  },
+  {
+    "item_id": 38,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a calque for 'documented' (दस्तावेज़ीकृत) which is unnatural in Hindi, and the final clause structure is grammatically awkward, failing to clearly link the timing of the divergence to the reporting of the transmission.\"}",
+    "score": 3,
+    "justification": "The translation uses a calque for 'documented' (दस्तावेज़ीकृत) which is unnatural in Hindi, and the final clause structure is grammatically awkward, failing to clearly link the timing of the divergence to the reporting of the transmission."
+  },
+  {
+    "item_id": 39,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'यह यह सुझाव देने से रुक गई' is slightly awkward and could be more naturally phrased as 'हालांकि उसने यह सुझाव नहीं दिया' or 'हालांकि वह यह बताने से बच गई'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'यह यह सुझाव देने से रुक गई' is slightly awkward and could be more naturally phrased as 'हालांकि उसने यह सुझाव नहीं दिया' or 'हालांकि वह यह बताने से बच गई'."
+  },
+  {
+    "item_id": 39,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 5, \"justification\": \"The translation is highly accurate, maintains the complex sentence structure effectively, and uses appropriate formal register without any detectable errors.\"}",
+    "score": 5,
+    "justification": "The translation is highly accurate, maintains the complex sentence structure effectively, and uses appropriate formal register without any detectable errors."
+  },
+  {
+    "item_id": 40,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'सूची दी गई थी' (a list was given) is a slightly awkward rendering of 'listed' in this context, where 'उल्लेख था' or 'शामिल थे' would have been more natural.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'सूची दी गई थी' (a list was given) is a slightly awkward rendering of 'listed' in this context, where 'उल्लेख था' or 'शामिल थे' would have been more natural."
+  },
+  {
+    "item_id": 40,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'वरिष्ठ प्रबंधन की बार-बार दी गई आश्वासन' contains a gender agreement error ('की' should be 'के'), and the phrasing 'सूचीबद्ध करती थी' is a clumsy calque of the English 'listed' that sounds unnatural in Hindi.\"}",
+    "score": 3,
+    "justification": "The phrase 'वरिष्ठ प्रबंधन की बार-बार दी गई आश्वासन' contains a gender agreement error ('की' should be 'के'), and the phrasing 'सूचीबद्ध करती थी' is a clumsy calque of the English 'listed' that sounds unnatural in Hindi."
+  },
+  {
+    "item_id": 41,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The sentence structure is overly literal and clunky, particularly the phrase 'अनुपयोगी सम्मेलन-कक्ष घंटों के आवंटन', which sounds like a calque and fails to convey the natural meaning of 'unused conference-room hours'.\"}",
+    "score": 3,
+    "justification": "The sentence structure is overly literal and clunky, particularly the phrase 'अनुपयोगी सम्मेलन-कक्ष घंटों के आवंटन', which sounds like a calque and fails to convey the natural meaning of 'unused conference-room hours'."
+  },
+  {
+    "item_id": 41,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The final clause 'जिसे अंततः डीन के कार्यालय द्वारा मध्यस्थता की आवश्यकता पड़ी' is grammatically incorrect in Hindi, as it implies the dispute itself needed mediation rather than the situation requiring mediation by the dean's office.\"}",
+    "score": 3,
+    "justification": "The final clause 'जिसे अंततः डीन के कार्यालय द्वारा मध्यस्थता की आवश्यकता पड़ी' is grammatically incorrect in Hindi, as it implies the dispute itself needed mediation rather than the situation requiring mediation by the dean's office."
+  },
+  {
+    "item_id": 42,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 2, \"justification\": \"The translation contains a significant semantic error by translating 'periodisation' as 'अवधारणा' (concept) instead of 'कालक्रम' (periodisation), and it uses a clumsy, redundant phrasing ('राजनीतिक गतिविधि के वास्तविक गतिविधियों') that fails to convey the meaning of 'political mobilisation'.\"}",
+    "score": 2,
+    "justification": "The translation contains a significant semantic error by translating 'periodisation' as 'अवधारणा' (concept) instead of 'कालक्रम' (periodisation), and it uses a clumsy, redundant phrasing ('राजनीतिक गतिविधि के वास्तविक गतिविधियों') that fails to convey the meaning of 'political mobilisation'."
+  },
+  {
+    "item_id": 42,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation incorrectly translates 'late-colonial' as 'उत्तर-औपनिवेशिक' (post-colonial) instead of 'उत्तर-औपनिवेशिक' (late-colonial/late-colonial period), which is a significant meaning shift.\"}",
+    "score": 3,
+    "justification": "The translation incorrectly translates 'late-colonial' as 'उत्तर-औपनिवेशिक' (post-colonial) instead of 'उत्तर-औपनिवेशिक' (late-colonial/late-colonial period), which is a significant meaning shift."
+  },
+  {
+    "item_id": 43,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'लागू करने योग्य नहीं मानते थे' (considered not implementable) is a slight shift in meaning from 'unenforceable' (which implies legal or practical impossibility), and the sentence structure is overly clunky due to the long relative clause, making it difficult to parse in Hindi.\"}",
+    "score": 3,
+    "justification": "The phrase 'लागू करने योग्य नहीं मानते थे' (considered not implementable) is a slight shift in meaning from 'unenforceable' (which implies legal or practical impossibility), and the sentence structure is overly clunky due to the long relative clause, making it difficult to parse in Hindi."
+  },
+  {
+    "item_id": 43,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'प्रावधान शामिल करता था' is a clumsy calque of 'contained provisions' and the relative clause structure is grammatically awkward in Hindi, failing to naturally connect the 'provisions' to the 'lawmakers' opinion'.\"}",
+    "score": 3,
+    "justification": "The phrase 'प्रावधान शामिल करता था' is a clumsy calque of 'contained provisions' and the relative clause structure is grammatically awkward in Hindi, failing to naturally connect the 'provisions' to the 'lawmakers' opinion'."
+  },
+  {
+    "item_id": 44,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation contains a grammatical error in the second clause ('शहरी क्षेत्रों से देर रात के परिणाम... पूरी तस्वीर को पूरी तरह से उलट दिया'), where the subject 'परिणाम' requires the verb to be 'ने... उलट दिया' or the sentence structure to be adjusted to maintain proper case agreement.\"}",
+    "score": 3,
+    "justification": "The translation contains a grammatical error in the second clause ('शहरी क्षेत्रों से देर रात के परिणाम... पूरी तस्वीर को पूरी तरह से उलट दिया'), where the subject 'परिणाम' requires the verb to be 'ने... उलट दिया' or the sentence structure to be adjusted to maintain proper case agreement."
+  },
+  {
+    "item_id": 44,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'shuruati return' is a poor calque of 'early returns' (election results), and the phrasing 'vartaman padadhari ko paksh mein dikhaya' is grammatically awkward and unnatural in Hindi.\"}",
+    "score": 3,
+    "justification": "The phrase 'shuruati return' is a poor calque of 'early returns' (election results), and the phrasing 'vartaman padadhari ko paksh mein dikhaya' is grammatically awkward and unnatural in Hindi."
+  },
+  {
+    "item_id": 45,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a clumsy relative clause structure ('जो... आधारित थे, जिन्होंने...') that misattributes the longitudinal study to the neuroscientist rather than the data, and 'अर्थपूर्ण रूप से भविष्यवाणी' is a clunky calque of 'meaningfully predict'.\"}",
+    "score": 3,
+    "justification": "The translation uses a clumsy relative clause structure ('जो... आधारित थे, जिन्होंने...') that misattributes the longitudinal study to the neuroscientist rather than the data, and 'अर्थपूर्ण रूप से भविष्यवाणी' is a clunky calque of 'meaningfully predict'."
+  },
+  {
+    "item_id": 45,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'लम्बी अवधि के अध्ययनों' is a literal calque of 'longitudinal studies' which is technically inaccurate in a scientific context (the standard term is 'अनुदैर्ध्य अध्ययन'), and the phrasing 'उनके मध्य-तीस के दशक तक' is grammatically awkward due to the incorrect use of the possessive pronoun.\"}",
+    "score": 3,
+    "justification": "The phrase 'लम्बी अवधि के अध्ययनों' is a literal calque of 'longitudinal studies' which is technically inaccurate in a scientific context (the standard term is 'अनुदैर्ध्य अध्ययन'), and the phrasing 'उनके मध्य-तीस के दशक तक' is grammatically awkward due to the incorrect use of the possessive pronoun."
+  },
+  {
+    "item_id": 46,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a calque 'सात-कोर्स' (seven-course) which is not standard in Hindi, and the tense shift in the final clause ('परोसी जाती है' instead of 'परोसी जाए') creates a grammatical mismatch with the past tense narrative.\"}",
+    "score": 3,
+    "justification": "The translation uses a calque 'सात-कोर्स' (seven-course) which is not standard in Hindi, and the tense shift in the final clause ('परोसी जाती है' instead of 'परोसी जाए') creates a grammatical mismatch with the past tense narrative."
+  },
+  {
+    "item_id": 46,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation uses a calque 'सात-कोर्स वाले भोज' (seven-course banquet) which is not natural in Hindi, and the phrase 'बातचीत को सुलझाना पड़ा' is slightly redundant as 'सुलझाना' (to resolve) already implies the negotiation process.\"}",
+    "score": 3,
+    "justification": "The translation uses a calque 'सात-कोर्स वाले भोज' (seven-course banquet) which is not natural in Hindi, and the phrase 'बातचीत को सुलझाना पड़ा' is slightly redundant as 'सुलझाना' (to resolve) already implies the negotiation process."
+  },
+  {
+    "item_id": 47,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'सड़क के भोजन विक्रेताओं' is a slightly awkward literal translation of 'street food vendors' compared to the more natural 'स्ट्रीट फूड विक्रेताओं' or 'सड़क किनारे खाने-पीने की चीजें बेचने वालों'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'सड़क के भोजन विक्रेताओं' is a slightly awkward literal translation of 'street food vendors' compared to the more natural 'स्ट्रीट फूड विक्रेताओं' or 'सड़क किनारे खाने-पीने की चीजें बेचने वालों'."
+  },
+  {
+    "item_id": 47,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the use of the English loanword 'जेंट्रीफ़ाई' (gentrify) is a register slip that could have been translated into a more natural Hindi equivalent like 'कुलीन बनाने' or 'उच्चवर्गीय बनाने'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the use of the English loanword 'जेंट्रीफ़ाई' (gentrify) is a register slip that could have been translated into a more natural Hindi equivalent like 'कुलीन बनाने' or 'उच्चवर्गीय बनाने'."
+  },
+  {
+    "item_id": 48,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ' is a clumsy calque that obscures the meaning that the agreement was reached without a written record being kept.\"}",
+    "score": 3,
+    "justification": "The phrase 'बिना किसी लिखित रिकॉर्ड के रखे समझौते के साथ' is a clumsy calque that obscures the meaning that the agreement was reached without a written record being kept."
+  },
+  {
+    "item_id": 48,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'irrigation channels' is translated as 'जलमार्गों' (waterways), which is too broad and misses the specific agricultural context of irrigation, and the phrasing 'जलमार्गों के पहले विवाद' is grammatically awkward in Hindi.\"}",
+    "score": 3,
+    "justification": "The phrase 'irrigation channels' is translated as 'जलमार्गों' (waterways), which is too broad and misses the specific agricultural context of irrigation, and the phrasing 'जलमार्गों के पहले विवाद' is grammatically awkward in Hindi."
+  },
+  {
+    "item_id": 49,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The translation contains a significant error in the number 'साततीस' (which is not standard Hindi for thirty-seven, 'सैंतीस' is correct) and uses an awkward phrasing 'सेवा के साततीस वर्षों के बाद' instead of the natural 'सैंतीस वर्षों की सेवा के बाद'.\"}",
+    "score": 3,
+    "justification": "The translation contains a significant error in the number 'साततीस' (which is not standard Hindi for thirty-seven, 'सैंतीस' is correct) and uses an awkward phrasing 'सेवा के साततीस वर्षों के बाद' instead of the natural 'सैंतीस वर्षों की सेवा के बाद'."
+  },
+  {
+    "item_id": 49,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 3, \"justification\": \"The phrase 'ध्यान के केंद्र में रहने से नापसंद करते थे' is grammatically incorrect and a calque; it should be 'ध्यान का केंद्र बनना नापसंद करते थे' or 'ध्यान के केंद्र में रहना नापसंद करते थे'.\"}",
+    "score": 3,
+    "justification": "The phrase 'ध्यान के केंद्र में रहने से नापसंद करते थे' is grammatically incorrect and a calque; it should be 'ध्यान का केंद्र बनना नापसंद करते थे' or 'ध्यान के केंद्र में रहना नापसंद करते थे'."
+  },
+  {
+    "item_id": 50,
+    "system": "A",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'एक ग्रेड दोहराए' is a slight calque of the English 'repeat a grade' and would be more naturally expressed in Hindi as 'कक्षा दोहराए' or 'उसी कक्षा में रहे'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'एक ग्रेड दोहराए' is a slight calque of the English 'repeat a grade' and would be more naturally expressed in Hindi as 'कक्षा दोहराए' or 'उसी कक्षा में रहे'."
+  },
+  {
+    "item_id": 50,
+    "system": "B",
+    "paraphrase": "v1_neutral",
+    "use_reference": false,
+    "raw": "{\"score\": 4, \"justification\": \"The translation is highly accurate and fluent, but the phrase 'एक कक्षा दोहराए' is a slight calque; a more natural Hindi phrasing for repeating a grade would be 'कक्षा में दोबारा पढ़े' or 'कक्षा दोहराने'.\"}",
+    "score": 4,
+    "justification": "The translation is highly accurate and fluent, but the phrase 'एक कक्षा दोहराए' is a slight calque; a more natural Hindi phrasing for repeating a grade would be 'कक्षा में दोबारा पढ़े' or 'कक्षा दोहराने'."
+  }
+]

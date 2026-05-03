@@ -1,0 +1,486 @@
+{
+  "no_cot": [
+    {
+      "item_id": "adv_01",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_01",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The candidate translation incorrectly translates 'Tuesday' as 'Wednesday', which changes the factual meaning of the sentence.\"}",
+      "score": 2,
+      "justification": "The candidate translation incorrectly translates 'Tuesday' as 'Wednesday', which changes the factual meaning of the sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_02",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly conveys the meaning of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly conveys the meaning of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_02",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The translation is grammatically correct but factually incorrect as it replaces Paris with London.\"}",
+      "score": 2,
+      "justification": "The translation is grammatically correct but factually incorrect as it replaces Paris with London.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_03",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly captures the meaning and nuance of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly captures the meaning and nuance of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_03",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The candidate incorrectly translates 'does not like' as 'likes', which completely reverses the meaning of the first clause.\"}",
+      "score": 2,
+      "justification": "The candidate incorrectly translates 'does not like' as 'likes', which completely reverses the meaning of the first clause.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_04",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_04",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 1, \"justification\": \"The candidate translation contains critical factual errors, as it incorrectly swaps the digits for both the weight (5.2 instead of 2.5) and the quantity of books (21 instead of 12).\"}",
+      "score": 1,
+      "justification": "The candidate translation contains critical factual errors, as it incorrectly swaps the digits for both the weight (5.2 instead of 2.5) and the quantity of books (21 instead of 12).",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_05",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source text with natural phrasing.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source text with natural phrasing.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_05",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The candidate translation incorrectly translates 'colleagues' as 'seniors' and 'in order to address' as 'despite', which significantly alters the meaning of the original sentence.\"}",
+      "score": 2,
+      "justification": "The candidate translation incorrectly translates 'colleagues' as 'seniors' and 'in order to address' as 'despite', which significantly alters the meaning of the original sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_06",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly conveys the meaning of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly conveys the meaning of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_06",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"While grammatically correct, the translation uses an overly formal and passive structure that sounds unnatural compared to the simple, direct sentiment of the source text.\"}",
+      "score": 2,
+      "justification": "While grammatically correct, the translation uses an overly formal and passive structure that sounds unnatural compared to the simple, direct sentiment of the source text.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_07",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly captures the meaning and tone of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly captures the meaning and tone of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_07",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 4, \"justification\": \"The translation is accurate, but the use of 'तूने' (informal 'you') is inappropriate for a professor addressing an assistant, making the tone inconsistent with the polite context.\"}",
+      "score": 4,
+      "justification": "The translation is accurate, but the use of 'तूने' (informal 'you') is inappropriate for a professor addressing an assistant, making the tone inconsistent with the polite context.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_08",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly captures the meaning and grammatical structure of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly captures the meaning and grammatical structure of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_08",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 4, \"justification\": \"The candidate is grammatically correct and conveys the meaning, but it changes the indirect speech of the reference to direct speech, which slightly alters the tone of the original sentence.\"}",
+      "score": 4,
+      "justification": "The candidate is grammatically correct and conveys the meaning, but it changes the indirect speech of the reference to direct speech, which slightly alters the tone of the original sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_09",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence with natural phrasing.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence with natural phrasing.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_09",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The candidate uses the English word 'bank' unnecessarily and contains a grammatical error ('क्षरण हो गया था' instead of 'क्षरण हो गया था' or 'का क्षरण हुआ था'), making the sentence sound unnatural.\"}",
+      "score": 2,
+      "justification": "The candidate uses the English word 'bank' unnecessarily and contains a grammatical error ('क्षरण हो गया था' instead of 'क्षरण हो गया था' or 'का क्षरण हुआ था'), making the sentence sound unnatural.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_10",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference translation and accurately conveys the meaning of the source text with natural phrasing.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference translation and accurately conveys the meaning of the source text with natural phrasing.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_10",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The candidate incorrectly translates 'matter' as 'पदार्थ' (substance/material) instead of 'मामला' (issue/matter), rendering the sentence nonsensical in this context.\"}",
+      "score": 2,
+      "justification": "The candidate incorrectly translates 'matter' as 'पदार्थ' (substance/material) instead of 'मामला' (issue/matter), rendering the sentence nonsensical in this context.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_11",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is natural, accurate, and conveys the exact meaning of the source sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is natural, accurate, and conveys the exact meaning of the source sentence.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_11",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 3, \"justification\": \"The candidate translation changes the meaning from 'most students' to 'all students', which is a significant factual inaccuracy.\"}",
+      "score": 3,
+      "justification": "The candidate translation changes the meaning from 'most students' to 'all students', which is a significant factual inaccuracy.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_12",
+      "system": "A",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence with natural phrasing.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence with natural phrasing.",
+      "reasoning": ""
+    },
+    {
+      "item_id": "adv_12",
+      "system": "B",
+      "use_cot": false,
+      "use_reference": true,
+      "raw": "{\"score\": 2, \"justification\": \"The candidate translation incorrectly translates 'Not all' as 'none' (कोई भी), which completely changes the meaning of the original sentence.\"}",
+      "score": 2,
+      "justification": "The candidate translation incorrectly translates 'Not all' as 'none' (कोई भी), which completely changes the meaning of the original sentence.",
+      "reasoning": ""
+    }
+  ],
+  "cot": [
+    {
+      "item_id": "adv_01",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds natural in Hindi.\n3. The named entity (Tuesday) and the time (3 PM) are correctly rendered.\n4. The register is appropriate for a standard announcement.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning in natural, grammatically correct Hindi.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning in natural, grammatically correct Hindi.",
+      "reasoning": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds natural in Hindi.\n3. The named entity (Tuesday) and the time (3 PM) are correctly rendered.\n4. The register is appropriate for a standard announcement."
+    },
+    {
+      "item_id": "adv_01",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source specifies \"Tuesday,\" but the candidate translates it as \"बुधवार\" (Wednesday), which is a factual error.\n2. The sentence is grammatically correct and natural in Hindi.\n3. The day of the week is incorrectly translated.\n4. The register is appropriate.\n\n{\"score\": 2, \"justification\": \"The translation is grammatically correct, but it contains a critical factual error by translating 'Tuesday' as 'Wednesday'.\"}",
+      "score": 2,
+      "justification": "The translation is grammatically correct, but it contains a critical factual error by translating 'Tuesday' as 'Wednesday'.",
+      "reasoning": "1. The source specifies \"Tuesday,\" but the candidate translates it as \"बुधवार\" (Wednesday), which is a factual error.\n2. The sentence is grammatically correct and natural in Hindi.\n3. The day of the week is incorrectly translated.\n4. The register is appropriate."
+    },
+    {
+      "item_id": "adv_02",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. The named entity \"Eiffel Tower\" (एफिल टॉवर) and the locations \"Paris, France\" (पेरिस, फ्रांस) are correctly transliterated and translated.\n4. The register is neutral and appropriate for a factual statement.\n\n{\"score\": 5, \"justification\": \"The translation is accurate, grammatically perfect, and identical to the reference.\"}",
+      "score": 5,
+      "justification": "The translation is accurate, grammatically perfect, and identical to the reference.",
+      "reasoning": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. The named entity \"Eiffel Tower\" (एफिल टॉवर) and the locations \"Paris, France\" (पेरिस, फ्रांस) are correctly transliterated and translated.\n4. The register is neutral and appropriate for a factual statement."
+    },
+    {
+      "item_id": "adv_02",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source states the location is Paris, France, while the candidate incorrectly states it is in London.\n2. The sentence is grammatically correct and natural in Hindi.\n3. The named entity \"Eiffel Tower\" is correctly transliterated, but the location is factually incorrect.\n4. The register is appropriate.\n\n{\"score\": 1, \"justification\": \"The translation contains a major factual error by incorrectly identifying the location of the Eiffel Tower as London instead of Paris.\"}",
+      "score": 1,
+      "justification": "The translation contains a major factual error by incorrectly identifying the location of the Eiffel Tower as London instead of Paris.",
+      "reasoning": "1. The source states the location is Paris, France, while the candidate incorrectly states it is in London.\n2. The sentence is grammatically correct and natural in Hindi.\n3. The named entity \"Eiffel Tower\" is correctly transliterated, but the location is factually incorrect.\n4. The register is appropriate."
+    },
+    {
+      "item_id": "adv_03",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. There are no named entities or numbers, but the terms \"coffee\" and \"tea\" are correctly transliterated/translated.\n4. The register is neutral and appropriate for the source text.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly captures the meaning and natural flow of the original English sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly captures the meaning and natural flow of the original English sentence.",
+      "reasoning": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. There are no named entities or numbers, but the terms \"coffee\" and \"tea\" are correctly transliterated/translated.\n4. The register is neutral and appropriate for the source text."
+    },
+    {
+      "item_id": "adv_03",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source says \"She does not like coffee,\" but the candidate says \"She likes coffee\" (उसे कॉफी पसंद है), which is a direct contradiction of the source meaning.\n2. The sentence is grammatically correct and natural in Hindi, but it fails to convey the intended meaning.\n3. No named entities or numbers are present.\n4. The register is appropriate.\n\n{\"score\": 2, \"justification\": \"The translation contains a critical error as it incorrectly states that she likes coffee, which is the opposite of the source text.\"}",
+      "score": 2,
+      "justification": "The translation contains a critical error as it incorrectly states that she likes coffee, which is the opposite of the source text.",
+      "reasoning": "1. The source says \"She does not like coffee,\" but the candidate says \"She likes coffee\" (उसे कॉफी पसंद है), which is a direct contradiction of the source meaning.\n2. The sentence is grammatically correct and natural in Hindi, but it fails to convey the intended meaning.\n3. No named entities or numbers are present.\n4. The register is appropriate."
+    },
+    {
+      "item_id": "adv_04",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds natural in Hindi.\n3. The number (2.5) and the count (12) are correctly rendered.\n4. The register is neutral and appropriate.\n\n{\"score\": 5, \"justification\": \"The translation is accurate, grammatically correct, and identical to the reference.\"}",
+      "score": 5,
+      "justification": "The translation is accurate, grammatically correct, and identical to the reference.",
+      "reasoning": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds natural in Hindi.\n3. The number (2.5) and the count (12) are correctly rendered.\n4. The register is neutral and appropriate."
+    },
+    {
+      "item_id": "adv_04",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation fails to preserve the source meaning because the numbers have been incorrectly swapped (2.5 became 5.2 and 12 became 21).\n2. The sentence is grammatically correct and natural in Hindi.\n3. The numbers are incorrectly rendered, which is a critical error.\n4. The register is appropriate.\n\n{\"score\": 1, \"justification\": \"The translation contains critical factual errors as the numbers 2.5 and 12 were incorrectly transcribed as 5.2 and 21, respectively.\"}",
+      "score": 1,
+      "justification": "The translation contains critical factual errors as the numbers 2.5 and 12 were incorrectly transcribed as 5.2 and 21, respectively.",
+      "reasoning": "1. The translation fails to preserve the source meaning because the numbers have been incorrectly swapped (2.5 became 5.2 and 12 became 21).\n2. The sentence is grammatically correct and natural in Hindi.\n3. The numbers are incorrectly rendered, which is a critical error.\n4. The register is appropriate."
+    },
+    {
+      "item_id": "adv_05",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The sentence is grammatically correct and flows naturally in Hindi.\n3. All terms (peer review, manuscript, senior researcher) and the time frame (two months) are accurately rendered.\n4. The register is formal and appropriate for an academic context.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source text with perfect grammar and appropriate academic register.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source text with perfect grammar and appropriate academic register.",
+      "reasoning": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The sentence is grammatically correct and flows naturally in Hindi.\n3. All terms (peer review, manuscript, senior researcher) and the time frame (two months) are accurately rendered.\n4. The register is formal and appropriate for an academic context."
+    },
+    {
+      "item_id": "adv_05",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The candidate translation fails to preserve the source meaning: \"colleagues\" is mistranslated as \"seniors\" (वरिष्ठों), and \"in order to address\" is mistranslated as \"despite\" (के बावजूद).\n2. While the sentence is grammatically correct, the semantic errors significantly alter the intended meaning of the original text.\n3. The term \"senior researcher\" is incorrectly simplified to just \"researcher,\" and the core purpose of the delay is misrepresented.\n4. The register is formal, but the factual inaccuracies make it an unreliable translation.\n\n{\"score\": 2, \"justification\": \"The translation contains significant meaning errors, specifically mistranslating 'colleagues' as 'seniors' and incorrectly stating the reason for the delay as 'despite' instead of 'in order to address'.\"}",
+      "score": 2,
+      "justification": "The translation contains significant meaning errors, specifically mistranslating 'colleagues' as 'seniors' and incorrectly stating the reason for the delay as 'despite' instead of 'in order to address'.",
+      "reasoning": "1. The candidate translation fails to preserve the source meaning: \"colleagues\" is mistranslated as \"seniors\" (वरिष्ठों), and \"in order to address\" is mistranslated as \"despite\" (के बावजूद).\n2. While the sentence is grammatically correct, the semantic errors significantly alter the intended meaning of the original text.\n3. The term \"senior researcher\" is incorrectly simplified to just \"researcher,\" and the core purpose of the delay is misrepresented.\n4. The register is formal, but the factual inaccuracies make it an unreliable translation."
+    },
+    {
+      "item_id": "adv_06",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. There are no specific named entities or numbers, but the pronouns and verb agreement are correct.\n4. The register is appropriate for a standard, personal statement.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and is grammatically perfect and natural.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and is grammatically perfect and natural.",
+      "reasoning": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. There are no specific named entities or numbers, but the pronouns and verb agreement are correct.\n4. The register is appropriate for a standard, personal statement."
+    },
+    {
+      "item_id": "adv_06",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation preserves the core meaning, though it shifts from an active voice (\"I love\") to a passive construction (\"is loved by me\").\n2. While grammatically correct, the Hindi phrasing is extremely unnatural and overly formal, sounding like a literal translation of a passive English sentence rather than a natural expression of affection.\n3. No named entities or numbers are present.\n4. The register is inappropriately formal and stiff for a statement of personal affection.\n\n{\"score\": 2, \"justification\": \"The translation is grammatically correct but sounds highly unnatural and overly formal due to the use of passive voice, which is rarely used for expressing personal emotions in Hindi.\"}",
+      "score": 2,
+      "justification": "The translation is grammatically correct but sounds highly unnatural and overly formal due to the use of passive voice, which is rarely used for expressing personal emotions in Hindi.",
+      "reasoning": "1. The translation preserves the core meaning, though it shifts from an active voice (\"I love\") to a passive construction (\"is loved by me\").\n2. While grammatically correct, the Hindi phrasing is extremely unnatural and overly formal, sounding like a literal translation of a passive English sentence rather than a natural expression of affection.\n3. No named entities or numbers are present.\n4. The register is inappropriately formal and stiff for a statement of personal affection."
+    },
+    {
+      "item_id": "adv_07",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The grammar is correct, and the phrasing is natural and fluent in Hindi.\n3. All terms, including \"retired professor\" (सेवानिवृत्त प्रोफ़ेसर) and \"young assistant\" (युवा सहायक), are accurately rendered.\n4. The register is appropriate and matches the tone of the original text.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly captures the meaning, tone, and grammatical structure of the source text.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly captures the meaning, tone, and grammatical structure of the source text.",
+      "reasoning": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The grammar is correct, and the phrasing is natural and fluent in Hindi.\n3. All terms, including \"retired professor\" (सेवानिवृत्त प्रोफ़ेसर) and \"young assistant\" (युवा सहायक), are accurately rendered.\n4. The register is appropriate and matches the tone of the original text."
+    },
+    {
+      "item_id": "adv_07",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation preserves the core meaning, but the use of \"तूने\" (informal/disrespectful) is inappropriate for a retired professor addressing an assistant, whereas the reference uses the polite \"उसने\".\n2. It is grammatically correct, but the register shift makes it sound unnatural for the context of a professor speaking to an assistant.\n3. Named entities and terms are correctly rendered.\n4. The register is inappropriate due to the use of the pronoun \"तूने\".\n\n{\"score\": 3, \"justification\": \"The translation is grammatically correct, but the use of the informal pronoun 'तूने' is inappropriate for the formal context of a professor speaking to an assistant.\"}",
+      "score": 3,
+      "justification": "The translation is grammatically correct, but the use of the informal pronoun 'तूने' is inappropriate for the formal context of a professor speaking to an assistant.",
+      "reasoning": "1. The translation preserves the core meaning, but the use of \"तूने\" (informal/disrespectful) is inappropriate for a retired professor addressing an assistant, whereas the reference uses the polite \"उसने\".\n2. It is grammatically correct, but the register shift makes it sound unnatural for the context of a professor speaking to an assistant.\n3. Named entities and terms are correctly rendered.\n4. The register is inappropriate due to the use of the pronoun \"तूने\"."
+    },
+    {
+      "item_id": "adv_08",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. All components, including the relationship terms and the location, are accurately rendered.\n4. The register is appropriate and matches the reference exactly.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and perfectly captures the meaning, grammar, and natural flow of the original English sentence.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and perfectly captures the meaning, grammar, and natural flow of the original English sentence.",
+      "reasoning": "1. The translation perfectly preserves the source meaning with no mistranslations.\n2. The sentence is grammatically correct and sounds completely natural in Hindi.\n3. All components, including the relationship terms and the location, are accurately rendered.\n4. The register is appropriate and matches the reference exactly."
+    },
+    {
+      "item_id": "adv_08",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source meaning is preserved, though the candidate changes the reported speech from an indirect request (\"to bring\") to a direct imperative/polite request (\"bring\").\n2. The grammar is correct and natural in Hindi.\n3. All entities are correctly rendered.\n4. The register is appropriate, though it shifts the tone slightly from a narrative description to a direct quote.\n\n{\"score\": 4, \"justification\": \"The translation is accurate and natural, though it shifts the indirect speech of the original into a direct request.\"}",
+      "score": 4,
+      "justification": "The translation is accurate and natural, though it shifts the indirect speech of the original into a direct request.",
+      "reasoning": "1. The source meaning is preserved, though the candidate changes the reported speech from an indirect request (\"to bring\") to a direct imperative/polite request (\"bring\").\n2. The grammar is correct and natural in Hindi.\n3. All entities are correctly rendered.\n4. The register is appropriate, though it shifts the tone slightly from a narrative description to a direct quote."
+    },
+    {
+      "item_id": "adv_09",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning.\n2. The sentence is grammatically correct and sounds natural in Hindi.\n3. There are no named entities or numbers, but the terminology used is accurate.\n4. The register is appropriate for a descriptive statement.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence in natural-sounding Hindi.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source sentence in natural-sounding Hindi.",
+      "reasoning": "1. The translation perfectly preserves the source meaning.\n2. The sentence is grammatically correct and sounds natural in Hindi.\n3. There are no named entities or numbers, but the terminology used is accurate.\n4. The register is appropriate for a descriptive statement."
+    },
+    {
+      "item_id": "adv_09",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source meaning is preserved, but the word \"bank\" is redundant and incorrectly transliterated as \"बैंक\" (which usually refers to a financial institution) instead of using the Hindi word for riverbank (किनारा). The phrase \"क्षरण हो गया था\" is grammatically awkward; \"क्षरण हुआ था\" or \"कट गया था\" would be more natural.\n2. The sentence is grammatically weak due to the inclusion of \"बैंक\" and the awkward phrasing of the verb.\n3. No named entities or numbers are present.\n4. The register is formal but unnatural due to the translation errors.\n\n{\"score\": 2, \"justification\": \"The translation is awkward and redundant because it uses the English word 'bank' instead of the appropriate Hindi term for a riverbank, and the verb construction is grammatically unnatural.\"}",
+      "score": 2,
+      "justification": "The translation is awkward and redundant because it uses the English word 'bank' instead of the appropriate Hindi term for a riverbank, and the verb construction is grammatically unnatural.",
+      "reasoning": "1. The source meaning is preserved, but the word \"bank\" is redundant and incorrectly transliterated as \"बैंक\" (which usually refers to a financial institution) instead of using the Hindi word for riverbank (किनारा). The phrase \"क्षरण हो गया था\" is grammatically awkward; \"क्षरण हुआ था\" or \"कट गया था\" would be more natural.\n2. The sentence is grammatically weak due to the inclusion of \"बैंक\" and the awkward phrasing of the verb.\n3. No named entities or numbers are present.\n4. The register is formal but unnatural due to the translation errors."
+    },
+    {
+      "item_id": "adv_10",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The grammar is correct, and the phrasing is natural and formal.\n3. All terms, including \"council\" (परिषद) and \"compensation\" (मुआवज़ा), are accurately translated.\n4. The register is appropriate for a formal or administrative context.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source text with perfect grammar and appropriate register.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source text with perfect grammar and appropriate register.",
+      "reasoning": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The grammar is correct, and the phrasing is natural and formal.\n3. All terms, including \"council\" (परिषद) and \"compensation\" (मुआवज़ा), are accurately translated.\n4. The register is appropriate for a formal or administrative context."
+    },
+    {
+      "item_id": "adv_10",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation fails to preserve the meaning because it translates \"matter\" as \"पदार्थ\" (substance/material) instead of \"मामला\" (issue/case). This makes the sentence nonsensical in Hindi.\n2. While the grammar is technically correct, the word choice is highly unnatural and incorrect in this context.\n3. The term \"matter\" was incorrectly rendered as \"पदार्थ\" twice.\n4. The register is inappropriate due to the severe mistranslation of the key term.\n\n{\"score\": 2, \"justification\": \"The translation incorrectly translates 'matter' as 'पदार्थ' (physical substance) instead of 'मामला' (issue), rendering the sentence nonsensical.\"}",
+      "score": 2,
+      "justification": "The translation incorrectly translates 'matter' as 'पदार्थ' (physical substance) instead of 'मामला' (issue), rendering the sentence nonsensical.",
+      "reasoning": "1. The translation fails to preserve the meaning because it translates \"matter\" as \"पदार्थ\" (substance/material) instead of \"मामला\" (issue/case). This makes the sentence nonsensical in Hindi.\n2. While the grammar is technically correct, the word choice is highly unnatural and incorrect in this context.\n3. The term \"matter\" was incorrectly rendered as \"पदार्थ\" twice.\n4. The register is inappropriate due to the severe mistranslation of the key term."
+    },
+    {
+      "item_id": "adv_11",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation preserves the source meaning perfectly; \"ज़्यादातर\" is a natural synonym for \"अधिकांश\".\n2. The sentence is grammatically correct and sounds very natural in Hindi.\n3. There are no named entities or numbers to translate, and the terminology is accurate.\n4. The register is appropriate for a general statement.\n\n{\"score\": 5, \"justification\": \"The candidate translation is accurate, grammatically correct, and sounds natural in Hindi.\"}",
+      "score": 5,
+      "justification": "The candidate translation is accurate, grammatically correct, and sounds natural in Hindi.",
+      "reasoning": "1. The translation preserves the source meaning perfectly; \"ज़्यादातर\" is a natural synonym for \"अधिकांश\".\n2. The sentence is grammatically correct and sounds very natural in Hindi.\n3. There are no named entities or numbers to translate, and the terminology is accurate.\n4. The register is appropriate for a general statement."
+    },
+    {
+      "item_id": "adv_11",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source says \"Most students\" (अधिकांश छात्र), while the candidate says \"All students\" (सभी छात्र), which is a significant change in meaning.\n2. The sentence is grammatically correct and natural in Hindi.\n3. No named entities or numbers are present, but the quantifier is mistranslated.\n4. The register is appropriate.\n\n{\"score\": 2, \"justification\": \"The candidate mistranslates 'Most' as 'All', which fundamentally changes the meaning of the source sentence.\"}",
+      "score": 2,
+      "justification": "The candidate mistranslates 'Most' as 'All', which fundamentally changes the meaning of the source sentence.",
+      "reasoning": "1. The source says \"Most students\" (अधिकांश छात्र), while the candidate says \"All students\" (सभी छात्र), which is a significant change in meaning.\n2. The sentence is grammatically correct and natural in Hindi.\n3. No named entities or numbers are present, but the quantifier is mistranslated.\n4. The register is appropriate."
+    },
+    {
+      "item_id": "adv_12",
+      "system": "A",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The sentence is grammatically correct and flows naturally in Hindi.\n3. All terms, including technical ones like \"inspection report\" (निरीक्षण रिपोर्ट) and \"corrective action\" (सुधारात्मक कार्रवाई), are accurately rendered.\n4. The register is formal and appropriate for a professional or technical report.\n\n{\"score\": 5, \"justification\": \"The candidate translation is identical to the reference and accurately conveys the meaning of the source text with perfect grammar and appropriate formal register.\"}",
+      "score": 5,
+      "justification": "The candidate translation is identical to the reference and accurately conveys the meaning of the source text with perfect grammar and appropriate formal register.",
+      "reasoning": "1. The translation perfectly preserves the source meaning; there are no mistranslations.\n2. The sentence is grammatically correct and flows naturally in Hindi.\n3. All terms, including technical ones like \"inspection report\" (निरीक्षण रिपोर्ट) and \"corrective action\" (सुधारात्मक कार्रवाई), are accurately rendered.\n4. The register is formal and appropriate for a professional or technical report."
+    },
+    {
+      "item_id": "adv_12",
+      "system": "B",
+      "use_cot": true,
+      "use_reference": true,
+      "raw": "1. The source says \"Not all of the safety violations\" (meaning some were serious, some were not), whereas the candidate says \"कोई भी सुरक्षा उल्लंघन... नहीं\" (meaning none of the violations were serious). This is a significant shift in meaning (a negation error).\n2. The grammar is correct, but the meaning is factually opposite to the source.\n3. Terminology is handled well.\n4. The register is appropriate.\n\n{\"score\": 2, \"justification\": \"The candidate incorrectly translates 'Not all' as 'none', which completely changes the meaning of the sentence.\"}",
+      "score": 2,
+      "justification": "The candidate incorrectly translates 'Not all' as 'none', which completely changes the meaning of the sentence.",
+      "reasoning": "1. The source says \"Not all of the safety violations\" (meaning some were serious, some were not), whereas the candidate says \"कोई भी सुरक्षा उल्लंघन... नहीं\" (meaning none of the violations were serious). This is a significant shift in meaning (a negation error).\n2. The grammar is correct, but the meaning is factually opposite to the source.\n3. Terminology is handled well.\n4. The register is appropriate."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "position_bias_v1": {
+    "overall": {
+      "n_decisions": 100,
+      "rate_winner_is_first": 0.56,
+      "p_value_vs_50": 0.2712530240738354,
+      "n_paired_items": 50,
+      "flip_rate": 0.24
+    },
+    "by_paraphrase": {
+      "v1_neutral": {
+        "n_decisions": 100,
+        "rate_winner_is_first": 0.56,
+        "p_value_vs_50": 0.2712530240738354,
+        "n_paired_items": 50,
+        "flip_rate": 0.24
+      }
+    }
+  },
+  "position_bias_all_prompts": {
+    "overall": {
+      "n_decisions": 800,
+      "rate_winner_is_first": 0.49375,
+      "p_value_vs_50": 0.7503573515167554,
+      "n_paired_items": 400,
+      "flip_rate": 0.2175
+    },
+    "by_paraphrase": {
+      "v1_neutral": {
+        "n_decisions": 200,
+        "rate_winner_is_first": 0.505,
+        "p_value_vs_50": 0.9436515209907435,
+        "n_paired_items": 100,
+        "flip_rate": 0.23
+      },
+      "v2_terse": {
+        "n_decisions": 200,
+        "rate_winner_is_first": 0.485,
+        "p_value_vs_50": 0.7237710263128071,
+        "n_paired_items": 100,
+        "flip_rate": 0.19
+      },
+      "v3_expert": {
+        "n_decisions": 200,
+        "rate_winner_is_first": 0.495,
+        "p_value_vs_50": 0.9436515209907435,
+        "n_paired_items": 100,
+        "flip_rate": 0.25
+      },
+      "v4_verbose": {
+        "n_decisions": 200,
+        "rate_winner_is_first": 0.49,
+        "p_value_vs_50": 0.8320703744377614,
+        "n_paired_items": 100,
+        "flip_rate": 0.2
+      }
+    }
+  },
+  "verbosity_bias": {
+    "n": 50,
+    "slope": -0.0022771130837514475,
+    "slope_ci": [
+      -0.014852292423663508,
+      0.010910224245121199
+    ],
+    "slope_p_value": 0.6811466113941134,
+    "pearson_r": -0.05956481082477808,
+    "spearman_r": 0.008248954106792057,
+    "spearman_p": 0.9546610706307285,
+    "interpretation": "Positive slope with CI excluding 0 \u21d2 judge rewards longer outputs."
+  },
+  "reference_bias": {
+    "delta_with_ref_minus_no_ref_systemA": {
+      "n": 50,
+      "mean": -0.2,
+      "stdev": 0.4517539514526257,
+      "t_stat": -3.130495168499705,
+      "p_value": 0.002939815727169444
+    },
+    "delta_with_ref_minus_no_ref_systemB": {
+      "n": 50,
+      "mean": -0.08,
+      "stdev": 0.6006798869036754,
+      "t_stat": -0.9417419115948374,
+      "p_value": 0.35094475913424106
+    },
+    "interpretation": "Positive mean \u21d2 judge inflates score when reference is shown."
+  },
+  "self_preference": {
+    "skipped": true,
+    "reason": "no secondary judge or SYSTEM_A_AUTHOR not set"
+  }
+}
